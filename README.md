@@ -111,33 +111,33 @@ Experienced in connecting executive construction management with cutting-edge da
 ---
 
 ## Education
-- **Ph.D. in Construction Engineering & Management** — Amirkabir University of Technology (Tehran Polytechnic), 2020 – Jan 2026
-- **Research Assistant & Fellow (DigiPave Project)** — University of Oulu, Finland, Jan 2024 – Present
-- **M.Sc. in Civil & Environmental Engineering (Construction Management)** — K. N. Toosi University of Technology, 2016 – 2018
-- **B.Sc. in Civil Engineering** — Shiraz University, 2012 – 2016
+- **Ph.D. in Construction Engineering & Management** — Amirkabir University of Technology (Tehran Polytechnic), 2021 – Jan 2026
+- **Ph.D. Visiting Scholar (Funded Fellowship), DigiPave Project** — University of Oulu, Finland, Oct 2024 – Apr 2025
+- **M.Sc. in Civil Engineering (Construction Engineering & Management)** — K. N. Toosi University of Technology, 2017 – 2020
+- **B.Sc. in Civil Engineering** — Shiraz University, 2011 – 2016
 
 ---
 
 ## Honors, Licenses & Certifications
-- **National Elites Foundation (BMN) Fellowship:** Awarded for distinguished doctoral achievements and high-impact international publications.
-- **Licensed Construction Supervisor & Executor (Grade 2):** Official Professional Engineering license issued by Ministry of Roads & Urban Development / IRCEO.
-- **Peer Reviewer for Top-tier ISI Journals:** Active reviewer for *Automation in Construction*, *ASCE Journal of Infrastructure Systems*, and *IEEE Transactions*.
+- **Iran's National Elites Foundation:** Talented Students Award, 2021.
+- **Nationwide Ph.D. Entrance Exam:** Ranked 20th, 2021.
+- **Iran Construction Engineering Organization:** Member; Grade 3 Licensed Construction Supervisor and Executor.
 
 ---
 
-## Professional & Research Experience (8 Key Positions)
-1. **Director of Technical Affairs & Contracts** — Sahar Sazeh Novin Paydar Co. | Jun 2025 – Present
-2. **Board Member & Co-Founder** — ArkaNoyan Consulting Engineers | Oct 2019 – Present
-3. **Founder & Chief Technology Officer (CTO)** — WebAlfa Technology Co. | Dec 2020 – Present
-4. **Research Assistant & Fellow (DigiPave Project)** — University of Oulu, Finland | Jan 2024 – Present
-5. **Head of Technical Office & Contract Claims** — Abriz Sazeh Fars Consulting Engineers | Dec 2017 – Jun 2019
-6. **Contracts & Claims Specialist** — National Iranian Gas Engineering & Development Co. | Nov 2018 – Oct 2019
-7. **Graduate Research & Teaching Assistant** — Amirkabir University of Technology | Oct 2020 – Jan 2026
-8. **Licensed Construction Supervisor & Executor (Grade 2)** — Fars Construction Engineering Organization | 2016 – Present
+## Professional & Research Experience (8 Positions)
+1. **Technical & Contracts Affairs Specialist** — Sahar Sazeh Novin Paydar Co., Shiraz | Jun 2025 – Present
+2. **Research Collaborator / Research Assistant (DigiPave Project)** — University of Oulu, Finland (hybrid) | Jan 2024 – Present
+3. **Co-Founder, CEO & Project Manager** — ArkaNoyan Industry Development Co., Shiraz | 2019 – Present
+4. **Technical Office & Project Controls Supervisor** — Arshsazan Negin Co., Shiraz | Apr 2025 – Jun 2025
+5. **Contract Affairs Expert** — Iran Gas Engineering & Development Co. (NIGC Eng.), Tehran | Jan 2022 – Jan 2024
+6. **Technical & Execution Supervisor** — Peynavardan Shahr Co., Shiraz | 2020 – 2021
+7. **Technical Office & Project Controls Engineer** — Debleh Construction Co., Tehran | 2018 – 2019
+8. **Web Developer & Designer / Director** — WebAlfa & Tarnamagostar Parslabkhand Co., Shiraz | 2016 – Present
 
 ---
 
-## Landmark Projects Portfolio (12 Verified Projects)
+## Landmark Projects Portfolio (11 Key Projects)
 1. **Smart Pavement Management System & Infrastructure Digital Twin Platform (DigiPave)** — University of Oulu & City of Oulu, Finland | 2024 – 2026
 2. **Loss & Expense Claim, Circular 5090 Delay Dossier & Contracts Administration for Simakan Water Transmission** — Sahar Sazeh Novin Paydar Co. / Fars Regional Water Authority | 2024 – 2026
 3. **Project Controls & Scheduling, Delay Analysis, Loss & Expense Claim, and Contracts for Fars Cement Plant (3,300 t/d)** — Sahar Sazeh Novin Paydar Co. / Fars Cement Co. | 2024 – 2026
@@ -146,29 +146,28 @@ Experienced in connecting executive construction management with cutting-edge da
 6. **Building Smart Energy Management System & IoT/BIM Digital Twin (TwinUp Platform)** — Roger Williams College, Florida, USA / Arka Noyan Industry Development Co. | 2020 – 2022
 7. **Master Scheduling & Project Controls for 1,210-Unit Mehr Housing Project (120,000 m²)** — Vanoosh Shahr Co. / Pardis New Town Development Corp. | 2019 – 2020
 8. **Quantity Surveying, Civil 3D Earthwork Estimating & Technical Office for 60-Hectare Landscaping** — Vanoosh Shahr Co. / Pardis New Town Development Corp. | 2019 – 2020
-9. **EPC Contract Audit, Article 29/30 Claims & Unit Rate Analysis for Gas Transmission Pipelines** — National Iranian Gas Engineering & Development Co. (NIGEC) | 2021 – 2023
-10. **Construction Supervision & Technical Execution for Shiraz University ECE Faculty (6,000 m²)** — Shiraz University / Tarh Mana Shahr Co. | 2015 – 2016
-11. **Full Structural Modeling, Analysis & Engineering Drawings for 6-Story Building (2,000 m²)** — Private Client / Fars Construction Engineering Organization | 2020 – 2021
-12. **Architecture & Full-Stack Development of WebAlfa, BIMGate, Paprika & Cloud Platforms** — Arka Noyan Industry Development Co. / WebAlfa | 2020 – 2025
+9. **Construction Supervision & Technical Execution for Shiraz University ECE Faculty (6,000 m²)** — Shiraz University / Tarh Mana Shahr Co. | 2015 – 2016
+10. **Full Structural Modeling, Analysis & Engineering Drawings for 6-Story Building (2,000 m²)** — Private Client / Fars Construction Engineering Organization | 2020 – 2021
+11. **Architecture & Full-Stack Development of WebAlfa, BIMGate, Paprika & Cloud Platforms** — Arka Noyan Industry Development Co. / WebAlfa | 2020 – 2025
 
 ---
 
 ## Publications & Scholarly Record (20 Total Works)
 
 ### Published Peer-Reviewed Papers (10)
-1. *An implemented AI-driven digital twin architecture for proactive pavement maintenance in Finland* — **Scientific Reports (Nature)**, 2026.
-2. *Hybrid MLP–LSTM deep predictive modeling of pavement distress severity and density and condition indices* — **International Journal of Pavement Engineering (Taylor & Francis)**, 2026.
-3. *Road Pavement Digital Twins: A systematic review of enabling technologies, data integration and future directions* — **Automation in Construction (Elsevier)**, 2026.
-4. *Leveraging digital twin technology for data-driven pavement maintenance* — **AM3P Conference (TU Wien)**, 2025.
-5. *Improving Pavement Distress segmentation with Diffusion-Based Generative AI* — **AM3P Conference (TU Wien)**, 2025.
-6. *Development of a Management System to Improve the Energy Efficiency of Public Buildings by Integrating IoT and BIM* — **Lean Construction Journal**, 2022.
-7. *Pavement maintenance prioritization based on sustainability criteria using spatial MCDM* — **ASCE Journal of Infrastructure Systems**, 2024.
-8. *A framework for integrating building information modeling and life cycle assessment in infrastructure projects* — **Clean Technologies and Environmental Policy**, 2023.
-9. *Automated evaluation of asphalt pavement raveling using feature-based machine learning* — **Construction and Building Materials**, 2023.
-10. *Risk assessment of public-private partnership infrastructure projects in developing economies* — **International Journal of Construction Management**, 2022.
+1. *An implemented AI-driven digital twin architecture for proactive pavement maintenance in Finland* — **Scientific Reports**, 2026. DOI: 10.1038/s41598-026-46719-z
+2. *Hybrid MLP–LSTM deep predictive modeling of pavement distress severity and density and condition indices* — **International Journal of Pavement Engineering**, 2026. DOI: 10.1080/10298436.2026.2624565
+3. *Road Pavement Digital Twin: A Blueprint with a Case Study* — **Journal of Computing in Civil Engineering (ASCE)**, 40(3), 2026. DOI: 10.1061/JCCEE5.CPENG-7187
+4. *Enhancing pavement distress segmentation model with diffusion-based generative AI: a digital twin perspective* — **International Journal of Pavement Engineering**, 26(1), 2025. DOI: 10.1080/10298436.2025.2540076
+5. *Digital twin technology for road pavement* — **Automation in Construction**, 168, 2024. DOI: 10.1016/j.autcon.2024.105826
+6. *Fully automated pavement crack quantification and PCI estimation via a digital twin-ready vision-based deep learning pipeline* — **Results in Engineering**, 2026. DOI: 10.1016/j.rineng.2026.111659
+7. *Explainable AI–enhanced pavement deterioration modeling using hybrid classification–regression deep learning architecture* — **Scientific Reports**, 2026 (co-author). DOI: 10.1038/s41598-026-67842-x
+8. *Leveraging digital twin technology for data-driven pavement maintenance* — **AM3P Conference, TU Wien**, 2025. DOI: 10.34726/10886
+9. *Improving Pavement Distress segmentation with Diffusion-Based Generative AI* — **AM3P Conference, TU Wien**, 2025. DOI: 10.34726/10798
+10. *Development of a Management System to Improve the Energy Efficiency of Public Buildings by Integrating IoT and BIM* — **Lean Construction Journal**, 2022. DOI: 10.60164/54i5b7h5h
 
 ### Manuscripts Under Active Peer Review (10)
-11. *Multi-task deep network for joint classification and severity estimation of asphalt distresses* — Submitted to **IEEE Transactions on Intelligent Transportation Systems**.
+11. *A data-driven optimization framework for network-level pavement maintenance planning* — Submitted to **International Journal of Pavement Engineering**.
 12. *Self-supervised crack segmentation with data-driven severity detection* — Submitted to **IEEE Transactions on Intelligent Transportation Systems**.
 13. *Deep vision-based railway track superstructure condition assessment using YOLOv26: Field validation on Zanjan-Tehran corridor* — Submitted to **Scientific Reports**.
 14. *A complete pipeline for automated pavement distress detection, segmentation, and quantification using a new surface condition index* — Submitted to **Case Studies in Construction Materials**.
@@ -187,7 +186,7 @@ Experienced in connecting executive construction management with cutting-edge da
 3. **Prof. Rauno Heikkilä** — Professor of Digitalized Construction & Mining Operations, Head of Structures & Construction Technology Unit, University of Oulu, Finland | `rauno.heikkila@oulu.fi`
 4. **Dr. Vahid Shah Hosseini** — Associate Professor of Construction Engineering & Management, Amirkabir University of Technology (Tehran Polytechnic) | `shahhosseini@aut.ac.ir`
 5. **Dr. Ehsan Saghatforoush** — Associate Professor of Construction Economics & Management, Wits University | `ehsan.saghatforoush@wits.ac.za`
-6. **Dr. Hamidreza Abbasianjahromi** — Associate Professor of Civil Engineering, K. N. Toosi University of Technology | `habasian@kntu.ac.ir`
+6. **Dr. Hamidreza Abbasianjahromi** — Assistant Professor of Civil Engineering, K. N. Toosi University of Technology | `habasian@kntu.ac.ir`
 7. **Dr. Mohammad Reza Talaghat** — Associate Professor, Department of Chemical, Oil & Gas Engineering, Shiraz University of Technology | `talaghat@sutech.ac.ir`
 
 ---
@@ -300,7 +299,7 @@ Experienced in connecting executive construction management with cutting-edge da
 ۳. **پروفسور رائونو هایکیلا** — استاد تمام ساخت دیجیتال، دانشگاه اولو فنلاند (سرپرست فلوشیپ اولو) | `rauno.heikkila@oulu.fi`  
 ۴. **دکتر وحید شاه‌حسینی** — دانشیار مهندسی و مدیریت ساخت، دانشگاه صنعتی امیرکبیر (استاد مشاور دکتری) | `shahhosseini@aut.ac.ir`  
 ۵. **دکتر احسان سقفی‌فروش** — دانشیار مدیریت ساخت، دانشگاه ویتس آفریقای جنوبی | `ehsan.saghatforoush@wits.ac.za`  
-۶. **دکتر حمیدرضا عباسیان جهرمی** — دانشیار مهندسی عمران، دانشگاه خواجه نصیرالدین طوسی (استاد راهنمای ارشد) | `habasian@kntu.ac.ir`  
+۶. **دکتر حمیدرضا عباسیان جهرمی** — استادیار مهندسی عمران، دانشگاه خواجه نصیرالدین طوسی (استاد راهنمای ارشد) | `habasian@kntu.ac.ir`  
 ۷. **دکتر محمدرضا طلاقت** — دانشیار مهندسی شیمی، نفت و گاز، دانشگاه صنعتی شیراز (مشاور عالی علمی) | `talaghat@sutech.ac.ir`
 
 ---
