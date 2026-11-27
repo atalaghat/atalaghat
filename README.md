@@ -1,7 +1,6 @@
-> **[Pending User Approval — Draft Proposed Replacement for Live `github.com/atalaghat/atalaghat/README.md`]**  
-> *Prepared 2026-11-25 against live verified APIs (ORCID, OpenAlex, Crossref, DataCite, HuggingFace, GitHub, DEV.to), Google Scholar (`QW77YRoAAAAJ`), canonical CV, and `10_LATEST_STANDARDS_AND_AUTHORITATIVE_CODES_RULE_2026.md`. Do NOT push to GitHub without explicit user sign-off.*
+<img src="https://atalaghat.github.io/atalaghat/assets/img/mohammad-amin-talaghat.jpg" alt="Dr. Mohammad Amin Talaghat — دکتر محمدامین طلاقت" title="Dr. Mohammad Amin Talaghat (دکتر محمدامین طلاقت)" width="128" align="right" />
 
-# Mohammad Amin Talaghat, Ph.D.
+# Mohammad Amin Talaghat, Ph.D. | دکتر محمدامین طلاقت
 ### Technical & Contracts Affairs Specialist | AI & Digital Twin Researcher
 **Civil Engineering & Construction Management Professional | Ph.D. Construction Engineering & Management**
 

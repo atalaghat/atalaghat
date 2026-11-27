@@ -1,10 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://atalaghat.github.io/atalaghat/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://atalaghat.github.io/atalaghat/" />
     <xhtml:link rel="alternate" hreflang="fa" href="https://atalaghat.github.io/atalaghat/?lang=fa" />
+    <image:image>
+      <image:loc>https://atalaghat.github.io/atalaghat/assets/img/mohammad-amin-talaghat.jpg</image:loc>
+      <image:title>Dr. Mohammad Amin Talaghat | دکتر محمدامین طلاقت</image:title>
+      <image:caption>Dr. Mohammad Amin Talaghat — Civil Engineering, Contracts &amp; Infrastructure AI Researcher (دکتر محمدامین طلاقت)</image:caption>
+    </image:image>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
