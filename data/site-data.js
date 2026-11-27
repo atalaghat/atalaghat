@@ -2,7 +2,7 @@
 window.SITE_DATA = {
   meta: {
     statusTagEn: "Draft Build v4 · Local Verification · Pending User Approval",
-    statusTagFa: "نسخه پیش‌نویس ۴ · راستی‌آزمایی محلی · در انتظار تأیید نهایی",
+    statusTagFa: "نسخه رسمی و زنده · مستندات راستی‌آزمایی‌شده ۱۴۰۵ / ۲۰۲۶",
     orcid: "0000-0002-1245-4689",
     scholarUrl: "https://scholar.google.com/citations?user=QW77YRoAAAAJ",
     emails: ["atalaghat@aut.ac.ir", "atalaghat@gmail.com"],
@@ -24,7 +24,7 @@ window.SITE_DATA = {
   i18n: {
     en: {
       skip: "Skip to content",
-      draftBanner: "Pre-deployment Local Build v4 [Pending User Approval] — Verified 2026 Canonical Record",
+      draftBanner: "Official Portfolio Edition — Verified 2026 Canonical Record",
       brandTitle: "Dr. Mohammad Amin Talaghat",
       brandSub: "Civil Engineering · Contracts · Infrastructure AI",
       navEntities: "Entities",
@@ -140,7 +140,7 @@ window.SITE_DATA = {
     },
     fa: {
       skip: "رفتن به محتوای اصلی",
-      draftBanner: "نسخه پیش‌نمایش محلی ۴ [در انتظار تأیید نهایی کاربر] — مستندات راستی‌آزمایی‌شده ۱۴۰۵ / ۲۰۲۶",
+      draftBanner: "نسخه رسمی و زنده پورتفولیو — مستندات راستی‌آزمایی‌شده ۱۴۰۵ / ۲۰۲۶",
       brandTitle: "دکتر محمدامین طلاقت",
       brandSub: "مهندسی عمران · امور پیمان · هوش مصنوعی زیرساخت",
       navEntities: "ساختار اجرایی",
@@ -252,7 +252,7 @@ window.SITE_DATA = {
       contactTitle: "مسئله فنی خود را دقیق مطرح کنید.",
       contactLead: "برای لوایح تأخیرات، ممیزی دفتر فنی، پروژه‌های تحقیق و توسعه دوقلوی دیجیتال یا طراحی سامانه‌های مهندسی از مسیرهای مستقیم زیر ارتباط بگیرید.",
       footerDisclaimer: "تمامی خدمات منطبق بر آخرین ویرایش استانداردهای سال ۲۰۲۶ و بخشنامه‌های رسمی (ISO 16739-1:2024، ISO 23247، ASTM D6433-23، SCL 2017، FIDIC 2017/2022، نشریه ۴۳۱۱، بخشنامه‌های ۵۰۹۰، ۱۷۳۰۷۳، ۴۹۵۱، مباحث ۶، ۷، ۹ و ۱۰ و استاندارد ۲۸۰۰) تدوین می‌شوند.",
-      footerCopy: "© ۲۰۲۶ دکتر محمدامین طلاقت · آرکانویان و وب‌آلفا · بیلد محلی ۴ [در انتظار تأیید نهایی]"
+      footerCopy: "© ۲۰۲۶ دکتر محمدامین طلاقت · آرکانویان و وب‌آلفا · نسخه رسمی پورتفولیو"
     }
   },
 
