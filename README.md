@@ -1,18 +1,28 @@
+> **[Pending User Approval — Draft Proposed Replacement for Live `github.com/atalaghat/atalaghat/README.md`]**  
+> *Prepared 2026-11-25 against live verified APIs (ORCID, OpenAlex, Crossref, DataCite, HuggingFace, GitHub, DEV.to), Google Scholar (`QW77YRoAAAAJ`), canonical CV, and `10_LATEST_STANDARDS_AND_AUTHORITATIVE_CODES_RULE_2026.md`. Do NOT push to GitHub without explicit user sign-off.*
+
 # Mohammad Amin Talaghat, Ph.D.
-### Contracts & Technical Affairs Specialist | AI & Digital Twin Researcher
-**Civil Engineering & Infrastructure Management Professional | Ph.D. in Construction Management**
+### Technical & Contracts Affairs Specialist | AI & Digital Twin Researcher
+**Civil Engineering & Construction Management Professional | Ph.D. Construction Engineering & Management**
 
 <div align="center">
 
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-94%20Citations-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=QW77YRoAAAAJ)
-[![h-index](https://img.shields.io/badge/h--index-4-00C49F?style=flat)](https://scholar.google.com/citations?user=QW77YRoAAAAJ)
-[![i10-index](https://img.shields.io/badge/i10--index-1-FFBB28?style=flat)](https://scholar.google.com/citations?user=QW77YRoAAAAJ)
-[![Wellfound](https://img.shields.io/badge/Wellfound-Verified%20Profile-black?style=flat&logo=angellist&logoColor=white)](https://wellfound.com/u/atalaghat)
-[![Behance](https://img.shields.io/badge/Behance-Portfolio-1769ff?style=flat&logo=behance&logoColor=white)](https://www.behance.net/atalaghat)
+[![Portfolio](https://img.shields.io/badge/Portfolio-atalaghat.github.io-0F172A?style=flat&logo=githubpages&logoColor=white)](https://atalaghat.github.io/atalaghat/)
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0002--1245--4689-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-1245-4689)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-103%20Citations-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=QW77YRoAAAAJ)
+[![h-index](https://img.shields.io/badge/h--index-5-00C49F?style=flat)](https://scholar.google.com/citations?user=QW77YRoAAAAJ)
+[![i10-index](https://img.shields.io/badge/i10--index-2-FFBB28?style=flat)](https://scholar.google.com/citations?user=QW77YRoAAAAJ)
+[![OpenAlex](https://img.shields.io/badge/OpenAlex-A5114479874-FF6B35?style=flat)](https://openalex.org/authors/A5114479874)
+[![Semantic Scholar](https://img.shields.io/badge/Semantic%20Scholar-2328711864-1857B6?style=flat)](https://www.semanticscholar.org/author/2328711864)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=flat&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Mohammad-Talaghat-4)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atalaghat/)
-[![Amirkabir University](https://img.shields.io/badge/Ph.D.-Amirkabir%20University-blue?style=flat)](https://aut.ac.ir)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-atalaghat-FFD21E?style=flat&logo=huggingface&logoColor=black)](https://huggingface.co/atalaghat)
+[![Kaggle](https://img.shields.io/badge/Kaggle-atalaghat-20BEFF?style=flat&logo=kaggle&logoColor=white)](https://www.kaggle.com/atalaghat)
+[![DEV.to](https://img.shields.io/badge/DEV.to-atalaghat-0A0A0A?style=flat&logo=devdotto&logoColor=white)](https://dev.to/atalaghat)
+[![Behance](https://img.shields.io/badge/Behance-Portfolio-1769FF?style=flat&logo=behance&logoColor=white)](https://www.behance.net/atalaghat)
+[![Amirkabir University](https://img.shields.io/badge/Ph.D.-Amirkabir%20University-1D4ED8?style=flat)](https://aut.ac.ir)
 [![University of Oulu](https://img.shields.io/badge/Research%20Assistant-Univ.%20of%20Oulu%2C%20Finland-003366?style=flat)](https://www.oulu.fi)
-[![PE License](https://img.shields.io/badge/IRCEO-Licensed%20Supervisor%20%26%20Executor-purple?style=flat)](https://farscee.ir)
+[![PE License](https://img.shields.io/badge/IRCEO-Grade%203%20Supervisor%20%26%20Executor-6D28D9?style=flat)](https://farscee.ir)
 
 </div>
 
@@ -21,26 +31,26 @@
 ---
 
 ## Executive Profile
-Civil engineer and construction management professional with a completed **Ph.D. in Construction Management** from Amirkabir University of Technology (Tehran Polytechnic) and international research collaboration as **Research Assistant at the University of Oulu (Finland)** on the DigiPave project.
+Civil engineer and construction management researcher with a **Ph.D. in Construction Engineering & Management** from **Amirkabir University of Technology (Tehran Polytechnic, 2021 – Jan 2026)** and international research collaboration as **Research Assistant & Ph.D. Visiting Scholar (Oct 2024 – Apr 2025, DigiPave Project)** at the **University of Oulu, Finland**.
 
-Experienced in connecting executive construction management with cutting-edge data-driven infrastructure applications. Combines practical leadership in construction project management, technical office supervision, contract administration, delay claims, quantity takeoff, cost estimation, and variation analysis with advanced research in road pavement digital twins, automated AI condition assessment, and BIM/IoT smart infrastructure systems.
+Over **7+ years** of combined industry and research experience connecting practical construction management, technical office supervision, forensic delay analysis, quantity surveying, cost estimation, and contract governance with AI-driven road pavement digital twins, automated computer vision condition assessment, and openBIM/IoT smart infrastructure systems.
 
 ---
 
 ## Executive Leadership & Enterprise Platforms
 
 > **Note on Service Coverage & Academic Independence:**  
-> All professional services on this platform are officially delivered by executive corporate entities: **Arka Noyan** delivers the full *Civil Engineering, Technical Office & Construction Management* package (18 services), while **WebAlfa** provides the *Enterprise Web Development, WordPress & Cloud Software* package (5 services). All scientific research, ISI publications, digital twin modeling, and peer review are conducted independently in Dr. Mohammad Amin Talaghat's **individual academic capacity (شخصیت حقیقی)**.
+> All industry consulting services are organized under corporate entities: **Arka Noyan Industry Development Co.** delivers the *Civil Engineering, Technical Office & Project Controls* package (18 services), while **WebAlfa** delivers the *Enterprise Web Development, WordPress & Cloud Software* package (5 services). All scientific research, peer-reviewed publications, digital twin modeling, and R&D advisory (5 specializations) are conducted independently in Dr. Mohammad Amin Talaghat's **individual academic capacity**.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🏢 Arka Noyan Consulting Engineers
+### 🏢 Arka Noyan Industry Development Co.
 **Official Provider: Civil Engineering, Technical Office & Project Controls Package**  
-*Board Member & Co-Founder | Senior Construction Management Consultant*
-- **Service Coverage:** Covers the 18 civil engineering services on this platform, including Technical Office, Quantity Takeoff (QTO) & Price Analysis, Conditions of Contract & Delay Analysis (Circulars 5090 & 173073), PMO & EVM Project Controls, BIM 4D/5D Modeling, and Structural Design (ETABS/SAFE).
-- **Track Record:** Over 7 years of engineering consultancy and project governance across high-rise, commercial, and industrial megaprojects.
+*Founder & Chief Executive Officer (CEO) | Senior Construction Management Advisor*
+- **Service Coverage:** Delivers the 18 civil engineering services across Technical Office, Quantity Takeoff (QTO) & Price Analysis (Taksa / Circular 4951), Contract Administration & Delay Claims (Publication 4311, Circulars 5090 & 173073, SCL Protocol 2nd Ed. 2017, FIDIC 2017/2022), PMO & EVM Project Controls (MSP / Primavera P6), BIM Modeling (Revit / AutoCAD), Structural Engineering (ETABS / SAFE / SAP2000), and Steel Detailing (Tekla Structures).
+- **Track Record:** 7+ years of technical office and construction management governance across commercial, residential, industrial, and water infrastructure projects.
 - **Link:** [Arka Noyan Profile & Services](https://atalaghat.github.io/atalaghat/#companies)
 
 </td>
@@ -48,9 +58,9 @@ Experienced in connecting executive construction management with cutting-edge da
 
 ### 🚀 WebAlfa Technology Ecosystem
 **Official Provider: Web Development, Enterprise CMS & Cloud Software Package**  
-*Founder & Chief Technology Officer (CTO) | Digital Systems Architect*
-- **Service Coverage:** Covers the 5 web and digital services on this platform, including Bespoke Full-Stack Web Development, Enterprise WordPress & Elementor Systems, Custom Cloud Software & RESTful APIs, Modern UI/UX Architecture, and Technical SEO & Security SLA (99.9%).
-- **Track Record:** 50+ deployed web portals, cloud platforms, and enterprise digital solutions.
+*Founder, Chief Technology Officer (CTO) & Project Manager*
+- **Service Coverage:** Delivers the 5 web and digital services across Enterprise WordPress & Elementor Engineering, Custom PHP Plugin & Backend Development, Server & Cloud Hosting Administration, Engineering Calculation Web Portals & APIs, and Responsive UI/UX Systems (Figma & Tailwind CSS).
+- **Track Record:** Bespoke engineering web portals, corporate CMS systems, and automated technical calculation interfaces built for reliability and Core Web Vitals performance.
 - **Link:** [WebAlfa Official Portal](https://webalfa.net/) | [Web Services Package](https://atalaghat.github.io/atalaghat/#services)
 
 </td>
@@ -59,54 +69,54 @@ Experienced in connecting executive construction management with cutting-edge da
 
 ---
 
-## Comprehensive Professional Services & Consulting Areas (English Overview)
+## Comprehensive Professional Services & Consulting Areas (28 Services Across 3 Pillars)
 
-### 1. Civil Engineering, Technical Office & Project Controls — Powered by Arka Noyan (18 Services)
-- **Rate Breakdown & Bidding Strategy:** Rate analysis, bid submission, and tender document preparation via Taksa software.
-- **Interim & Final Payment Certificates:** Comprehensive preparation, audit, and contractual defense of contractor payment certificates.
-- **Price Escalation & Adjustment:** Precise price escalation computations, baseline and periodic indices verification under standard regulations.
-- **New Rates & Variation Claims:** Analysis of new item rates, variation orders, and Article 29 ceiling controls.
-- **Cash Flow & Loss Prevention:** Revenue/cost balancing, site cash flow optimization, and contractor loss mitigation.
-- **Site Minutes & Measurement Records:** Official documentation and measurement of site operations and hidden works.
-- **Contract Claim Management:** Claim identification, legal substantiation, claim dossier authoring, and contractual negotiations.
-- **Loss & Disruption Claims Dossier & Defense:** Comprehensive quantification and defense of claims for idle machinery, project suspension (Article 49), market inflation, and contractual damages.
-- **Delay Analysis & Extension of Time (EOT):** CPM-based delay modeling, excusable delay justification, and financial delay assessments under Circular 5090 and Article 30.
-- **Project Management Domains & PMO Implementation:** Comprehensive implementation of PMBOK project management knowledge areas, PMO governance, EVM tracking, and executive KPI dashboards.
-- **Detailed Quantity Surveying (QTO):** Detailed takeoff for Phase 1, Phase 2, and As-Built drawings mapped to national tariff systems.
-- **Contract Administration & Review:** Legal scrutiny of General Conditions of Contract (Spec 4311) and international FIDIC contracts.
-- **Management Progress Reporting:** Executive periodic progress reports (daily, weekly, monthly), visual documentation, and physical/financial S-Curves.
-- **CPM Project Scheduling:** Master scheduling via Microsoft Project (MSP) and Primavera P6 EPPM, WBS structuring, and resource leveling.
-- **Architectural & Structural Drafting:** Drafting Phase 1 and Phase 2 engineering drawings via AutoCAD and AutoLISP scripting.
-- **BIM Modeling & Clash Detection:** Comprehensive 3D BIM modeling and interdisciplinary clash detection via Autodesk Revit and Navisworks.
-- **Structural Engineering & Seismic Design:** Seismic modeling and structural analysis for reinforced concrete and steel structures via ETABS, SAFE, and SAP2000.
-- **Tekla Structures Detailing & CNC Data:** Heavy industrial steel connection modeling, assembly shop drawings, cutting sheets, and CNC NC/DSTV generation.
+### 1. Civil Engineering, Technical Office & Project Controls — Arka Noyan (18 Services)
+- **Rate Breakdown & Bidding Strategy:** Rate analysis (Circular 4951 / 123257), bid pricing, and tender documentation via Taksa software.
+- **Interim & Final Payment Certificates:** Preparation, verification, and contractual substantiation of contractor interim and final valuations.
+- **Price Escalation & Adjustment:** Periodic price adjustment calculations and index verification under Circular 173073.
+- **New Unit Rates & Variation Claims:** Technical and contractual analysis of starred items, new unit prices, and variation orders under Publication 4311 Article 29.
+- **Cash Flow & Loss Prevention:** Cost–revenue balancing, site cash flow forecasting, and contractor profitability protection.
+- **Site Minutes & Measurement Records:** Formal site minutes, hidden-work measurements, and quantity reconciliation.
+- **Contract Claim Management:** Claim identification, evidentiary substantiation, claim dossiers, and technical–contractual defense.
+- **Loss & Disruption Claims Dossier:** Quantification of prolongation, idle equipment, project suspension (Publication 4311 Article 49), and disruption claims.
+- **Delay Analysis & Extension of Time (EOT):** CPM forensic schedule modeling under Circular 5090 ($T = t \times \frac{P - p}{P}$), Publication 4311 Article 30, SCL Delay Protocol (2nd Ed., Feb 2017), and AACE RP 29R-03.
+- **PMO Implementation & Project Controls:** Deliverable-oriented WBS, PMBOK governance, Earned Value Management (EVM: CPI, SPI, EAC), and executive KPI dashboards.
+- **Detailed Quantity Surveying (QTO / BOQ):** Detailed material and volume takeoffs for Phase 1, Phase 2, and As-Built drawings.
+- **Contract Administration & Review:** Contractual auditing under Publication 4311 and FIDIC 2017 Rainbow Suite (with 2022 Reprints).
+- **Management Progress Reporting:** Daily, weekly, and monthly executive progress reports and physical/financial S-Curves.
+- **CPM Project Scheduling:** Master baselines and resource leveling in Microsoft Project (MSP) and Primavera P6 EPPM.
+- **Architectural & Structural CAD Drafting:** Phase 1 and Phase 2 construction drawings in AutoCAD with AutoLISP automation.
+- **BIM Modeling & Clash Detection:** Coordinated 3D BIM models (ISO 19650 / ISO 16739-1:2024 IFC 4.3) and clash detection in Autodesk Revit and Navisworks.
+- **Structural Engineering & Seismic Design:** Reinforced concrete and steel analysis and seismic checks in ETABS, SAFE, and SAP2000 (Iranian National Building Codes Parts 7, 9, 10 & Standard 2800 4th Ed.).
+- **Tekla Structures Detailing & CNC Data:** Steel connection modeling, workshop assembly drawings, cutting sheets, and DSTV/NC files.
 
-### 2. Software Architecture, Web Platforms, UI/UX & Hosting — Powered by WebAlfa (5 Services)
-- **Enterprise WordPress & Elementor Pro:** High-security corporate web platforms, customized architecture, and Core Web Vitals optimization.
-- **Custom PHP & Backend Engineering:** Bespoke WordPress plugin development, custom hooks/filters, and secure database optimization.
-- **Server Administration & Cloud Hosting:** Linux server configuration, cPanel, DirectAdmin, Nginx/Apache tuning, SSL, and Cloudflare CDN.
-- **Online Engineering Calculation Portals:** Bespoke web applications for automated engineering calculations, escalation, and instant PDF/Excel exports.
-- **UI/UX Design & Frontend Development:** Responsive layouts, modern design systems, clean typography, and seamless user experiences.
+### 2. Software Architecture, Web Platforms, UI/UX & Hosting — WebAlfa (5 Services)
+- **Enterprise WordPress & Elementor:** Secure corporate web systems and Core Web Vitals performance optimization.
+- **Custom PHP & Backend Engineering:** Bespoke WordPress plugins, hooks/filters, and database optimization.
+- **Server Administration & Cloud Hosting:** Linux server setup, cPanel, DirectAdmin, Nginx/Apache/LiteSpeed, SSL, and Cloudflare CDN.
+- **Online Engineering Calculation Portals:** Web applications and REST APIs for automated engineering calculations and structured exports.
+- **UI/UX Design & Frontend Development:** Responsive design systems in Figma, Tailwind CSS, JavaScript, and bilingual RTL/LTR typography.
 
-### 3. Academic Research, ISI Publications & AI Engineering — Individual Capacity (5 Specializations)
-- **Computer Vision: Automated Detection & Segmentation:** High-fidelity computer vision pipelines utilizing custom YOLOv8/v11, foundation models, and diffusion-based generative AI for automated pavement distress classification, crack instance segmentation, multi-modal UAV thermal infrared analysis, and quantitative Surface Condition Index (SCI/PCI) scoring.
-- **Deep Predictive Modeling & Deterioration Forecasting:** Non-linear deep predictive architectures combining Hybrid MLP–LSTM and deep residual networks (ResNet) to forecast infrastructure deterioration rates, distress severity/density metrics, and equipment fault anomalies over decadal horizons.
-- **Multi-Objective Engineering Optimization & Prescriptive Decision Systems:** Mathematical formulation of complex constrained multi-objective engineering optimization problems using NSGA-II/III, Genetic Algorithms (GA), and PSO for multi-year capital budget allocation, joint energy-carbon-maintenance trade-offs, and autonomous inspection fleet tasking.
-- **4D Infrastructure Digital Twins & Semantic IFC 4.3 Integration:** Cyber-physical digital twin implementations adhering to open-BIM and buildingSMART IFC 4.3 standards, synchronizing real-time IoT sensory streams, vehicle fleet-sourced 4D surface reconstruction, and proactive maintenance decision-support systems.
-- **Top-Tier ISI Manuscript Governance, LaTeX Typesetting & Peer Review:** Strategic manuscript structuring conforming to Nature Portfolio, Elsevier, and ASCE benchmarks, rigorous research gap formulation, advanced LaTeX/BibTeX mathematical typography, and evidence-bounded peer review rebuttal authoring.
+### 3. Academic Research, Scientific Publishing & AI Engineering — Individual Capacity (5 Specializations)
+- **Computer Vision: Automated Detection & Segmentation:** YOLOv8/YOLOv11 pipelines, generative diffusion augmentation, and automated ASTM D6433-23 Surface Condition / Pavement Condition Index (SCI/PCI) quantification.
+- **Deep Predictive Modeling & Deterioration Forecasting:** Hybrid MLP–LSTM, ResNet, and Explainable AI (SHAP, PDP, ICE) architectures for multi-horizon infrastructure deterioration forecasting.
+- **Multi-Objective Engineering Optimization & Prescriptive Decision Systems:** Constrained multi-objective optimization (NSGA-II/III, GA, PSO, GWO) for network-level maintenance planning and lifecycle cost–carbon trade-offs.
+- **4D Infrastructure Digital Twins & Semantic IFC 4.3 Integration:** Cyber-physical infrastructure digital twins compliant with ISO 16739-1:2024 (IFC 4.3) and ISO 23247:2021, connecting IoT telemetry and fleet-sourced surface reconstruction.
+- **Top-Tier Scientific Manuscript Structuring & LaTeX Typesetting:** Research gap design, IMRaD manuscript preparation, statistical/XAI rigor, and LaTeX/BibTeX typesetting for international journals.
 
 ---
 
-## Technical Tools & Engineering Competencies
+## Technical Tools & Active Standards
 
-| Category | Key Software & Tools | Detailed Competencies & Applications |
+| Category | Key Software & Tools | Active Standards & Competencies |
 |---|---|---|
-| **Technical Office & Contracts** | **Taksa Software**, **Tadkar Software**, Excel Advanced | Rate analysis, bid preparation, interim & final valuations, price escalation adjustments, Article 29 new price rates, Article 30 delay claims, and cash flow loss prevention. |
-| **BIM, Detailing & Structures** | **AutoCAD**, **Revit BIM**, **Tekla Structures**, **Civil 3D**, **ETABS**, **SAFE**, **SAP2000** | Phase 1/2 drafting, multi-disciplinary 3D BIM, Navisworks clash detection, steel shop drawings, cutting sheets, CNC NC/DSTV data, seismic design, and mat foundation analysis. |
-| **Project Controls & PMO** | **Microsoft Project (MSP)**, **Primavera P6 EPPM** | Deliverable-oriented WBS authoring, CPM critical path analysis, total/free float management, EVM analytics (CPI/SPI/EAC), S-Curves, and executive periodic progress reporting. |
-| **Web Architecture & UI/UX** | **WordPress**, **Elementor Pro**, **PHP**, **JavaScript**, **Tailwind CSS**, **cPanel/Linux** | High-security corporate web platforms, custom PHP plugins & hooks, engineering calculation web apps, responsive UI/UX, and server/hosting deployment. |
-| **AI, Computer Vision & Data** | **Python (NumPy, Pandas)**, **PyTorch**, **YOLOv8/v11**, **XAI (SHAP)**, **IFC 4.3** | Automated pavement crack & distress segmentation, PCI index scoring, digital twin sensor integration, explainable AI, and neural network training. |
-| **Academic R&D & Publishing** | **LaTeX**, **BibTeX**, Scientific Writing, Peer Review | ISI manuscript structuring for Nature & Elsevier benchmarks, rigorous statistical hypothesis testing, journal peer reviewing, and rebuttal authoring. |
+| **Technical Office & Contracts** | **Taksa**, **Tadkar**, Advanced Excel (VBA) | Publication 4311, Circulars 5090 / 173073 / 4951, SCL Delay Protocol (2nd Ed. 2017), AACE RP 29R-03, FIDIC 2017 (2022 Reprints). |
+| **BIM, Detailing & Structures** | **AutoCAD**, **Revit**, **Tekla Structures**, **Civil 3D**, **ETABS**, **SAFE**, **SAP2000** | ISO 16739-1:2024 (IFC 4.3), ISO 19650, National Building Codes Parts 7 (4th Ed.), 9 (5th Ed.), 10 (5th Ed.), Standard 2800 (4th Ed.). |
+| **Project Controls & PMO** | **Microsoft Project (MSP)**, **Primavera P6 EPPM** | Deliverable WBS, CPM float management, EVM analytics (CPI/SPI/EAC), S-Curves, DCMA schedule quality checks. |
+| **Web Architecture & UI/UX** | **WordPress**, **Elementor**, **PHP**, **JavaScript**, **React**, **Tailwind CSS**, **Linux/cPanel** | Custom plugins, REST APIs, Cloudflare CDN/SSL, responsive bilingual RTL/LTR engineering portals. |
+| **AI, Computer Vision & Pavement** | **Python**, **PyTorch 2.x**, **Ultralytics YOLOv8/v11**, **SHAP**, **IfcOpenShell** | ASTM D6433-23 (PCI), ASTM D4694-20 / D4695-20, AASHTO M-E Pavement Design (3rd Ed. 2020/2023), AASHTO 1993, Publication 234 (rev. 1401), ISO 23247:2021. |
+| **Academic R&D & Publishing** | **LaTeX**, **BibTeX**, **MATLAB**, **SPSS**, **G*Power** | IMRaD scientific writing, cross-verified DOI citation governance, reproducible computational workflows. |
 
 ---
 
@@ -119,134 +129,138 @@ Experienced in connecting executive construction management with cutting-edge da
 ---
 
 ## Honors, Licenses & Certifications
-- **Iran's National Elites Foundation:** Talented Students Award, 2021.
+- **Iran's National Elites Foundation (BMN):** Talented Students Award, 2021.
 - **Nationwide Ph.D. Entrance Exam:** Ranked 20th, 2021.
-- **Iran Construction Engineering Organization:** Member; Grade 3 Licensed Construction Supervisor and Executor.
+- **M.Sc. Cohort Ranking:** Ranked 3rd among M.Sc. students in Construction Engineering & Management, 2020.
+- **Iran Construction Engineering Organization (Fars IRCEO):** Member; Grade 3 Licensed Construction Supervisor and Executor.
 
 ---
 
 ## Professional & Research Experience (8 Positions)
 1. **Technical & Contracts Affairs Specialist** — Sahar Sazeh Novin Paydar Co., Shiraz | Jun 2025 – Present
-2. **Research Collaborator / Research Assistant (DigiPave Project)** — University of Oulu, Finland (hybrid) | Jan 2024 – Present
-3. **Co-Founder, CEO & Project Manager** — ArkaNoyan Industry Development Co., Shiraz | 2019 – Present
+2. **Research Collaborator / Research Assistant (DigiPave Project)** — University of Oulu, Finland (Hybrid) | Jan 2024 – Present
+3. **Founder, CEO & Project Manager** — Arka Noyan Industry Development Co., Shiraz | 2019 – Present
 4. **Technical Office & Project Controls Supervisor** — Arshsazan Negin Co., Shiraz | Apr 2025 – Jun 2025
 5. **Contract Affairs Expert** — Iran Gas Engineering & Development Co. (NIGC Eng.), Tehran | Jan 2022 – Jan 2024
 6. **Technical & Execution Supervisor** — Peynavardan Shahr Co., Shiraz | 2020 – 2021
 7. **Technical Office & Project Controls Engineer** — Debleh Construction Co., Tehran | 2018 – 2019
-8. **Web Developer & Designer / Director** — WebAlfa & Tarnamagostar Parslabkhand Co., Shiraz | 2016 – Present
+8. **Founder, CTO, Web Developer & Project Manager** — WebAlfa & Tarnamagostar Parslabkhand Co., Shiraz | 2016 – Present
 
 ---
 
-## Landmark Projects Portfolio (11 Key Projects)
-1. **Smart Pavement Management System & Infrastructure Digital Twin Platform (DigiPave)** — University of Oulu & City of Oulu, Finland | 2024 – 2026
+## Landmark Projects Portfolio (12 Key Projects)
+1. **Smart Pavement Management System & Infrastructure Digital Twin (DigiPave)** — University of Oulu & City of Oulu, Finland | 2024 – 2026
 2. **Loss & Expense Claim, Circular 5090 Delay Dossier & Contracts Administration for Simakan Water Transmission** — Sahar Sazeh Novin Paydar Co. / Fars Regional Water Authority | 2024 – 2026
-3. **Project Controls & Scheduling, Delay Analysis, Loss & Expense Claim, and Contracts for Fars Cement Plant (3,300 t/d)** — Sahar Sazeh Novin Paydar Co. / Fars Cement Co. | 2024 – 2026
+3. **Project Controls, Delay Analysis, Loss & Expense Claim & Contracts for Fars Cement Plant (3,300 t/d)** — Sahar Sazeh Novin Paydar Co. / Fars Cement Co. | 2024 – 2026
 4. **Project Planning, CPM Controls & Concrete Monitoring for Shiraz District 4 & 10 Water Reservoirs** — Sahar Sazeh Novin Paydar Co. / Shiraz Municipality | 2024 – 2026
-5. **Comprehensive Delay Claim & Extension of Time Dossier for Kio Commercial-Residential Complex (170,000 m²)** — Private Consortium / Grade 1 General Contractor | 2022 – 2023
-6. **Building Smart Energy Management System & IoT/BIM Digital Twin (TwinUp Platform)** — Roger Williams College, Florida, USA / Arka Noyan Industry Development Co. | 2020 – 2022
-7. **Master Scheduling & Project Controls for 1,210-Unit Mehr Housing Project (120,000 m²)** — Vanoosh Shahr Co. / Pardis New Town Development Corp. | 2019 – 2020
-8. **Quantity Surveying, Civil 3D Earthwork Estimating & Technical Office for 60-Hectare Landscaping** — Vanoosh Shahr Co. / Pardis New Town Development Corp. | 2019 – 2020
-9. **Construction Supervision & Technical Execution for Shiraz University ECE Faculty (6,000 m²)** — Shiraz University / Tarh Mana Shahr Co. | 2015 – 2016
-10. **Full Structural Modeling, Analysis & Engineering Drawings for 6-Story Building (2,000 m²)** — Private Client / Fars Construction Engineering Organization | 2020 – 2021
-11. **Architecture & Full-Stack Development of WebAlfa, BIMGate, Paprika & Cloud Platforms** — Arka Noyan Industry Development Co. / WebAlfa | 2020 – 2025
+5. **Comprehensive Delay Claim & Extension of Time Dossier for Kio Commercial-Residential Complex (170,000 m²)** — Debleh Construction Co. | Khorramabad | 2018 – 2019
+6. **Building Smart Energy Management System & IoT/BIM Digital Twin (TwinUp Platform)** — Roger Williams University, USA / Arka Noyan Industry Development Co. | 2020 – 2022
+7. **Master Scheduling & Project Controls for 1,210-Unit Mehr Housing Project (120,000 m²)** — Debleh Construction Co. / Pardis New Town Development Corp. | 2019 – 2020
+8. **Quantity Surveying, Civil 3D Earthwork Estimating & Technical Office for 60-Hectare Landscaping** — Debleh Construction Co. / Pardis New Town Development Corp. | 2019 – 2020
+9. **EPC Contract Audit, Fair Risk Allocation & BOT/PPP Studies for Gas Transmission Infrastructure** — Iran Gas Engineering & Development Co. (NIGC Eng.) | 2022 – 2024
+10. **Construction Supervision & Technical Execution for Shiraz University ECE Faculty (6,000 m²)** — Tarh Mana Shahr Co. / Shiraz University | 2015 – 2016
+11. **Full Structural Modeling, Analysis & Engineering Drawings for 6-Story Residential Building (2,000 m²)** — Shiraz | 2020 – 2021
+12. **Architecture & Development of WebAlfa, BIMGate, Paprika & TwinUp Digital Platforms** — Arka Noyan Industry Development Co. / WebAlfa | 2016 – Present
 
 ---
 
-## Publications & Scholarly Record (20 Total Works)
+## Publications & Scholarly Record (20 Canonical Works)
 
-### Published Peer-Reviewed Papers (10)
-1. *An implemented AI-driven digital twin architecture for proactive pavement maintenance in Finland* — **Scientific Reports**, 2026. DOI: 10.1038/s41598-026-46719-z
-2. *Hybrid MLP–LSTM deep predictive modeling of pavement distress severity and density and condition indices* — **International Journal of Pavement Engineering**, 2026. DOI: 10.1080/10298436.2026.2624565
-3. *Road Pavement Digital Twin: A Blueprint with a Case Study* — **Journal of Computing in Civil Engineering (ASCE)**, 40(3), 2026. DOI: 10.1061/JCCEE5.CPENG-7187
-4. *Enhancing pavement distress segmentation model with diffusion-based generative AI: a digital twin perspective* — **International Journal of Pavement Engineering**, 26(1), 2025. DOI: 10.1080/10298436.2025.2540076
-5. *Digital twin technology for road pavement* — **Automation in Construction**, 168, 2024. DOI: 10.1016/j.autcon.2024.105826
-6. *Fully automated pavement crack quantification and PCI estimation via a digital twin-ready vision-based deep learning pipeline* — **Results in Engineering**, 2026. DOI: 10.1016/j.rineng.2026.111659
-7. *Explainable AI–enhanced pavement deterioration modeling using hybrid classification–regression deep learning architecture* — **Scientific Reports**, 2026 (co-author). DOI: 10.1038/s41598-026-67842-x
-8. *Leveraging digital twin technology for data-driven pavement maintenance* — **AM3P Conference, TU Wien**, 2025. DOI: 10.34726/10886
-9. *Improving Pavement Distress segmentation with Diffusion-Based Generative AI* — **AM3P Conference, TU Wien**, 2025. DOI: 10.34726/10798
-10. *Development of a Management System to Improve the Energy Efficiency of Public Buildings by Integrating IoT and BIM* — **Lean Construction Journal**, 2022. DOI: 10.60164/54i5b7h5h
+### Published Peer-Reviewed Papers (10 Verified DOIs — 8 Journal Articles + 2 AM3P Conference Papers)
+1. *An implemented AI-driven digital twin architecture for proactive pavement maintenance in Finland* — **Scientific Reports**, 16, 24074, 2026. DOI: [`10.1038/s41598-026-46719-z`](https://doi.org/10.1038/s41598-026-46719-z)
+2. *Hybrid MLP–LSTM deep predictive modeling of pavement distress severity and density and condition indices* — **International Journal of Pavement Engineering**, 27(1), 2624565, 2026. DOI: [`10.1080/10298436.2026.2624565`](https://doi.org/10.1080/10298436.2026.2624565)
+3. *Road Pavement Digital Twin: A Blueprint with a Case Study* — **Journal of Computing in Civil Engineering (ASCE)**, 40(3), 05026001, 2026. DOI: [`10.1061/JCCEE5.CPENG-7187`](https://doi.org/10.1061/JCCEE5.CPENG-7187)
+4. *Enhancing pavement distress segmentation model with diffusion-based generative AI: a digital twin perspective* — **International Journal of Pavement Engineering**, 26(1), 2540076, 2025. DOI: [`10.1080/10298436.2025.2540076`](https://doi.org/10.1080/10298436.2025.2540076)
+5. *Digital twin technology for road pavement* — **Automation in Construction**, 168, 105826, 2024. DOI: [`10.1016/j.autcon.2024.105826`](https://doi.org/10.1016/j.autcon.2024.105826)
+6. *Fully automated pavement crack quantification and PCI estimation via a digital twin-ready vision-based deep learning pipeline* — **Results in Engineering**, 32, 111659, 2026. DOI: [`10.1016/j.rineng.2026.111659`](https://doi.org/10.1016/j.rineng.2026.111659)
+7. *Explainable AI–enhanced pavement deterioration modeling using hybrid classification–regression deep learning architecture* — **Scientific Reports**, 2026 (co-author). DOI: [`10.1038/s41598-026-67842-x`](https://doi.org/10.1038/s41598-026-67842-x)
+8. *Leveraging digital twin technology for data-driven pavement maintenance* — **AM3P Conference Proceedings (Vol. 4, pp. 604–608), TU Wien**, 2025. DOI: [`10.34726/10886`](https://doi.org/10.34726/10886)
+9. *Improving Pavement Distress segmentation with Diffusion-Based Generative AI* — **AM3P Conference Proceedings (Vol. 4, pp. 579–582), TU Wien**, 2025. DOI: [`10.34726/10798`](https://doi.org/10.34726/10798)
+10. *Development of a Management System to Improve the Energy Efficiency of Public Buildings by Integrating IoT and BIM* — **Lean Construction Journal**, 2022, pp. 82–104. DOI: [`10.60164/54i5b7h5h`](https://doi.org/10.60164/54i5b7h5h)
 
-### Manuscripts Under Active Peer Review (10)
+### Manuscripts Under Active Peer Review (10 Works)
 11. *A data-driven optimization framework for network-level pavement maintenance planning* — Submitted to **International Journal of Pavement Engineering**.
 12. *Self-supervised crack segmentation with data-driven severity detection* — Submitted to **IEEE Transactions on Intelligent Transportation Systems**.
 13. *Deep vision-based railway track superstructure condition assessment using YOLOv26: Field validation on Zanjan-Tehran corridor* — Submitted to **Scientific Reports**.
 14. *A complete pipeline for automated pavement distress detection, segmentation, and quantification using a new surface condition index* — Submitted to **Case Studies in Construction Materials**.
 15. *Vehicle-based pavement condition monitoring: A review of evidence, technology readiness, and management integration* — Submitted to **Journal of Traffic and Transportation Engineering**.
 16. *Synchronized 2D–3D edge sensing for automated ASTM D6433 pavement condition assessment: A Baghdad case study* — Submitted to **Measurement**.
-17. *Interpretable machine-vision indices for monitoring sand fouling, ballast whitening and vegetation in Iranian railways* — Submitted to **International Journal of Railway Research**.
-18. *A self-calibrating probabilistic digital twin of road pavement networks with decision-centric tasking of autonomous vehicle fleets* — Submitted to **Smart Infrastructure Journals**.
-19. *A self-updating, two-way building digital twin for grid-interactive operation* — Submitted to **Sustainable Energy, Grids and Networks**.
+17. *Interpretable machine-vision indices for monitoring sand fouling, ballast whitening and vegetation in climatically diverse Iranian railways* — Submitted to **International Journal of Railway Research**.
+18. *A self-calibrating probabilistic digital twin of road pavement networks with decision-centric tasking of autonomous vehicle fleets* — Manuscript Under Review.
+19. *A self-updating, two-way building digital twin for grid-interactive operation: Forecasting equipment faults and jointly optimising energy, peak demand, carbon and maintenance* — Submitted to **Sustainable Energy, Grids and Networks**.
 20. *ARGONet-4D: A maturity-graded digital twin of urban road surfaces that links fleet-sourced 4D reconstruction, foundation-model distress objects, IFC 4.3 semantics, IoT-informed forecasting and prescriptive maintenance* — Submitted to **Innovative Infrastructure Solutions (Springer)**.
 
 ---
 
-## Academic References (All 7 Official Mentors)
-1. **Dr. Amir Golroo** — Associate Professor of Civil & Environmental Engineering, Amirkabir University of Technology (Tehran Polytechnic) | `agolroo@aut.ac.ir`
-2. **Dr. Mehdi Rasti** — Associate Professor of Information Technology & Electrical Engineering, University of Oulu, Finland | `mehdi.rasti@oulu.fi`
-3. **Prof. Rauno Heikkilä** — Professor of Digitalized Construction & Mining Operations, Head of Structures & Construction Technology Unit, University of Oulu, Finland | `rauno.heikkila@oulu.fi`
-4. **Dr. Vahid Shah Hosseini** — Associate Professor of Construction Engineering & Management, Amirkabir University of Technology (Tehran Polytechnic) | `shahhosseini@aut.ac.ir`
-5. **Dr. Ehsan Saghatforoush** — Associate Professor of Construction Economics & Management, Wits University | `ehsan.saghatforoush@wits.ac.za`
-6. **Dr. Hamidreza Abbasianjahromi** — Assistant Professor of Civil Engineering, K. N. Toosi University of Technology | `habasian@kntu.ac.ir`
-7. **Dr. Mohammad Reza Talaghat** — Associate Professor, Department of Chemical, Oil & Gas Engineering, Shiraz University of Technology | `talaghat@sutech.ac.ir`
+## Academic References (All 7 Mentors — Direct Emails Provided Upon Request)
+1. **Dr. Amir Golroo** — Associate Professor of Civil & Environmental Engineering, Amirkabir University of Technology (Tehran Polytechnic) *(Ph.D. Supervisor)*
+2. **Dr. Mehdi Rasti** — Associate Professor of Information Technology & Electrical Engineering, University of Oulu, Finland *(Ph.D. Co-Advisor & Research Collaborator)*
+3. **Prof. Rauno Heikkilä** — Professor of Digitalized Construction & Mining Operations, Head of Structures & Construction Technology Unit, University of Oulu, Finland *(DigiPave Fellowship Host)*
+4. **Dr. Vahid Shah Hosseini** — Associate Professor of Construction Engineering & Management, Amirkabir University of Technology (Tehran Polytechnic) *(Ph.D. Co-Advisor)*
+5. **Dr. Ehsan Saghatforoush** — Associate Professor of Construction Economics & Management, Wits University, South Africa *(M.Sc. Thesis Supervisor & Co-Author)*
+6. **Dr. Hamidreza Abbasianjahromi** — Assistant Professor of Civil Engineering, K. N. Toosi University of Technology *(M.Sc. Advisor & Co-Author)*
+7. **Dr. Mohammad Reza Talaghat** — Associate Professor of Chemical, Oil & Gas Engineering, Shiraz University of Technology *(Senior Academic Advisor)*
+
+*(Reference contact coordinates and official letters are shared directly upon institutional or hiring request to respect academic privacy.)*
 
 ---
 
-## Contact & Coordinates
+## Verified Global Coordinates & Profiles
 - 🌐 **Interactive Portfolio:** [https://atalaghat.github.io/atalaghat/](https://atalaghat.github.io/atalaghat/)
 - 📄 **ORCID:** [0000-0002-1245-4689](https://orcid.org/0000-0002-1245-4689)
-- 🔬 **Google Scholar:** [Mohammad Amin Talaghat (94 Citations · h-index: 4 · i10-index: 1)](https://scholar.google.com/citations?user=QW77YRoAAAAJ)
+- 🔬 **Google Scholar:** [Mohammad Amin Talaghat (103 Citations · h-index: 5 · i10-index: 2)](https://scholar.google.com/citations?user=QW77YRoAAAAJ)
+- 🧭 **OpenAlex:** [A5114479874](https://openalex.org/authors/A5114479874)
+- 🧠 **Semantic Scholar:** [2328711864](https://www.semanticscholar.org/author/2328711864)
 - 📚 **ResearchGate:** [researchgate.net/profile/Mohammad-Talaghat-4](https://www.researchgate.net/profile/Mohammad-Talaghat-4)
 - 💼 **LinkedIn:** [linkedin.com/in/atalaghat](https://www.linkedin.com/in/atalaghat/)
 - 💻 **GitHub:** [github.com/atalaghat](https://github.com/atalaghat)
-- 🚀 **Wellfound Career Profile:** [wellfound.com/u/atalaghat](https://wellfound.com/u/atalaghat)
-- 🎨 **Adobe Behance Portfolio:** [behance.net/atalaghat](https://www.behance.net/atalaghat)
-- 💼 **Contra Freelance Portfolio:** [contra.com/atalaghat](https://contra.com/atalaghat)
-- 🤖 **Kaggle:** [kaggle.com/atalaghat](https://www.kaggle.com/atalaghat)
 - 🤗 **Hugging Face:** [huggingface.co/atalaghat](https://huggingface.co/atalaghat)
-- 💬 **Telegram:** [t.me/atalaghat](https://t.me/atalaghat)
-- 📘 **Facebook:** [facebook.com/amintalaghat](https://facebook.com/amintalaghat)
-- 📧 **Emails:** [atalaghat@aut.ac.ir](mailto:atalaghat@aut.ac.ir) | [atalaghat@gmail.com](mailto:atalaghat@gmail.com)
-- 📱 **Mobile & WhatsApp:** +98 917 188 3502 (Iran) | +358 41 7182 239 (Finland)
+- 🤖 **Kaggle:** [kaggle.com/atalaghat](https://www.kaggle.com/atalaghat)
+- 🧑‍💻 **DEV.to:** [dev.to/atalaghat](https://dev.to/atalaghat)
+- 🎨 **Adobe Behance:** [behance.net/atalaghat](https://www.behance.net/atalaghat)
+- ✍️ **Substack:** [substack.com/@drmohammadamintalaghat](https://substack.com/@drmohammadamintalaghat)
+- 🚀 **Contra:** [contra.com/mohammad_amin_talaghat_mtmhbhg0](https://contra.com/mohammad_amin_talaghat_mtmhbhg0)
+- 🌐 **Wellfound:** [wellfound.com/u/mohammad-amin-talaghat](https://wellfound.com/u/mohammad-amin-talaghat)
+- 📧 **Academic Email:** `atalaghat@aut.ac.ir` *(Additional direct coordinates available via the interactive portfolio.)*
 
 ---
 
 <div dir="rtl" style="font-family: 'Vazirmatn', 'Segoe UI', Tahoma, sans-serif; text-align: right; direction: rtl; line-height: 1.8;">
 
-# بخش فارسی — معرفی، خدمات و سوابق دکتر محمد امین طلاقت
-### متخصص امور فنی و قراردادی | پژوهشگر هوش مصنوعی و دوقلوی دیجیتال و زیرساخت هوشمند
-**دکترای مهندسی و مدیریت ساخت از دانشگاه صنعتی امیرکبیر و دستیار پژوهشی دانشگاه اولو کشور فنلاند**
+# بخش فارسی — معرفی، خدمات و سوابق دکتر محمدامین طلاقت
+### متخصص امور فنی و قراردادی | پژوهشگر هوش مصنوعی، دوقلوی دیجیتال و زیرساخت هوشمند
+**دکتری مهندسی و مدیریت ساخت از دانشگاه صنعتی امیرکبیر و دستیار پژوهشی دانشگاه اولو فنلاند**
 
 ---
 
 ## خلاصه اجرایی و حرفه‌ای
-دانش‌آموخته دوره دکتری تخصصی مهندسی و مدیریت ساخت از دانشگاه صنعتی امیرکبیر (پلی‌تکنیک تهران) و محقق همکار در پروژه بین‌المللی DigiPave دانشگاه اولو فنلاند. فعالیت حرفه‌ای من در نقطه پیوند اجرای مگاپروژه‌های عمرانی، انضباط حقوقی و مالی قراردادها، و فناوری‌های داده‌محور و دوقلوی دیجیتال شکل گرفته است. با بیش از یک دهه تجربه میدانی و ستادی در هدایت دفاتر فنی، مدیریت دعاوی و هم‌زمان انتشار مقالات در ژورنال‌های معتبر نظیر Nature Scientific Reports و Automation in Construction، آماده همکاری مشاوره‌ای و اجرایی در سراسر کشور هستم.
+دکتری مهندسی و مدیریت ساخت از دانشگاه صنعتی امیرکبیر (پلی‌تکنیک تهران، دی ۱۴۰۴) و دستیار پژوهشی در پروژه بین‌المللی DigiPave دانشگاه اولو فنلاند (فلوشیپ پژوهشی دکتری مهر ۱۴۰۳ تا فروردین ۱۴۰۴) هستم. فعالیت حرفه‌ای من در پیوند میان مدیریت اجرایی ساخت، انضباط حقوقی و مالی قراردادها و فناوری‌های داده‌محور و دوقلوی دیجیتال شکل گرفته است. با بیش از هفت سال تجربه میدانی و ستادی در هدایت دفاتر فنی، مدیریت ادعاها و هم‌زمان انتشار مقالات علمی در نشریاتی نظیر *Nature Scientific Reports*، *Automation in Construction* و *ASCE Journal of Computing in Civil Engineering*، برای همکاری مشاوره‌ای و پژوهشی آماده هستم.
 
 ---
 
 ## راهبری اجرایی و شرکت‌های همکار
 
 > **یادداشت تفکیک خدمات و استقلال پژوهشی:**  
-> کلیه خدمات تخصصی ارائه‌شده در این پلتفرم از طریق شرکت‌های تحت راهبری اجرا می‌گردند: **شرکت آرکا نویان** پوشش‌دهنده رسمی پکیج خدمات مهندسی عمران، دفتر فنی و مدیریت ساخت (۱۸ خدمت) است و **وب‌آلفا** مجری پکیج طراحی وب، وردپرس سازمانی و نرم‌افزار ابری (۵ خدمت) می‌باشد. کلیه فعالیت‌های پژوهشی، مقالات ISI و تحقیق و توسعه دانشگاهی به صورت مستقل و در قالب **شخصیت حقیقی** دکتر محمد امین طلاقت ارائه می‌گردد و ارتباطی با شرکت‌های حقوقی ندارد.
+> خدمات تخصصی این پلتفرم در سه محور مجزا ارائه می‌شود: **شرکت توسعه صنعت آرکانویان** خدمات مهندسی عمران، دفتر فنی و مدیریت ساخت (۱۸ خدمت) را پوشش می‌دهد و **وب‌آلفا (WebAlfa)** مجری خدمات طراحی وب، وردپرس سازمانی و پلتفرم‌های ابری (۵ خدمت) است. فعالیت‌های پژوهشی، مقالات علمی، دوقلوی دیجیتال و مدل‌سازی هوش مصنوعی (۵ تخصص) به‌صورت مستقل و در قالب **شخصیت حقیقی** دکتر محمدامین طلاقت انجام می‌شود.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🏢 شرکت مهندسین مشاور و توسعه صنعت آرکا نویان
+### 🏢 شرکت مهندسین مشاور و توسعه صنعت آرکانویان
 **پوشش‌دهنده رسمی: پکیج خدمات مهندسی عمران، دفتر فنی و امور پیمان**  
-*عضو هیئت مدیره و هم‌بنیان‌گذار | مشاور ارشد مهندسی و مدیریت ساخت*
-- **حوزه پوشش خدمات:** پوشش‌دهنده ۱۸ خدمت مهندسی سایت شامل دفتر فنی، متره و برآورد، آنالیز بها، رسیدگی به تاخیرات و ادعا (بخشنامه‌های ۵۰۹۰ و ۱۷۳۰۷۳)، استقرار سیستم‌های کنترل پروژه (PMO & EVM)، مدل‌سازی BIM 4D/5D و محاسبات سازه.
-- **سوابق:** بیش از ۷ سال مشاوره عالی و راهبری در مگاپروژه‌های ساختمانی، تجاری و صنعتی.
-- **پیوند رزومه:** [مشاهده بخش آرکا نویان و خدمات مهندسی](https://atalaghat.github.io/atalaghat/#companies)
+*بنیان‌گذار و مدیرعامل | مشاور ارشد مهندسی و مدیریت ساخت*
+- **حوزه پوشش خدمات:** پوشش‌دهنده ۱۸ خدمت مهندسی سایت شامل دفتر فنی، متره و برآورد، آنالیز بها (بخشنامه ۴۹۵۱ و تکسا)، رسیدگی به تأخیرات و ادعا (بخشنامه‌های ۵۰۹۰ و ۱۷۳۰۷۳ و نشریه ۴۳۱۱)، استقرار نظام‌های کنترل پروژه (PMO و EVM)، مدل‌سازی BIM و محاسبات سازه (ETABS، SAFE، Tekla).
+- **سوابق:** بیش از هفت سال راهبری و مشاوره فنی در پروژه‌های ساختمانی، صنعتی و زیرساختی.
+- **پیوند رزومه:** [مشاهده بخش آرکانویان و خدمات مهندسی](https://atalaghat.github.io/atalaghat/#companies)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🚀 اکوسیستم توسعه فناوری و پلتفرم‌های ابری وب‌آلفا (WebAlfa)
 **پوشش‌دهنده رسمی: پکیج خدمات طراحی وب، وردپرس سازمانی و نرم‌افزار ابری**  
-*بنیان‌گذار و مدیر ارشد فناوری (CTO) | معمار سامانه‌های نرم‌افزاری و ابری*
-- **حوزه پوشش خدمات:** پوشش‌دهنده ۵ خدمت وب سایت شامل طراحی و برنامه‌نویسی وب‌سایت‌های اختصاصی، توسعه وردپرس و المنتور سازمانی با امنیت و سرعت بالا، معماری سامانه‌های ابری و وب‌سرویس‌ها، طراحی رابط کاربری (UI/UX) و بهینه‌سازی فنی سئو.
-- **سوابق:** بیش از ۵۰ سامانه وب و پلتفرم ابری مستقر با تعهد آپ‌تایم و امنیت ۹۹.۹٪.
+*بنیان‌گذار، مدیرفنی (CTO) و مدیر پروژه*
+- **حوزه پوشش خدمات:** پوشش‌دهنده ۵ خدمت وب شامل طراحی و برنامه‌نویسی وب‌سایت‌های اختصاصی، توسعه وردپرس و المنتور سازمانی، پیاده‌سازی سامانه‌های محاسباتی مهندسی و API، طراحی رابط کاربری (UI/UX) و مدیریت میزبانی و امنیت سرور.
 - **پیوند پلتفرم:** [وب‌سایت وب‌آلفا (webalfa.net)](https://webalfa.net/) | [مشاهده خدمات وب](https://atalaghat.github.io/atalaghat/#services)
 
 </td>
@@ -255,69 +269,67 @@ Experienced in connecting executive construction management with cutting-edge da
 
 ---
 
-## سبد خدمات تخصصی و مشاوره‌ای (۲۷ خدمت در ۳ محور)
+## سبد خدمات تخصصی و مشاوره‌ای (۲۸ خدمت در ۳ محور)
 
-### ۱. امور طراحی، مشاوره و دفتر فنی پروژه‌های عمرانی — پوشش شرکت آرکا نویان (۱۸ خدمت)
-- **تهیه آنالیز بها و اسناد مناقصه:** با نرم‌افزار تکسا بر اساس بخشنامه ۴۹۵۱ و ۱۲۳۲۵۷.
+### ۱. امور طراحی، مشاوره و دفتر فنی پروژه‌های عمرانی — پوشش شرکت آرکانویان (۱۸ خدمت)
+- **تهیه آنالیز بها و اسناد مناقصه:** با نرم‌افزار تکسا بر اساس بخشنامه‌های ۴۹۵۱ و ۱۲۳۲۵۷.
 - **تنظیم و دفاع از صورت‌وضعیت‌ها:** صورت‌وضعیت کارکرد موقت و قطعی فهارس‌بهای ابنیه، راه، تأسیسات و نفت و گاز.
-- **صورت‌وضعیت تعدیل آحاد بها:** محاسبه دقیق بر اساس بخشنامه ۱۷۳۰۷۳ و شاخص‌های سازمان برنامه.
-- **کلیم‌های قیمت جدید و اضافه‌کاری:** تصویب اقلام ستاره‌دار و کنترل سقف ۲۵٪ ماده ۲۹ شرایط عمومی پیمان.
+- **صورت‌وضعیت تعدیل آحادبها:** محاسبه دقیق بر اساس بخشنامه ۱۷۳۰۷۳ و شاخص‌های سازمان برنامه و بودجه.
+- **کلیم‌های قیمت جدید و اضافه‌کاری:** تصویب اقلام ستاره‌دار و کنترل سقف ۲۵ درصد ماده ۲۹ شرایط عمومی پیمان (نشریه ۴۳۱۱).
 - **آنالیز درآمد و هزینه (Cash Flow):** موازنه جریان نقدینگی و پیشگیری از ضرر و زیان پیمانکار.
 - **تنظیم صورت‌جلسات کارگاهی:** مستندسازی احجام کارکرد و ثبت عملیات پوشیده.
-- **مدیریت جامع ادعا (Claim Management):** تدوین لوایح ادعا، مذاکره حقوقی و دفاع از حقوق قراردادی.
-- **تهیه ادعاها و لوایح ضرر و زیان و دفاع از لوایح:** ارزیابی و تدوین دقیق خسارت‌های ناشی از تعلیق کارگاه (ماده ۴۹)، بیکاری ماشین‌آلات و پرسنل، تورم و نوسانات ارزی، و دفاع مستند در مراجع کارفرمایی و حل اختلاف.
-- **تحلیل تاخیرات، لایحه تاخیرات و تمدید مدت پیمان:** مدل‌سازی تاخیرات بر مبنای شبکه CPM، تفکیک تاخیرات مجاز و غیرمجاز، و پیاده‌سازی بخشنامه ۵۰۹۰ و ماده ۳۰ شرایط عمومی پیمان.
-- **پیاده‌سازی حوزه‌های مدیریت پروژه و استقرار دفتر PMO:** استقرار نظام‌های ۱۰ گانه PMBOK، طراحی ساختار شکست کار (WBS)، سیستم‌های کنترل هزینه و زمان بر پایه ارزش کسب‌شده (EVM) و داشبوردهای مدیریتی.
-- **متره و برآورد دقیق:** تهیه ریزمتره و لیستوفر فاز ۱، ۲ و ازبیلت.
-- **امور قراردادها و پیمان و رسیدگی:** تفسیر شرایط عمومی پیمان (نشریه ۴۳۱۱) و قراردادهای FIDIC.
-- **گزارش‌های ادواری مدیریتی:** گزارش‌های روزانه، هفتگی، ماهانه و نمودارهای S-Curve پیشرفت فیزیکی/ریالی.
-- **برنامه‌ریزی و کنترل پروژه:** زمان‌بندی تخصصی با MSP و Primavera P6 و ساختار شکست کار (WBS).
+- **مدیریت جامع ادعا (Claim Management):** تدوین لوایح ادعا، مستندسازی قراردادی و دفاع از حقوق پیمانکاران و کارفرمایان.
+- **تهیه ادعاها و لوایح ضرر و زیان:** محاسبه خسارت‌های ناشی از تعلیق کارگاه (ماده ۴۹)، بیکاری ماشین‌آلات و عوامل کارگاهی.
+- **تحلیل تأخیرات، لایحه تأخیرات و تمدید مدت پیمان:** مدل‌سازی تأخیرات در شبکه CPM مطابق بخشنامه ۵۰۹۰، ماده ۳۰ نشریه ۴۳۱۱ و پروتکل SCL 2017.
+- **پیاده‌سازی حوزه‌های مدیریت پروژه و استقرار دفتر PMO:** استقرار ساختار شکست کار (WBS)، مدیریت ارزش کسب‌شده (EVM) و داشبوردهای مدیریتی.
+- **متره و برآورد دقیق:** تهیه ریزمتره و لیستوفر فاز ۱، فاز ۲ و نقشه‌های چون‌ساخت (As-Built).
+- **امور قراردادها و رسیدگی:** ممیزی شرایط عمومی پیمان (نشریه ۴۳۱۱) و قراردادهای بین‌المللی FIDIC 2017/2022.
+- **گزارش‌های ادواری مدیریتی:** گزارش‌های روزانه، هفتگی، ماهانه و نمودارهای S-Curve پیشرفت فیزیکی و ریالی.
+- **برنامه‌ریزی و کنترل پروژه:** زمان‌بندی تخصصی با MS Project و Primavera P6.
 - **طراحی و نقشه‌کشی اتوکد:** نقشه‌های فاز ۱ و ۲ معماری و سازه و اتوماسیون با AutoLISP.
-- **مدل‌سازی BIM و کلش‌دیتکشن:** پیاده‌سازی مدل‌های سه‌بعدی رویت (Revit) و رفع تداخلات با Navisworks.
-- **طراحی و محاسبات سازه:** تحلیل خطی و غیرخطی و کنترل ضوابط استاندارد ۲۸۰۰ با ETABS، SAFE و SAP2000.
-- **شاپ‌دراوینگ تکلا استراکچرز:** مدل‌سازی اتصالات فلزی، استخراج کاتینگ‌شیت و فایل‌های CNC (NC/DSTV).
+- **مدل‌سازی BIM و کلش‌دیتکشن:** مدل‌سازی سه‌بعدی در Autodesk Revit و رفع تداخلات در Navisworks.
+- **طراحی و محاسبات سازه:** تحلیل و کنترل ضوابط استاندارد ۲۸۰۰ (ویرایش چهارم) و مباحث ۷، ۹ و ۱۰ مقررات ملی با ETABS، SAFE و SAP2000.
+- **شاپ‌دراوینگ تکلا استراکچرز:** مدل‌سازی اتصالات فلزی، کاتینگ‌شیت و استخراج فایل‌های CNC (DSTV / NC).
 
 ### ۲. طراحی، توسعه و میزبانی وب، پلتفرم‌های نرم‌افزاری و UI/UX — پوشش وب‌آلفا (۵ خدمت)
-- **وردپرس و المنتور سازمانی:** توسعه وب‌سایت‌های شرکتی با امنیت بالا و سرعت بهینه.
-- **توسعه اختصاصی PHP:** برنامه‌نویسی افزونه‌ها و ویجت‌های اختصاصی مهندسی.
-- **مدیریت هاستینگ و سرور:** پیکربندی cPanel، DirectAdmin، لینوکس، SSL و کلودفلر.
-- **پلتفرم‌های ابری محاسبات مهندسی:** وب‌اپلیکیشن‌های آنلاین متره، تعدیل و گزارش‌گیری.
-- **طراحی رابط کاربری (UI/UX):** پروتوتایپ‌های مدرن، دیزاین‌سیستم و تایپوگرافی اصیل فارسی.
+- **وردپرس و المنتور سازمانی:** توسعه وب‌سایت‌های شرکتی با امنیت و سرعت بهینه.
+- **توسعه اختصاصی PHP:** برنامه‌نویسی افزونه‌ها و قالب‌های اختصاصی و بهینه‌سازی پایگاه داده.
+- **مدیریت هاستینگ و سرور:** پیکربندی cPanel، DirectAdmin، لینوکس، گواهی SSL و شبکه Cloudflare.
+- **پلتفرم‌های ابری محاسبات مهندسی:** وب‌اپلیکیشن‌ها و APIهای آنلاین متره، تعدیل و گزارش‌گیری.
+- **طراحی رابط کاربری (UI/UX):** طراحی سیستم‌های واکنش‌گرا در Figma و Tailwind CSS با تایپوگرافی استاندارد فارسی.
 
-### ۳. امور پژوهشی، مقالات ISI و تحقیق و توسعه (R&D) — شخصیت حقیقی (۵ تخصص محوری)
-- **بینایی ماشین، آشکارسازی و بخش‌بندی عوارض (Detection & Segmentation):** پیاده‌سازی پایپ‌لاین‌های پیشرفته بینایی ماشین با YOLOv8 و YOLOv11، مدل‌های پایه‌ای (Foundation Models)، بخش‌بندی زوال و ترک با هوش مصنوعی مولد بر پایه انتشار (Diffusion Models)، تصویربرداری فروسرخ حرارتی پهپادی و محاسبه کمی شاخص‌های شرایط سطح (PCI/SCI).
-- **مدل‌سازی یادگیری عمیق پیش‌بین و پیش‌بینی سری زمانی (Deep Predictive Modeling):** توسعه مدل‌های ترکیبی Hybrid MLP-LSTM و شبکه‌های باقیمانده عمیق (ResNet) جهت پیش‌بینی دقیق نرخ زوال غیرخطی روسازی، برآورد شدت و تراکم خرابی‌ها و زوال تجهیزات در سامانه‌های متصل به شبکه هوشمند در افق‌های بلندمدت ده‌ساله.
-- **بهینه‌سازی چندهدفه، الگوریتم‌های فراابتکاری و تصمیم‌یار تجویزی (Optimization):** فرموله‌سازی ریاضی مسائل بهینه‌سازی چندهدفه مقید مهندسی، تخصیص بهینه بودجه‌های نگهداری و ترمیم (M&R)، الگوریتم‌های ژنتیک (GA)، ازدحام ذرات (PSO)، الگوریتم‌های NSGA-II/III و بهینه‌سازی توامان هزینه، انرژی و چرخه عمر.
-- **معماری دوقلوی دیجیتال زیرساخت بر پایه استاندارد IFC 4.3 و اینترنت اشیاء (IoT):** پیاده‌سازی چارچوب‌های دوقلوی دیجیتال سایبر-فیزیکی بر بستر open-BIM، یکپارچه‌سازی داده‌های جفت‌شده با مدل‌های ۳بعدی، اتصال بی‌درنگ حسگرهای IoT، بازسازی ۴بعدی حاصل از تصویربرداری و لیدار ناوگان خودرویی و تصمیم‌یار هوشمند.
-- **هدایت پژوهش، نگارش مقالات ISI، حروف‌چینی LaTeX و داوری ژورنال‌ها:** تدوین استراتژیک مقالات علمی در تراز ژورنال‌های Nature Portfolio، Elsevier و ASCE، نگارش ساختار IMRaD، حروف‌چینی بی‌نقص فرمول‌های ریاضی در LaTeX، مدیریت ارجاعات BibTeX و تنظیم نامه‌های پاسخ مستدل به داوران (Rebuttal Letters).
-
----
-
-## معرف‌های برجسته دانشگاهی (۷ معرف رسمی)
-۱. **دکتر امیر گلرو** — دانشیار مهندسی عمران، دانشگاه صنعتی امیرکبیر (استاد راهنمای دکتری) | `agolroo@aut.ac.ir`  
-۲. **دکتر مهدی راستی** — دانشیار فناوری اطلاعات و مهندسی برق، دانشگاه اولو فنلاند (استاد مشاور دکتری) | `mehdi.rasti@oulu.fi`  
-۳. **پروفسور رائونو هایکیلا** — استاد تمام ساخت دیجیتال، دانشگاه اولو فنلاند (سرپرست فلوشیپ اولو) | `rauno.heikkila@oulu.fi`  
-۴. **دکتر وحید شاه‌حسینی** — دانشیار مهندسی و مدیریت ساخت، دانشگاه صنعتی امیرکبیر (استاد مشاور دکتری) | `shahhosseini@aut.ac.ir`  
-۵. **دکتر احسان سقفی‌فروش** — دانشیار مدیریت ساخت، دانشگاه ویتس آفریقای جنوبی | `ehsan.saghatforoush@wits.ac.za`  
-۶. **دکتر حمیدرضا عباسیان جهرمی** — استادیار مهندسی عمران، دانشگاه خواجه نصیرالدین طوسی (استاد راهنمای ارشد) | `habasian@kntu.ac.ir`  
-۷. **دکتر محمدرضا طلاقت** — دانشیار مهندسی شیمی، نفت و گاز، دانشگاه صنعتی شیراز (مشاور عالی علمی) | `talaghat@sutech.ac.ir`
+### ۳. امور پژوهشی، مقالات علمی و هوش مصنوعی (R&D) — شخصیت حقیقی (۵ تخصص محوری)
+- **بینایی ماشین، آشکارسازی و بخش‌بندی عوارض:** پایپ‌لاین‌های YOLOv8/YOLOv11، مدل‌های انتشار مولد (Diffusion Models) و محاسبه خودکار شاخص‌های شرایط سطح روسازی منطبق بر ASTM D6433-23.
+- **مدل‌سازی یادگیری عمیق پیش‌بین:** معماری‌های Hybrid MLP–LSTM و هوش مصنوعی توضیح‌پذیر (SHAP / PDP / ICE) برای پیش‌بینی زوال زیرساخت.
+- **بهینه‌سازی چندهدفه و تصمیم‌یار تجویزی:** الگوریتم‌های فراابتکاری (GA، PSO، NSGA-II/III، GWO) برای تخصیص بودجه نگهداری در سطح شبکه.
+- **معماری دوقلوی دیجیتال زیرساخت بر پایه IFC 4.3 و IoT:** پیاده‌سازی چارچوب‌های استاندارد ISO 16739-1:2024 (IFC 4.3) و ISO 23247:2021 در ارتباط با داده‌های حسی.
+- **نگارش و حروف‌چینی مقالات علمی و LaTeX:** ساختاردهی IMRaD و نگارش فنی مطابق معیارهای نشریات معتبر بین‌المللی.
 
 ---
 
-## راه‌های ارتباطی
+## معرف‌های علمی و اساتید برجسته (۷ معرف)
+۱. **دکتر امیر گلرو** — دانشیار مهندسی عمران، دانشگاه صنعتی امیرکبیر (استاد راهنمای دکتری)  
+۲. **دکتر مهدی راستی** — دانشیار فناوری اطلاعات و مهندسی برق، دانشگاه اولو فنلاند (استاد مشاور دکتری)  
+۳. **پروفسور رائونو هایکیلا** — استاد تمام ساخت دیجیتال، دانشگاه اولو فنلاند (سرپرست فلوشیپ اولو)  
+۴. **دکتر وحید شاه‌حسینی** — دانشیار مهندسی و مدیریت ساخت، دانشگاه صنعتی امیرکبیر (استاد مشاور دکتری)  
+۵. **دکتر احسان سقفی‌فروش** — دانشیار مدیریت ساخت، دانشگاه ویتس آفریقای جنوبی (استاد راهنمای ارشد)  
+۶. **دکتر حمیدرضا عباسیان جهرمی** — استادیار مهندسی عمران، دانشگاه صنعتی خواجه نصیرالدین طوسی  
+۷. **دکتر محمدرضا طلاقت** — دانشیار مهندسی شیمی، نفت و گاز، دانشگاه صنعتی شیراز  
+
+*(نشانی‌های ایمیل و توصیه‌نامه‌های رسمی در صورت درخواست سازمانی یا دانشگاهی ارائه می‌شود.)*
+
+---
+
+## شناسه‌ها و پیوندهای معتبر
 - 🌐 **پورتفولیو آنلاین تحت وب:** [https://atalaghat.github.io/atalaghat/](https://atalaghat.github.io/atalaghat/)
-- 🔬 **گوگل اسکولار (استنادات علمی):** [Google Scholar Profile](https://scholar.google.com/citations?user=QW77YRoAAAAJ)
-- 📚 **ریسرچ‌گیت (پروفایل پژوهشی):** [ResearchGate Profile](https://www.researchgate.net/profile/Mohammad-Talaghat-4)
 - 📄 **شناسه بین‌المللی ارکید:** [ORCID: 0000-0002-1245-4689](https://orcid.org/0000-0002-1245-4689)
-- 💼 **لینکدین (ارتباط حرفه‌ای):** [LinkedIn Profile](https://www.linkedin.com/in/atalaghat/)
-- 💻 **گیت‌هاب (مخازن کد):** [GitHub Profile](https://github.com/atalaghat)
-- 🚀 **پروفایل استخدام بین‌المللی ولمفاند:** [Wellfound Profile](https://wellfound.com/u/atalaghat)
-- 🎨 **پورتفولیوی تخصصی ادوبی بهنس:** [Adobe Behance Profile](https://www.behance.net/atalaghat)
-- 💼 **پورتفولیوی فریلنسری بین‌المللی کنترا:** [Contra Profile](https://contra.com/atalaghat)
-- 🤖 **کگل و هاگینگ‌فیس:** [Kaggle](https://www.kaggle.com/atalaghat) | [Hugging Face](https://huggingface.co/atalaghat)
-- 💬 **تلگرام و فیسبوک:** [Telegram](https://t.me/atalaghat) | [Facebook](https://facebook.com/amintalaghat)
-- 📱 **تلفن همراه و واتساپ مستقیم:** ۰۹۱۷۱۸۸۳۵۰۲ (+989171883502)
-- 📱 **شماره تماس بین‌المللی (فنلاند):** +358417182239
-- 📧 **ایمیل‌های رسمی:** `atalaghat@aut.ac.ir` | `atalaghat@gmail.com`
+- 🔬 **گوگل اسکولار (۱۰۳ استناد · h-index: 5 · i10-index: 2):** [Google Scholar Profile](https://scholar.google.com/citations?user=QW77YRoAAAAJ)
+- 🧭 **اپن‌الکس (OpenAlex):** [A5114479874](https://openalex.org/authors/A5114479874)
+- 🧠 **سمانتیک اسکالر:** [2328711864](https://www.semanticscholar.org/author/2328711864)
+- 📚 **ریسرچ‌گیت:** [ResearchGate Profile](https://www.researchgate.net/profile/Mohammad-Talaghat-4)
+- 💼 **لینکدین:** [LinkedIn Profile](https://www.linkedin.com/in/atalaghat/)
+- 💻 **گیت‌هاب و کدها:** [GitHub](https://github.com/atalaghat) | [Hugging Face](https://huggingface.co/atalaghat) | [Kaggle](https://www.kaggle.com/atalaghat) | [DEV.to](https://dev.to/atalaghat)
+- 🎨 **بهنس و شبکه‌های بین‌المللی:** [Behance](https://www.behance.net/atalaghat) | [Substack](https://substack.com/@drmohammadamintalaghat) | [Contra](https://contra.com/mohammad_amin_talaghat_mtmhbhg0) | [Wellfound](https://wellfound.com/u/mohammad-amin-talaghat)
+- 📧 **ایمیل دانشگاهی:** `atalaghat@aut.ac.ir`
 
 </div>
