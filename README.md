@@ -205,7 +205,7 @@ Over **7+ years** of combined industry and research experience connecting practi
 ---
 
 ## Verified Global Coordinates & Profiles
-- 🌐 **Interactive Portfolio:** [https://atalaghat.github.io/atalaghat/](https://atalaghat.github.io/atalaghat/)
+- 🌐 **Interactive Portfolio:** [https://atalaghat.github.io/](https://atalaghat.github.io/) *(Mirror: [atalaghat.github.io/atalaghat](https://atalaghat.github.io/atalaghat/))*
 - 📄 **ORCID:** [0000-0002-1245-4689](https://orcid.org/0000-0002-1245-4689)
 - 🌐 **Wikidata Knowledge Graph:** [Q142318296](https://www.wikidata.org/wiki/Q142318296)
 - 🔬 **Google Scholar:** [Mohammad Amin Talaghat (103 Citations · h-index: 5 · i10-index: 2)](https://scholar.google.com/citations?user=QW77YRoAAAAJ)
