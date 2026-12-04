@@ -25,7 +25,7 @@
 
 </div>
 
-🌐 **Official Interactive Executive Portfolio:** [https://atalaghat.github.io/atalaghat/](https://atalaghat.github.io/atalaghat/)
+🌐 **Official Interactive Executive Portfolio:** [https://atalaghat.github.io/](https://atalaghat.github.io/)
 
 ---
 
@@ -50,7 +50,7 @@ Over **7+ years** of combined industry and research experience connecting practi
 *Founder & Chief Executive Officer (CEO) | Senior Construction Management Advisor*
 - **Service Coverage:** Delivers the 18 civil engineering services across Technical Office, Quantity Takeoff (QTO) & Price Analysis (Taksa / Circular 4951), Contract Administration & Delay Claims (Publication 4311, Circulars 5090 & 173073, SCL Protocol 2nd Ed. 2017, FIDIC 2017/2022), PMO & EVM Project Controls (MSP / Primavera P6), BIM Modeling (Revit / AutoCAD), Structural Engineering (ETABS / SAFE / SAP2000), and Steel Detailing (Tekla Structures).
 - **Track Record:** 7+ years of technical office and construction management governance across commercial, residential, industrial, and water infrastructure projects.
-- **Link:** [Arka Noyan Profile & Services](https://atalaghat.github.io/atalaghat/#companies)
+- **Link:** [Arka Noyan Profile & Services](https://atalaghat.github.io/#companies)
 
 </td>
 <td width="50%" valign="top">
@@ -60,7 +60,7 @@ Over **7+ years** of combined industry and research experience connecting practi
 *Founder, Chief Technology Officer (CTO) & Project Manager*
 - **Service Coverage:** Delivers the 5 web and digital services across Enterprise WordPress & Elementor Engineering, Custom PHP Plugin & Backend Development, Server & Cloud Hosting Administration, Engineering Calculation Web Portals & APIs, and Responsive UI/UX Systems (Figma & Tailwind CSS).
 - **Track Record:** Bespoke engineering web portals, corporate CMS systems, and automated technical calculation interfaces built for reliability and Core Web Vitals performance.
-- **Link:** [WebAlfa Official Portal](https://webalfa.net/) | [Web Services Package](https://atalaghat.github.io/atalaghat/#services)
+- **Link:** [WebAlfa Official Portal](https://webalfa.net/) | [Web Services Package](https://atalaghat.github.io/#services)
 
 </td>
 </tr>
@@ -252,7 +252,7 @@ Over **7+ years** of combined industry and research experience connecting practi
 *بنیان‌گذار و مدیرعامل | مشاور ارشد مهندسی و مدیریت ساخت*
 - **حوزه پوشش خدمات:** پوشش‌دهنده ۱۸ خدمت مهندسی سایت شامل دفتر فنی، متره و برآورد، آنالیز بها (بخشنامه ۴۹۵۱ و تکسا)، رسیدگی به تأخیرات و ادعا (بخشنامه‌های ۵۰۹۰ و ۱۷۳۰۷۳ و نشریه ۴۳۱۱)، استقرار نظام‌های کنترل پروژه (PMO و EVM)، مدل‌سازی BIM و محاسبات سازه (ETABS، SAFE، Tekla).
 - **سوابق:** بیش از هفت سال راهبری و مشاوره فنی در پروژه‌های ساختمانی، صنعتی و زیرساختی.
-- **پیوند رزومه:** [مشاهده بخش آرکانویان و خدمات مهندسی](https://atalaghat.github.io/atalaghat/#companies)
+- **پیوند رزومه:** [مشاهده بخش آرکانویان و خدمات مهندسی](https://atalaghat.github.io/#companies)
 
 </td>
 <td width="50%" valign="top">
@@ -261,7 +261,7 @@ Over **7+ years** of combined industry and research experience connecting practi
 **پوشش‌دهنده رسمی: پکیج خدمات طراحی وب، وردپرس سازمانی و نرم‌افزار ابری**  
 *بنیان‌گذار، مدیرفنی (CTO) و مدیر پروژه*
 - **حوزه پوشش خدمات:** پوشش‌دهنده ۵ خدمت وب شامل طراحی و برنامه‌نویسی وب‌سایت‌های اختصاصی، توسعه وردپرس و المنتور سازمانی، پیاده‌سازی سامانه‌های محاسباتی مهندسی و API، طراحی رابط کاربری (UI/UX) و مدیریت میزبانی و امنیت سرور.
-- **پیوند پلتفرم:** [وب‌سایت وب‌آلفا (webalfa.net)](https://webalfa.net/) | [مشاهده خدمات وب](https://atalaghat.github.io/atalaghat/#services)
+- **پیوند پلتفرم:** [وب‌سایت وب‌آلفا (webalfa.net)](https://webalfa.net/) | [مشاهده خدمات وب](https://atalaghat.github.io/#services)
 
 </td>
 </tr>
@@ -321,7 +321,7 @@ Over **7+ years** of combined industry and research experience connecting practi
 ---
 
 ## شناسه‌ها و پیوندهای معتبر
-- 🌐 **پورتفولیو آنلاین تحت وب:** [https://atalaghat.github.io/atalaghat/](https://atalaghat.github.io/atalaghat/)
+- 🌐 **پورتفولیو آنلاین تحت وب:** [https://atalaghat.github.io/](https://atalaghat.github.io/)
 - 📄 **شناسه بین‌المللی ارکید:** [ORCID: 0000-0002-1245-4689](https://orcid.org/0000-0002-1245-4689)
 - 🔬 **گوگل اسکولار (۱۰۳ استناد · h-index: 5 · i10-index: 2):** [Google Scholar Profile](https://scholar.google.com/citations?user=QW77YRoAAAAJ)
 - 🧭 **اپن‌الکس (OpenAlex):** [A5114479874](https://openalex.org/authors/A5114479874)
