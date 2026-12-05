@@ -337,6 +337,193 @@
         @media (prefers-reduced-motion: reduce) {
             .aurora-orb-a, .aurora-orb-b, .text-gradient-emerald, .avatar-glow { animation: none !important; }
         }
+
+        /* === OBSIDIAN KINETIC AWWWARDS ENGINE (SHARED) === */
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+            background-image:
+                linear-gradient(rgba(52, 211, 153, 0.032) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(52, 211, 153, 0.032) 1px, transparent 1px);
+            background-size: 48px 48px;
+            mask-image: radial-gradient(ellipse 85% 75% at 50% 25%, #000 35%, transparent 100%);
+            -webkit-mask-image: radial-gradient(ellipse 85% 75% at 50% 25%, #000 35%, transparent 100%);
+        }
+        #cursor-aura {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 460px;
+            height: 460px;
+            margin-left: -230px;
+            margin-top: -230px;
+            border-radius: 9999px;
+            pointer-events: none;
+            z-index: 1;
+            opacity: 0;
+            background: radial-gradient(circle, rgba(16, 185, 129, 0.10) 0%, rgba(6, 182, 212, 0.05) 38%, transparent 70%);
+            transition: opacity 0.4s ease;
+            will-change: transform;
+        }
+        /* Click Sonar Ripple */
+        .sonar-pulse {
+            position: fixed;
+            border-radius: 9999px;
+            pointer-events: none;
+            z-index: 95;
+            border: 1.5px solid rgba(52, 211, 153, 0.55);
+            box-shadow: 0 0 18px rgba(34, 211, 238, 0.35);
+            transform: translate(-50%, -50%) scale(0.15);
+            width: 110px;
+            height: 110px;
+            animation: sonarExpand 0.68s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        @keyframes sonarExpand {
+            0% { transform: translate(-50%, -50%) scale(0.12); opacity: 0.75; }
+            100% { transform: translate(-50%, -50%) scale(1.65); opacity: 0; }
+        }
+        /* Holographic 3D Tilt Card */
+        .holo-card {
+            transform-style: preserve-3d;
+            transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+            will-change: transform;
+        }
+        .holo-card::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            pointer-events: none;
+            opacity: 0;
+            background: radial-gradient(360px circle at var(--gx, 50%) var(--gy, 50%), rgba(255, 255, 255, 0.14), rgba(52, 211, 153, 0.09) 35%, transparent 65%);
+            transition: opacity 0.3s ease;
+        }
+        .holo-card:hover::after { opacity: 1; }
+        /* Infinite Kinetic Marquee */
+        .kinetic-marquee-wrap {
+            position: relative;
+            overflow: hidden;
+            mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+            -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+        }
+        .kinetic-marquee-track {
+            display: flex;
+            width: max-content;
+            gap: 0.85rem;
+            animation: marqueeScroll 38s linear infinite;
+        }
+        .kinetic-marquee-wrap:hover .kinetic-marquee-track {
+            animation-play-state: paused;
+        }
+        @keyframes marqueeScroll {
+            0% { transform: translate3d(0, 0, 0); }
+            100% { transform: translate3d(-50%, 0, 0); }
+        }
+        html[dir="rtl"] .kinetic-marquee-track {
+            animation-name: marqueeScrollRtl;
+        }
+        @keyframes marqueeScrollRtl {
+            0% { transform: translate3d(0, 0, 0); }
+            100% { transform: translate3d(50%, 0, 0); }
+        }
+        /* Kinetic Staggered Scroll Reveal (JS-armed so crawlers always see content) */
+        .kinetic-armed {
+            opacity: 0;
+            transform: translate3d(0, 26px, 0) scale(0.985);
+            transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+            transition-delay: var(--stagger-d, 0ms);
+        }
+        .kinetic-armed.kinetic-in {
+            opacity: 1;
+            transform: translate3d(0, 0, 0) scale(1);
+        }
+        /* Kinetic Role Cursor Blink */
+        @keyframes caretBlink {
+            0%, 49% { opacity: 1; }
+            50%, 100% { opacity: 0; }
+        }
+        .kinetic-caret {
+            display: inline-block;
+            width: 2px;
+            height: 1em;
+            background: #34d399;
+            margin-inline-start: 3px;
+            vertical-align: -2px;
+            animation: caretBlink 0.9s steps(1) infinite;
+        }
+        /* Floating Section Dot-Rail */
+        #section-dot-rail {
+            position: fixed;
+            top: 50%;
+            inset-inline-end: 18px;
+            transform: translateY(-50%);
+            z-index: 45;
+            display: none;
+            flex-direction: column;
+            gap: 10px;
+            padding: 10px 7px;
+            border-radius: 9999px;
+            background: rgba(9, 13, 22, 0.72);
+            backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+        }
+        @media (min-width: 1280px) {
+            #section-dot-rail { display: flex; }
+        }
+        .rail-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 9999px;
+            background: rgba(148, 163, 184, 0.42);
+            transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+            position: relative;
+        }
+        .rail-dot:hover {
+            background: #22d3ee;
+            transform: scale(1.35);
+        }
+        .rail-dot.is-active {
+            height: 22px;
+            background: linear-gradient(180deg, #34d399, #22d3ee);
+            box-shadow: 0 0 10px rgba(52, 211, 153, 0.85);
+        }
+        .rail-dot::before {
+            content: attr(data-label);
+            position: absolute;
+            top: 50%;
+            inset-inline-end: 20px;
+            transform: translateY(-50%) translateX(6px);
+            opacity: 0;
+            pointer-events: none;
+            white-space: nowrap;
+            font-size: 11px;
+            font-weight: 600;
+            color: #e2e8f0;
+            background: rgba(9, 13, 22, 0.92);
+            border: 1px solid rgba(52, 211, 153, 0.35);
+            padding: 3px 9px;
+            border-radius: 8px;
+            transition: opacity 0.2s ease, transform 0.2s ease;
+        }
+        .rail-dot:hover::before {
+            opacity: 1;
+            transform: translateY(-50%) translateX(0);
+        }
+        /* Subtle Icon Spring Lift on Card Hover */
+        .glass-card:hover svg {
+            transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        @media (prefers-reduced-motion: reduce) {
+            #cursor-aura, .sonar-pulse { display: none !important; }
+            .kinetic-marquee-track { animation: none !important; }
+            .kinetic-armed { opacity: 1 !important; transform: none !important; transition: none !important; }
+            .holo-card { transform: none !important; }
+        }
+
     </style>
 </head>
 <body class="relative min-h-screen selection:bg-emerald-500 selection:text-navy-950 font-en">
@@ -346,6 +533,7 @@
     <div id="scroll-progress" aria-hidden="true"></div>
     <div class="aurora-orb-a" aria-hidden="true"></div>
     <div class="aurora-orb-b" aria-hidden="true"></div>
+    <div id="cursor-aura" aria-hidden="true"></div>
 
     <!-- Top Navigation Bar -->
     <nav class="sticky top-0 z-50 glass-panel border-b border-white/10 px-4 sm:px-8 py-3.5 transition-all">
@@ -432,6 +620,12 @@
                     <span class="block" data-i18n="hero_title_1">Intelligent Engineering Leadership</span>
                     <span class="text-gradient-emerald block mt-1" data-i18n="hero_title_2">From Contract Rigor to Digital Twin Innovation</span>
                 </h1>
+
+                <!-- Kinetic Live Role Ticker -->
+                <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-xl bg-white/[0.03] border border-emerald-500/25 text-xs sm:text-sm font-mono text-emerald-300">
+                    <span class="text-cyan-400 font-bold">&gt;_</span>
+                    <span id="kinetic-role-ticker">Contracts &amp; Technical Affairs Specialist</span><span class="kinetic-caret" aria-hidden="true"></span>
+                </div>
 
                 <!-- Executive Bio Paragraphs (Clean, Uncluttered, Inspiring) -->
                 <div class="space-y-4 text-slate-300 leading-relaxed text-sm sm:text-base">
@@ -521,7 +715,7 @@
 
                 <!-- Primary Action Buttons (Consultation Booking & CV Downloads) -->
                 <div class="flex flex-wrap items-center gap-3 pt-3">
-                    <a href="#consultation" class="px-6 py-3 rounded-xl bg-emerald-500 text-navy-950 font-bold text-sm hover:bg-emerald-400 transition-all shadow-lg shadow-emerald-500/25 flex items-center gap-2">
+                    <a href="#consultation" class="btn-sheen px-6 py-3 rounded-xl bg-emerald-500 text-navy-950 font-bold text-sm hover:bg-emerald-400 transition-all shadow-lg shadow-emerald-500/25 flex items-center gap-2">
                         <i data-lucide="calendar-check" class="w-4 h-4"></i>
                         <span data-i18n="hero_cta_book">Request Consultation & Engagement</span>
                     </a>
@@ -533,13 +727,17 @@
                         <i data-lucide="download" class="w-4 h-4 text-cyan-400"></i>
                         <span data-i18n="hero_cta_cv_fa">Download Persian CV (PDF)</span>
                     </a>
+                    <a href="profiles.html" id="hero-profiles-cta" class="px-4 py-3 rounded-xl bg-cyan-500/10 border border-cyan-500/35 text-cyan-300 hover:bg-cyan-500/20 hover:text-white font-semibold text-xs transition-all flex items-center gap-2">
+                        <i data-lucide="sparkles" class="w-4 h-4 text-emerald-400"></i>
+                        <span data-i18n="hero_cta_profiles">33 Verified Profiles Hub</span>
+                    </a>
                 </div>
 
             </div>
 
             <!-- Right Column: Interactive 3D Card with Profile Picture & Key Numbers -->
             <div class="lg:col-span-4">
-                <div class="glass-card rounded-3xl p-6 border-white/10 space-y-6 relative group shadow-2xl">
+                <div id="hero-holo-card" class="glass-card holo-card rounded-3xl p-6 border-white/10 space-y-6 relative group shadow-2xl">
                     
                     <!-- Portrait with Animated Glow Ring -->
                     <div class="relative w-48 h-48 mx-auto rounded-3xl overflow-hidden p-[3px] shadow-2xl shadow-emerald-500/20 group-hover:scale-105 transition-transform duration-500">
@@ -595,6 +793,37 @@
 
         
                 <!-- 2. EXECUTIVE COMPANIES SECTION: 2 PREMIER CORPORATE VENTURES -->
+        
+        <!-- KINETIC CREDENTIAL & TECH MARQUEE -->
+        <section id="kinetic-credential-marquee" aria-label="Verified Credentials & Engineering Stack" class="!mt-10 !mb-0">
+            <div class="kinetic-marquee-wrap py-2">
+                <div class="kinetic-marquee-track">
+                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl glass-card border border-white/10 text-xs font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Amirkabir Univ. of Technology (Ph.D.)</span>
+                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl glass-card border border-white/10 text-xs font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>University of Oulu · DigiPave (Finland)</span>
+                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl glass-card border border-white/10 text-xs font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Wikidata Knowledge Graph · Q142318296</span>
+                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl glass-card border border-white/10 text-xs font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>ORCID · 0000-0002-1245-4689</span>
+                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl glass-card border border-white/10 text-xs font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>103 Google Scholar Citations · h-index 5</span>
+                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl glass-card border border-white/10 text-xs font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Founder & CEO · Arka Noyan</span>
+                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl glass-card border border-white/10 text-xs font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>Founder & CTO · WebAlfa</span>
+                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl glass-card border border-white/10 text-xs font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>Taksa · Iran Price Lists · FIDIC / 4311</span>
+                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl glass-card border border-white/10 text-xs font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Tekla Structures · Revit BIM · Civil 3D</span>
+                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl glass-card border border-white/10 text-xs font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>PyTorch · YOLOv8/v11 · Pavement Digital Twins</span>
+                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl glass-card border border-white/10 text-xs font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>Primavera P6 · MS Project · EVM</span>
+                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl glass-card border border-white/10 text-xs font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Amirkabir Univ. of Technology (Ph.D.)</span>
+                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl glass-card border border-white/10 text-xs font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>University of Oulu · DigiPave (Finland)</span>
+                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl glass-card border border-white/10 text-xs font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Wikidata Knowledge Graph · Q142318296</span>
+                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl glass-card border border-white/10 text-xs font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>ORCID · 0000-0002-1245-4689</span>
+                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl glass-card border border-white/10 text-xs font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>103 Google Scholar Citations · h-index 5</span>
+                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl glass-card border border-white/10 text-xs font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Founder & CEO · Arka Noyan</span>
+                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl glass-card border border-white/10 text-xs font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>Founder & CTO · WebAlfa</span>
+                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl glass-card border border-white/10 text-xs font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>Taksa · Iran Price Lists · FIDIC / 4311</span>
+                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl glass-card border border-white/10 text-xs font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Tekla Structures · Revit BIM · Civil 3D</span>
+                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl glass-card border border-white/10 text-xs font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>PyTorch · YOLOv8/v11 · Pavement Digital Twins</span>
+                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl glass-card border border-white/10 text-xs font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>Primavera P6 · MS Project · EVM</span>
+                </div>
+            </div>
+        </section>
+
         <section id="companies" class="space-y-8 reveal-fade-up scroll-mt-24">
             <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-white/10 pb-6">
                 <div>
@@ -2536,6 +2765,203 @@ function openServiceModal(serviceId) {
             if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeCmd();
         });
         if (window.lucide) lucide.createIcons();
+    })();
+    </script>
+
+    <!-- Floating Section Dot-Rail Navigator (Desktop) -->
+    <aside id="section-dot-rail" aria-label="Section quick navigation">
+        <a href="#about" class="rail-dot is-active" data-section="about" data-label="Hero"></a>
+        <a href="#companies" class="rail-dot" data-section="companies" data-label="01 · Companies"></a>
+        <a href="#services" class="rail-dot" data-section="services" data-label="02 · Services"></a>
+        <a href="#experience" class="rail-dot" data-section="experience" data-label="03 · Experience"></a>
+        <a href="#projects" class="rail-dot" data-section="projects" data-label="04 · Projects"></a>
+        <a href="#skills" class="rail-dot" data-section="skills" data-label="05 · Skills"></a>
+        <a href="#publications" class="rail-dot" data-section="publications" data-label="06 · Papers"></a>
+        <a href="#education" class="rail-dot" data-section="education" data-label="07 · Education"></a>
+        <a href="#consultation" class="rail-dot" data-section="consultation" data-label="08 · Consult"></a>
+        <a href="#references" class="rail-dot" data-section="references" data-label="09 · References"></a>
+    </aside>
+
+    <script>
+    (function initObsidianKineticEngine() {
+        const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const finePointer = window.matchMedia('(pointer: fine)').matches;
+
+        // 1. Silky 60fps Lerp Cursor Aura
+        const aura = document.getElementById('cursor-aura');
+        if (aura && finePointer && !reduced) {
+            let tx = window.innerWidth / 2, ty = window.innerHeight / 2;
+            let cx = tx, cy = ty, active = false;
+            window.addEventListener('mousemove', (e) => {
+                tx = e.clientX; ty = e.clientY;
+                if (!active) { active = true; aura.style.opacity = '1'; }
+            }, { passive: true });
+            document.addEventListener('mouseleave', () => { active = false; aura.style.opacity = '0'; });
+            function tickAura() {
+                cx += (tx - cx) * 0.12;
+                cy += (ty - cy) * 0.12;
+                aura.style.transform = `translate3d(${cx.toFixed(1)}px, ${cy.toFixed(1)}px, 0)`;
+                requestAnimationFrame(tickAura);
+            }
+            requestAnimationFrame(tickAura);
+        }
+
+        // 2. Click LiDAR Sonar Pulse
+        if (!reduced) {
+            document.addEventListener('click', (e) => {
+                if (e.target.closest('input, textarea, select')) return;
+                const pulse = document.createElement('div');
+                pulse.className = 'sonar-pulse';
+                pulse.style.left = e.clientX + 'px';
+                pulse.style.top = e.clientY + 'px';
+                document.body.appendChild(pulse);
+                setTimeout(() => pulse.remove(), 700);
+            }, { passive: true });
+        }
+
+        // 3. Holographic 3D Tilt on Hero Card & Subtle 3D Tilt on Featured Cards
+        if (finePointer && !reduced) {
+            const holo = document.getElementById('hero-holo-card');
+            if (holo) {
+                holo.addEventListener('mousemove', (e) => {
+                    const r = holo.getBoundingClientRect();
+                    const x = (e.clientX - r.left) / r.width;
+                    const y = (e.clientY - r.top) / r.height;
+                    const rx = (0.5 - y) * 11;
+                    const ry = (x - 0.5) * 11;
+                    holo.style.transform = `perspective(1000px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg) translateY(-4px)`;
+                    holo.style.setProperty('--gx', (x * 100).toFixed(1) + '%');
+                    holo.style.setProperty('--gy', (y * 100).toFixed(1) + '%');
+                });
+                holo.addEventListener('mouseleave', () => { holo.style.transform = ''; });
+            }
+
+            // Delegated micro-tilt on major grid cards
+            let activeCard = null;
+            document.addEventListener('mousemove', (e) => {
+                const card = e.target.closest('#companies .glass-card, #projects-grid > .glass-card, #services-grid > .glass-card, #references-grid > .glass-card');
+                if (activeCard && activeCard !== card) {
+                    activeCard.style.transform = '';
+                    activeCard = null;
+                }
+                if (!card) return;
+                activeCard = card;
+                const r = card.getBoundingClientRect();
+                const rx = ((0.5 - (e.clientY - r.top) / r.height) * 5).toFixed(2);
+                const ry = (((e.clientX - r.left) / r.width - 0.5) * 5).toFixed(2);
+                card.style.transform = `perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg) translateY(-4px)`;
+            }, { passive: true });
+            document.addEventListener('mouseleave', () => {
+                if (activeCard) { activeCard.style.transform = ''; activeCard = null; }
+            });
+        }
+
+        // 4. Kinetic Bilingual Role Typewriter
+        const tickerEl = document.getElementById('kinetic-role-ticker');
+        if (tickerEl && !reduced) {
+            const rolesEn = [
+                'Contracts & Technical Affairs Specialist',
+                'AI & Pavement Digital Twin Researcher',
+                'Founder & CEO, Arka Noyan',
+                'Founder & CTO, WebAlfa'
+            ];
+            const rolesFa = [
+                'متخصص ارشد دفتر فنی، امور پیمان و دعاوی',
+                'پژوهشگر هوش مصنوعی و دوقلوی دیجیتال روسازی',
+                'بنیان‌گذار و مدیرعامل آرکانویان',
+                'بنیان‌گذار و مدیر فنی وب‌آلفا'
+            ];
+            let rIdx = 0, ch = rolesEn[0].length, deleting = true;
+            setTimeout(function step() {
+                const list = document.documentElement.lang === 'fa' ? rolesFa : rolesEn;
+                const current = list[rIdx % list.length];
+                if (deleting) {
+                    ch = Math.max(0, ch - 1);
+                    tickerEl.textContent = current.slice(0, ch);
+                    if (ch === 0) {
+                        deleting = false;
+                        rIdx = (rIdx + 1) % list.length;
+                        setTimeout(step, 260);
+                        return;
+                    }
+                    setTimeout(step, 24);
+                } else {
+                    ch = Math.min(current.length, ch + 1);
+                    tickerEl.textContent = current.slice(0, ch);
+                    if (ch >= current.length) {
+                        deleting = true;
+                        setTimeout(step, 2200);
+                        return;
+                    }
+                    setTimeout(step, 46);
+                }
+            }, 2400);
+        }
+
+        // 5. Animated Count-Up KPIs
+        const counters = document.querySelectorAll('.counter-num[data-target]');
+        if (counters.length && !reduced) {
+            const ioCount = new IntersectionObserver((entries) => {
+                entries.forEach((en) => {
+                    if (!en.isIntersecting) return;
+                    const el = en.target;
+                    ioCount.unobserve(el);
+                    const target = parseInt(el.dataset.target, 10) || 0;
+                    const dur = 1100;
+                    const start = performance.now();
+                    function frame(now) {
+                        const t = Math.min(1, (now - start) / dur);
+                        const eased = 1 - Math.pow(1 - t, 3);
+                        el.textContent = Math.round(eased * target);
+                        if (t < 1) requestAnimationFrame(frame);
+                        else el.textContent = target;
+                    }
+                    requestAnimationFrame(frame);
+                });
+            }, { threshold: 0.35 });
+            counters.forEach(c => ioCount.observe(c));
+        }
+
+        // 6. Cinematic Staggered Scroll Reveal Choreography
+        if (!reduced && 'IntersectionObserver' in window) {
+            const revealTargets = Array.from(document.querySelectorAll('main > section:not(#about):not(#kinetic-credential-marquee)'));
+            const ioSec = new IntersectionObserver((entries) => {
+                entries.forEach((en) => {
+                    if (en.isIntersecting) {
+                        en.target.classList.add('kinetic-in');
+                        ioSec.unobserve(en.target);
+                    }
+                });
+            }, { threshold: 0.06, rootMargin: '0px 0px -40px 0px' });
+
+            revealTargets.forEach((sec) => {
+                if (sec.getBoundingClientRect().top > window.innerHeight * 0.95) {
+                    sec.classList.add('kinetic-armed');
+                    ioSec.observe(sec);
+                }
+            });
+        }
+
+        // 7. Floating Dot-Rail Active Sync
+        const railDots = Array.from(document.querySelectorAll('#section-dot-rail .rail-dot'));
+        const railSecs = railDots.map(d => document.getElementById(d.dataset.section)).filter(Boolean);
+        function updateRail() {
+            const y = window.scrollY + 220;
+            let activeId = 'about';
+            railSecs.forEach(s => { if (s.offsetTop <= y) activeId = s.id; });
+            railDots.forEach(d => d.classList.toggle('is-active', d.dataset.section === activeId));
+        }
+        window.addEventListener('scroll', updateRail, { passive: true });
+        updateRail();
+
+        // Update hero_cta_profiles label on language switch
+        const langBtn = document.getElementById('lang-toggle-btn');
+        function syncProfilesCtaLang() {
+            const el = document.querySelector('[data-i18n="hero_cta_profiles"]');
+            if (el) el.textContent = document.documentElement.lang === 'fa' ? 'هاب ۳۳ پروفایل تاییدشده' : '33 Verified Profiles Hub';
+        }
+        if (langBtn) langBtn.addEventListener('click', () => setTimeout(syncProfilesCtaLang, 40));
+        syncProfilesCtaLang();
     })();
     </script>
 </body>

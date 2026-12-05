@@ -146,12 +146,200 @@
     @media (prefers-reduced-motion: reduce) {
       .aurora-a, .aurora-b, .shimmer-title, .avatar-ring { animation: none !important; }
     }
+
+        /* === OBSIDIAN KINETIC AWWWARDS ENGINE (SHARED) === */
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+            background-image:
+                linear-gradient(rgba(52, 211, 153, 0.032) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(52, 211, 153, 0.032) 1px, transparent 1px);
+            background-size: 48px 48px;
+            mask-image: radial-gradient(ellipse 85% 75% at 50% 25%, #000 35%, transparent 100%);
+            -webkit-mask-image: radial-gradient(ellipse 85% 75% at 50% 25%, #000 35%, transparent 100%);
+        }
+        #cursor-aura {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 460px;
+            height: 460px;
+            margin-left: -230px;
+            margin-top: -230px;
+            border-radius: 9999px;
+            pointer-events: none;
+            z-index: 1;
+            opacity: 0;
+            background: radial-gradient(circle, rgba(16, 185, 129, 0.10) 0%, rgba(6, 182, 212, 0.05) 38%, transparent 70%);
+            transition: opacity 0.4s ease;
+            will-change: transform;
+        }
+        /* Click Sonar Ripple */
+        .sonar-pulse {
+            position: fixed;
+            border-radius: 9999px;
+            pointer-events: none;
+            z-index: 95;
+            border: 1.5px solid rgba(52, 211, 153, 0.55);
+            box-shadow: 0 0 18px rgba(34, 211, 238, 0.35);
+            transform: translate(-50%, -50%) scale(0.15);
+            width: 110px;
+            height: 110px;
+            animation: sonarExpand 0.68s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        @keyframes sonarExpand {
+            0% { transform: translate(-50%, -50%) scale(0.12); opacity: 0.75; }
+            100% { transform: translate(-50%, -50%) scale(1.65); opacity: 0; }
+        }
+        /* Holographic 3D Tilt Card */
+        .holo-card {
+            transform-style: preserve-3d;
+            transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+            will-change: transform;
+        }
+        .holo-card::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            pointer-events: none;
+            opacity: 0;
+            background: radial-gradient(360px circle at var(--gx, 50%) var(--gy, 50%), rgba(255, 255, 255, 0.14), rgba(52, 211, 153, 0.09) 35%, transparent 65%);
+            transition: opacity 0.3s ease;
+        }
+        .holo-card:hover::after { opacity: 1; }
+        /* Infinite Kinetic Marquee */
+        .kinetic-marquee-wrap {
+            position: relative;
+            overflow: hidden;
+            mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+            -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+        }
+        .kinetic-marquee-track {
+            display: flex;
+            width: max-content;
+            gap: 0.85rem;
+            animation: marqueeScroll 38s linear infinite;
+        }
+        .kinetic-marquee-wrap:hover .kinetic-marquee-track {
+            animation-play-state: paused;
+        }
+        @keyframes marqueeScroll {
+            0% { transform: translate3d(0, 0, 0); }
+            100% { transform: translate3d(-50%, 0, 0); }
+        }
+        html[dir="rtl"] .kinetic-marquee-track {
+            animation-name: marqueeScrollRtl;
+        }
+        @keyframes marqueeScrollRtl {
+            0% { transform: translate3d(0, 0, 0); }
+            100% { transform: translate3d(50%, 0, 0); }
+        }
+        /* Kinetic Staggered Scroll Reveal (JS-armed so crawlers always see content) */
+        .kinetic-armed {
+            opacity: 0;
+            transform: translate3d(0, 26px, 0) scale(0.985);
+            transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+            transition-delay: var(--stagger-d, 0ms);
+        }
+        .kinetic-armed.kinetic-in {
+            opacity: 1;
+            transform: translate3d(0, 0, 0) scale(1);
+        }
+        /* Kinetic Role Cursor Blink */
+        @keyframes caretBlink {
+            0%, 49% { opacity: 1; }
+            50%, 100% { opacity: 0; }
+        }
+        .kinetic-caret {
+            display: inline-block;
+            width: 2px;
+            height: 1em;
+            background: #34d399;
+            margin-inline-start: 3px;
+            vertical-align: -2px;
+            animation: caretBlink 0.9s steps(1) infinite;
+        }
+        /* Floating Section Dot-Rail */
+        #section-dot-rail {
+            position: fixed;
+            top: 50%;
+            inset-inline-end: 18px;
+            transform: translateY(-50%);
+            z-index: 45;
+            display: none;
+            flex-direction: column;
+            gap: 10px;
+            padding: 10px 7px;
+            border-radius: 9999px;
+            background: rgba(9, 13, 22, 0.72);
+            backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+        }
+        @media (min-width: 1280px) {
+            #section-dot-rail { display: flex; }
+        }
+        .rail-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 9999px;
+            background: rgba(148, 163, 184, 0.42);
+            transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+            position: relative;
+        }
+        .rail-dot:hover {
+            background: #22d3ee;
+            transform: scale(1.35);
+        }
+        .rail-dot.is-active {
+            height: 22px;
+            background: linear-gradient(180deg, #34d399, #22d3ee);
+            box-shadow: 0 0 10px rgba(52, 211, 153, 0.85);
+        }
+        .rail-dot::before {
+            content: attr(data-label);
+            position: absolute;
+            top: 50%;
+            inset-inline-end: 20px;
+            transform: translateY(-50%) translateX(6px);
+            opacity: 0;
+            pointer-events: none;
+            white-space: nowrap;
+            font-size: 11px;
+            font-weight: 600;
+            color: #e2e8f0;
+            background: rgba(9, 13, 22, 0.92);
+            border: 1px solid rgba(52, 211, 153, 0.35);
+            padding: 3px 9px;
+            border-radius: 8px;
+            transition: opacity 0.2s ease, transform 0.2s ease;
+        }
+        .rail-dot:hover::before {
+            opacity: 1;
+            transform: translateY(-50%) translateX(0);
+        }
+        /* Subtle Icon Spring Lift on Card Hover */
+        .glass-card:hover svg {
+            transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        @media (prefers-reduced-motion: reduce) {
+            #cursor-aura, .sonar-pulse { display: none !important; }
+            .kinetic-marquee-track { animation: none !important; }
+            .kinetic-armed { opacity: 1 !important; transform: none !important; transition: none !important; }
+            .holo-card { transform: none !important; }
+        }
+
   </style>
 </head>
 <body class="font-sans antialiased min-h-screen relative">
   <div id="scroll-progress"></div>
   <div class="aurora-a" aria-hidden="true"></div>
   <div class="aurora-b" aria-hidden="true"></div>
+  <div id="cursor-aura" aria-hidden="true"></div>
   <canvas id="bgCanvas" class="fixed inset-0 w-full h-full pointer-events-none z-0 opacity-75"></canvas>
 
   <header class="sticky top-0 z-30 border-b border-white/10 bg-[#05070d]/85 backdrop-blur-xl">
@@ -174,7 +362,7 @@
 
   <main class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-10 space-y-8">
     <!-- Hero Identity Card -->
-    <section class="glass-card rounded-3xl p-6 sm:p-8 relative overflow-hidden">
+    <section id="prof-holo-hero" class="glass-card holo-card rounded-3xl p-6 sm:p-8 relative overflow-hidden">
       <div class="absolute -right-24 -top-24 w-72 h-72 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none"></div>
       <div class="absolute -left-24 -bottom-24 w-72 h-72 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
       <div class="relative flex flex-col md:flex-row items-start md:items-center gap-6">
@@ -190,6 +378,62 @@
           <p class="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-3xl" id="heroSub">
             Ph.D. Construction Engineering &amp; Management (Amirkabir Univ. of Technology) · Research Assistant, Univ. of Oulu (DigiPave) · Founder &amp; CEO, Arka Noyan · Founder &amp; CTO, WebAlfa · 103 Google Scholar Citations (h-index: 5) · Wikidata Q142318296.
           </p>
+          <div id="prof-kpi-strip" class="grid grid-cols-2 sm:grid-cols-5 gap-2.5 pt-3">
+            <div class="px-3 py-2 rounded-2xl bg-[#05070d]/65 border border-emerald-500/20 text-center">
+              <div class="text-lg font-black text-emerald-400 font-mono prof-counter" data-target="33">33</div>
+              <div class="text-[10px] text-slate-400" data-kpi-en="Verified Links" data-kpi-fa="لینک تاییدشده">Verified Links</div>
+            </div>
+            <div class="px-3 py-2 rounded-2xl bg-[#05070d]/65 border border-cyan-500/20 text-center">
+              <div class="text-lg font-black text-cyan-400 font-mono prof-counter" data-target="8">8</div>
+              <div class="text-[10px] text-slate-400" data-kpi-en="Academic & KG" data-kpi-fa="آکادمیک و گراف">Academic &amp; KG</div>
+            </div>
+            <div class="px-3 py-2 rounded-2xl bg-[#05070d]/65 border border-purple-500/20 text-center">
+              <div class="text-lg font-black text-purple-400 font-mono prof-counter" data-target="13">13</div>
+              <div class="text-[10px] text-slate-400" data-kpi-en="Tech, AI & Biz" data-kpi-fa="تک، AI و بیزینس">Tech, AI &amp; Biz</div>
+            </div>
+            <div class="px-3 py-2 rounded-2xl bg-[#05070d]/65 border border-amber-500/20 text-center">
+              <div class="text-lg font-black text-amber-400 font-mono prof-counter" data-target="4">4</div>
+              <div class="text-[10px] text-slate-400" data-kpi-en="Social & Direct" data-kpi-fa="اجتماعی و مستقیم">Social &amp; Direct</div>
+            </div>
+            <div class="px-3 py-2 rounded-2xl bg-[#05070d]/65 border border-white/10 text-center col-span-2 sm:col-span-1">
+              <div class="text-lg font-black text-white font-mono prof-counter" data-target="8">8</div>
+              <div class="text-[10px] text-slate-400" data-kpi-en="Iranian Platforms" data-kpi-fa="پلتفرم‌های ایرانی">Iranian Platforms</div>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-2.5 pt-2">
+            <button id="openShareIdentityBtn" type="button" class="px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs transition-all shadow-lg shadow-emerald-500/20 inline-flex items-center gap-1.5">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+              <span id="shareIdentityLabel">Quick Share Verified Identity</span>
+            </button>
+            <button id="profCmdTriggerInline" type="button" class="px-3.5 py-2 rounded-xl bg-white/5 hover:bg-cyan-500/20 border border-white/10 hover:border-cyan-500/40 text-cyan-300 font-mono text-xs transition-all inline-flex items-center gap-1.5">
+              <span>⌘K</span>
+              <span id="quickJumpInlineLabel">Quick Jump</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Verification Signals Marquee -->
+    <section id="prof-kinetic-marquee" aria-label="Verified Identity Signals">
+      <div class="kinetic-marquee-wrap py-1">
+        <div class="kinetic-marquee-track">
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-2xl glass-card border border-white/10 text-[11px] font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Wikidata Q142318296 Verified</span>
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-2xl glass-card border border-white/10 text-[11px] font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>ORCID 0000-0002-1245-4689</span>
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-2xl glass-card border border-white/10 text-[11px] font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Google Scholar · 103 Citations</span>
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-2xl glass-card border border-white/10 text-[11px] font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>ParsCoders Gold · 10/10 Rating</span>
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-2xl glass-card border border-white/10 text-[11px] font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>Quera 100% Verified</span>
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-2xl glass-card border border-white/10 text-[11px] font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>CafeProzhe · 6/6 Portfolios</span>
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-2xl glass-card border border-white/10 text-[11px] font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>Hugging Face · Diffusion AI</span>
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-2xl glass-card border border-white/10 text-[11px] font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>GitHub · Open Digital Twins</span>
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-2xl glass-card border border-white/10 text-[11px] font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Wikidata Q142318296 Verified</span>
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-2xl glass-card border border-white/10 text-[11px] font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>ORCID 0000-0002-1245-4689</span>
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-2xl glass-card border border-white/10 text-[11px] font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Google Scholar · 103 Citations</span>
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-2xl glass-card border border-white/10 text-[11px] font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>ParsCoders Gold · 10/10 Rating</span>
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-2xl glass-card border border-white/10 text-[11px] font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>Quera 100% Verified</span>
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-2xl glass-card border border-white/10 text-[11px] font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>CafeProzhe · 6/6 Portfolios</span>
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-2xl glass-card border border-white/10 text-[11px] font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>Hugging Face · Diffusion AI</span>
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-2xl glass-card border border-white/10 text-[11px] font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>GitHub · Open Digital Twins</span>
         </div>
       </div>
     </section>
@@ -465,6 +709,201 @@
         });
       });
     })();
+  </script>
+
+  <!-- Quick Share Verified Identity Modal -->
+  <div id="shareIdentityModal" class="fixed inset-0 z-[130] hidden items-center justify-center p-4 bg-[#05070d]/85 backdrop-blur-md">
+    <div class="glass-card w-full max-w-lg rounded-3xl border border-emerald-500/35 p-6 space-y-4 shadow-2xl">
+      <div class="flex items-center justify-between gap-3 border-b border-white/10 pb-3">
+        <div>
+          <h2 class="text-base font-extrabold text-white" id="shareModalTitle">Verified Identity Card</h2>
+          <p class="text-[11px] text-slate-400" id="shareModalSub">1-click copy canonical links &amp; scholarly identifiers</p>
+        </div>
+        <button id="closeShareModal" type="button" class="p-2 rounded-xl bg-white/5 hover:bg-white/15 text-slate-300">✕</button>
+      </div>
+      <div class="space-y-2.5 text-xs">
+        <div class="flex items-center justify-between gap-2 p-3 rounded-2xl bg-[#05070d]/70 border border-white/10">
+          <div class="min-w-0"><div class="text-[10px] text-emerald-400 font-bold">Official Portfolio</div><div class="font-mono text-slate-200 truncate">https://atalaghat.github.io/</div></div>
+          <button type="button" data-quick-copy="https://atalaghat.github.io/" class="px-3 py-1.5 rounded-xl bg-emerald-500/15 hover:bg-emerald-500 text-emerald-300 hover:text-slate-950 font-bold transition-all shrink-0">Copy</button>
+        </div>
+        <div class="flex items-center justify-between gap-2 p-3 rounded-2xl bg-[#05070d]/70 border border-white/10">
+          <div class="min-w-0"><div class="text-[10px] text-cyan-400 font-bold">Verified 33 Profiles Hub</div><div class="font-mono text-slate-200 truncate">https://atalaghat.github.io/profiles.html</div></div>
+          <button type="button" data-quick-copy="https://atalaghat.github.io/profiles.html" class="px-3 py-1.5 rounded-xl bg-cyan-500/15 hover:bg-cyan-500 text-cyan-300 hover:text-slate-950 font-bold transition-all shrink-0">Copy</button>
+        </div>
+        <div class="flex items-center justify-between gap-2 p-3 rounded-2xl bg-[#05070d]/70 border border-white/10">
+          <div class="min-w-0"><div class="text-[10px] text-emerald-400 font-bold">Wikidata Knowledge Graph</div><div class="font-mono text-slate-200 truncate">https://www.wikidata.org/wiki/Q142318296</div></div>
+          <button type="button" data-quick-copy="https://www.wikidata.org/wiki/Q142318296" class="px-3 py-1.5 rounded-xl bg-emerald-500/15 hover:bg-emerald-500 text-emerald-300 hover:text-slate-950 font-bold transition-all shrink-0">Copy</button>
+        </div>
+        <div class="flex items-center justify-between gap-2 p-3 rounded-2xl bg-[#05070d]/70 border border-white/10">
+          <div class="min-w-0"><div class="text-[10px] text-amber-400 font-bold">ORCID Researcher ID</div><div class="font-mono text-slate-200 truncate">https://orcid.org/0000-0002-1245-4689</div></div>
+          <button type="button" data-quick-copy="https://orcid.org/0000-0002-1245-4689" class="px-3 py-1.5 rounded-xl bg-amber-500/15 hover:bg-amber-500 text-amber-300 hover:text-slate-950 font-bold transition-all shrink-0">Copy</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Unified Command Palette (Ctrl+K) for profiles.html -->
+  <div id="prof-cmd-palette" class="fixed inset-0 z-[130] hidden items-start justify-center pt-20 px-4 bg-[#05070d]/82 backdrop-blur-md">
+    <div class="glass-card w-full max-w-xl rounded-3xl border border-emerald-500/35 shadow-2xl overflow-hidden">
+      <div class="flex items-center gap-3 px-5 py-4 border-b border-white/10">
+        <svg class="w-4 h-4 text-emerald-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="prof-cmd-input" type="text" placeholder="Search 33 profiles or jump to Main Portfolio... (ESC)" class="w-full bg-transparent text-sm text-white placeholder-slate-400 focus:outline-none">
+        <kbd class="px-2 py-0.5 text-[10px] font-mono rounded-lg bg-white/10 text-slate-300">ESC</kbd>
+      </div>
+      <div id="prof-cmd-results" class="max-h-80 overflow-y-auto p-2 space-y-1"></div>
+    </div>
+  </div>
+
+  <button id="prof-cmd-fab" type="button" title="Quick Jump (Ctrl+K)" class="fixed bottom-6 end-6 z-40 px-3.5 py-2 rounded-2xl glass-card border border-cyan-500/40 text-cyan-300 hover:text-white hover:bg-cyan-500/20 shadow-xl flex items-center gap-2 text-xs font-mono transition-all">
+    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+    <span>⌘K</span>
+  </button>
+
+  <script>
+  (function initProfilesKineticEngine() {
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const finePointer = window.matchMedia('(pointer: fine)').matches;
+
+    // 1. Silky Lerp Cursor Aura
+    const aura = document.getElementById('cursor-aura');
+    if (aura && finePointer && !reduced) {
+      let tx = window.innerWidth / 2, ty = window.innerHeight / 2, cx = tx, cy = ty, active = false;
+      window.addEventListener('mousemove', (e) => {
+        tx = e.clientX; ty = e.clientY;
+        if (!active) { active = true; aura.style.opacity = '1'; }
+      }, { passive: true });
+      document.addEventListener('mouseleave', () => { active = false; aura.style.opacity = '0'; });
+      function tick() {
+        cx += (tx - cx) * 0.12; cy += (ty - cy) * 0.12;
+        aura.style.transform = `translate3d(${cx.toFixed(1)}px, ${cy.toFixed(1)}px, 0)`;
+        requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    }
+
+    // 2. Click LiDAR Sonar Pulse
+    if (!reduced) {
+      document.addEventListener('click', (e) => {
+        if (e.target.closest('input, button')) return;
+        const pulse = document.createElement('div');
+        pulse.className = 'sonar-pulse';
+        pulse.style.left = e.clientX + 'px';
+        pulse.style.top = e.clientY + 'px';
+        document.body.appendChild(pulse);
+        setTimeout(() => pulse.remove(), 700);
+      }, { passive: true });
+    }
+
+    // 3. Holographic 3D Tilt on Hero Identity Card
+    const heroCard = document.getElementById('prof-holo-hero');
+    if (heroCard && finePointer && !reduced) {
+      heroCard.addEventListener('mousemove', (e) => {
+        const r = heroCard.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width;
+        const y = (e.clientY - r.top) / r.height;
+        heroCard.style.transform = `perspective(1200px) rotateX(${((0.5 - y) * 5).toFixed(2)}deg) rotateY(${((x - 0.5) * 5).toFixed(2)}deg)`;
+        heroCard.style.setProperty('--gx', (x * 100).toFixed(1) + '%');
+        heroCard.style.setProperty('--gy', (y * 100).toFixed(1) + '%');
+      });
+      heroCard.addEventListener('mouseleave', () => { heroCard.style.transform = ''; });
+    }
+
+    // 4. Eased Count-Up KPIs
+    if (!reduced) {
+      document.querySelectorAll('.prof-counter[data-target]').forEach((el) => {
+        const target = parseInt(el.dataset.target, 10) || 0;
+        const start = performance.now(), dur = 950;
+        function step(now) {
+          const t = Math.min(1, (now - start) / dur);
+          el.textContent = Math.round((1 - Math.pow(1 - t, 3)) * target);
+          if (t < 1) requestAnimationFrame(step); else el.textContent = target;
+        }
+        requestAnimationFrame(step);
+      });
+    }
+
+    // 5. Quick Share Modal
+    const shareModal = document.getElementById('shareIdentityModal');
+    const openShare = document.getElementById('openShareIdentityBtn');
+    const closeShare = document.getElementById('closeShareModal');
+    if (openShare && shareModal) {
+      openShare.addEventListener('click', () => { shareModal.classList.remove('hidden'); shareModal.classList.add('flex'); });
+      closeShare.addEventListener('click', () => { shareModal.classList.add('hidden'); shareModal.classList.remove('flex'); });
+      shareModal.addEventListener('click', (e) => { if (e.target === shareModal) { shareModal.classList.add('hidden'); shareModal.classList.remove('flex'); } });
+      shareModal.querySelectorAll('[data-quick-copy]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          navigator.clipboard.writeText(btn.dataset.quickCopy).catch(() => {});
+          const toast = document.getElementById('copyToast');
+          if (toast) {
+            toast.textContent = document.documentElement.lang === 'fa' ? 'کپی شد!' : 'Copied to clipboard!';
+            toast.style.opacity = '1';
+            toast.style.transform = 'translate(-50%, 0)';
+            setTimeout(() => { toast.style.opacity = '0'; toast.style.transform = 'translate(-50%, 16px)'; }, 1800);
+          }
+        });
+      });
+    }
+
+    // 6. Unified Command Palette (Ctrl+K)
+    const cmdModal = document.getElementById('prof-cmd-palette');
+    const cmdInput = document.getElementById('prof-cmd-input');
+    const cmdRes = document.getElementById('prof-cmd-results');
+    const cmdFab = document.getElementById('prof-cmd-fab');
+    const cmdInline = document.getElementById('profCmdTriggerInline');
+
+    function renderProfCmd(q) {
+      const term = (q || '').trim().toLowerCase();
+      const isFa = document.documentElement.lang === 'fa';
+      const navItems = [
+        { label: '← Back to Main Portfolio (Hero)', fa: '← بازگشت به پورتفولیوی اصلی', url: './', tag: 'Portfolio' },
+        { label: 'Main Portfolio · 12 Landmark Projects', fa: 'پورتفولیوی اصلی · ۱۲ پروژه شاخص', url: './#projects', tag: 'Portfolio' },
+        { label: 'Main Portfolio · 20 Scientific Works', fa: 'پورتفولیوی اصلی · ۲۰ اثر علمی', url: './#publications', tag: 'Portfolio' },
+        { label: 'Main Portfolio · Request Consultation', fa: 'پورتفولیوی اصلی · درخواست مشاوره', url: './#consultation', tag: 'Portfolio' }
+      ];
+      const profItems = (typeof profiles !== 'undefined' ? profiles : []).map(p => ({
+        label: p.en, fa: p.fa, url: p.url, tag: p.cat
+      }));
+      const all = navItems.concat(profItems).filter(it => !term || (it.label + ' ' + it.fa + ' ' + it.url + ' ' + it.tag).toLowerCase().includes(term));
+      cmdRes.innerHTML = all.slice(0, 16).map(it => `
+        <a href="${it.url}" ${it.url.startsWith('http') ? 'target="_blank" rel="noopener"' : ''} class="flex items-center justify-between gap-3 px-4 py-2.5 rounded-xl hover:bg-emerald-500/15 text-xs text-slate-200 hover:text-emerald-300 transition-colors">
+          <span class="font-semibold truncate">${isFa ? it.fa : it.label}</span>
+          <span class="px-2 py-0.5 rounded-lg bg-white/5 text-[10px] font-mono text-slate-400 shrink-0">${it.tag}</span>
+        </a>
+      `).join('') || '<div class="px-4 py-6 text-center text-xs text-slate-500">No matches</div>';
+    }
+    function openProfCmd() {
+      cmdModal.classList.remove('hidden'); cmdModal.classList.add('flex');
+      cmdInput.value = ''; renderProfCmd(''); setTimeout(() => cmdInput.focus(), 30);
+    }
+    function closeProfCmd() {
+      cmdModal.classList.add('hidden'); cmdModal.classList.remove('flex');
+    }
+    if (cmdFab) cmdFab.addEventListener('click', openProfCmd);
+    if (cmdInline) cmdInline.addEventListener('click', openProfCmd);
+    if (cmdModal) cmdModal.addEventListener('click', (e) => { if (e.target === cmdModal) closeProfCmd(); });
+    if (cmdInput) cmdInput.addEventListener('input', (e) => renderProfCmd(e.target.value));
+    window.addEventListener('keydown', (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); openProfCmd(); }
+      if (e.key === 'Escape') {
+        if (cmdModal && !cmdModal.classList.contains('hidden')) closeProfCmd();
+        if (shareModal && !shareModal.classList.contains('hidden')) { shareModal.classList.add('hidden'); shareModal.classList.remove('flex'); }
+      }
+    });
+
+    // Sync KPI labels & buttons when language toggles
+    const langBtn = document.getElementById('langToggle');
+    function syncExtraLang() {
+      const isFa = document.documentElement.lang === 'fa';
+      document.querySelectorAll('[data-kpi-en]').forEach(el => {
+        el.textContent = isFa ? el.dataset.kpiFa : el.dataset.kpiEn;
+      });
+      const sh = document.getElementById('shareIdentityLabel');
+      if (sh) sh.textContent = isFa ? 'اشتراک‌گذاری سریع هویت رسمی' : 'Quick Share Verified Identity';
+      const qj = document.getElementById('quickJumpInlineLabel');
+      if (qj) qj.textContent = isFa ? 'پرش سریع' : 'Quick Jump';
+    }
+    if (langBtn) langBtn.addEventListener('click', () => setTimeout(syncExtraLang, 40));
+  })();
   </script>
 </body>
 </html>
