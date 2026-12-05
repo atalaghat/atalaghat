@@ -343,6 +343,9 @@
 
     <!-- Particle Network Canvas Background -->
     <canvas id="bg-canvas" class="fixed inset-0 pointer-events-none z-0 opacity-30"></canvas>
+    <div id="scroll-progress" aria-hidden="true"></div>
+    <div class="aurora-orb-a" aria-hidden="true"></div>
+    <div class="aurora-orb-b" aria-hidden="true"></div>
 
     <!-- Top Navigation Bar -->
     <nav class="sticky top-0 z-50 glass-panel border-b border-white/10 px-4 sm:px-8 py-3.5 transition-all">
@@ -2435,7 +2438,7 @@ function openServiceModal(serviceId) {
     <script>
     (function initLuxuryEnhancements() {
         // 1. ScrollSpy Active Nav Highlight
-        const navLinks = Array.from(document.querySelectorAll('header nav a[href^="#"]'));
+        const navLinks = Array.from(document.querySelectorAll('nav a[href^="#"]'));
         const sections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
         function updateSpy() {
             const y = window.scrollY + 140;
@@ -2443,8 +2446,27 @@ function openServiceModal(serviceId) {
             sections.forEach(sec => { if (sec.offsetTop <= y) activeId = '#' + sec.id; });
             navLinks.forEach(a => a.classList.toggle('nav-active', a.getAttribute('href') === activeId));
         }
-        window.addEventListener('scroll', updateSpy, { passive: true });
-        updateSpy();
+        const progressBar = document.getElementById('scroll-progress');
+        function updateScrollUI() {
+            updateSpy();
+            if (progressBar) {
+                const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+                progressBar.style.width = Math.min(100, (window.scrollY / maxScroll) * 100).toFixed(2) + '%';
+            }
+        }
+        window.addEventListener('scroll', updateScrollUI, { passive: true });
+        updateScrollUI();
+
+        // Cursor-tracking spotlight on all .glass-card elements (delegated, zero-overhead)
+        if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            document.addEventListener('mousemove', (e) => {
+                const card = e.target.closest('.glass-card');
+                if (!card) return;
+                const r = card.getBoundingClientRect();
+                card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+                card.style.setProperty('--my', (e.clientY - r.top) + 'px');
+            }, { passive: true });
+        }
 
         // 2. Subtle Magnetic Hover Pull on Primary CTAs
         if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
