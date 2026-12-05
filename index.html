@@ -368,9 +368,9 @@
                 <a href="#companies" class="hover:text-emerald-400 transition-colors" data-i18n="nav_companies">Companies</a>
                 <a href="#services" class="hover:text-emerald-400 transition-colors" data-i18n="nav_services">Services</a>
                 <a href="#experience" class="hover:text-emerald-400 transition-colors" data-i18n="nav_experience">Experience</a>
-                <a href="#projects" class="hover:text-emerald-400 transition-colors" data-i18n="nav_projects">Projects (12)</a>
+                <a href="#projects" class="hover:text-emerald-400 transition-colors whitespace-nowrap" data-i18n="nav_projects">Projects (12)</a>
                 <a href="#skills" class="hover:text-emerald-400 transition-colors" data-i18n="nav_skills">Skills</a>
-                <a href="#publications" class="hover:text-emerald-400 transition-colors" data-i18n="nav_pubs">Papers (20)</a>
+                <a href="#publications" class="hover:text-emerald-400 transition-colors whitespace-nowrap" data-i18n="nav_pubs">Papers (20)</a>
                 <a href="#education" class="hover:text-emerald-400 transition-colors" data-i18n="nav_edu">Education</a>
                 <a href="#consultation" class="hover:text-emerald-400 transition-colors" data-i18n="nav_consultation">Consult</a>
                 <a href="#references" class="hover:text-emerald-400 transition-colors" data-i18n="nav_refs">References</a>
@@ -2438,7 +2438,7 @@ function openServiceModal(serviceId) {
     <script>
     (function initLuxuryEnhancements() {
         // 1. ScrollSpy Active Nav Highlight
-        const navLinks = Array.from(document.querySelectorAll('nav a[href^="#"]'));
+        const navLinks = Array.from(document.querySelectorAll('nav a[href^="#"]:not([href="#about"])'));
         const sections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
         function updateSpy() {
             const y = window.scrollY + 140;
