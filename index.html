@@ -524,6 +524,107 @@
             .holo-card { transform: none !important; }
         }
 
+
+        /* === AWWWARDS MASTERPIECE LAYER (SHARED) === */
+        @property --beam-angle {
+            syntax: '<angle>';
+            initial-value: 0deg;
+            inherits: false;
+        }
+        @keyframes beamSpin {
+            0% { --beam-angle: 0deg; }
+            100% { --beam-angle: 360deg; }
+        }
+        .beam-border {
+            position: relative;
+            z-index: 1;
+        }
+        .beam-border::before {
+            content: '';
+            position: absolute;
+            inset: -1px;
+            border-radius: inherit;
+            padding: 1.5px;
+            background: conic-gradient(
+                from var(--beam-angle),
+                transparent 0deg,
+                transparent 250deg,
+                rgba(52, 211, 153, 0.85) 295deg,
+                rgba(34, 211, 238, 0.95) 330deg,
+                rgba(129, 140, 248, 0.75) 350deg,
+                transparent 360deg
+            );
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            pointer-events: none;
+            animation: beamSpin 5.5s linear infinite;
+            opacity: 0.78;
+            transition: opacity 0.3s ease;
+        }
+        .beam-border:hover::before {
+            opacity: 1;
+        }
+        /* Floating Circular Progress Back-to-Top */
+        #btt-ring-btn {
+            position: fixed;
+            bottom: 7.5rem;
+            inset-inline-end: 1.5rem;
+            z-index: 44;
+            width: 42px;
+            height: 42px;
+            border-radius: 9999px;
+            background: rgba(9, 13, 22, 0.82);
+            backdrop-filter: blur(12px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            pointer-events: none;
+            transform: translateY(12px) scale(0.9);
+            transition: opacity 0.3s ease, transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+            box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+        }
+        #btt-ring-btn.is-shown {
+            opacity: 1;
+            pointer-events: auto;
+            transform: translateY(0) scale(1);
+        }
+        #btt-ring-btn:hover {
+            transform: translateY(-3px) scale(1.06);
+            box-shadow: 0 12px 30px rgba(16, 185, 129, 0.3);
+        }
+        #btt-ring-btn svg.ring-svg {
+            position: absolute;
+            inset: 0;
+            transform: rotate(-90deg);
+        }
+        /* Radar Polygon Animation */
+        .radar-poly {
+            transition: all 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+            transform-origin: 180px 180px;
+        }
+        .radar-node {
+            cursor: pointer;
+            transition: r 0.2s ease, filter 0.2s ease;
+        }
+        .radar-node:hover {
+            filter: drop-shadow(0 0 8px #34d399);
+        }
+        /* Sound Active Pulse */
+        .sound-on {
+            border-color: rgba(52, 211, 153, 0.55) !important;
+            color: #34d399 !important;
+            background: rgba(16, 185, 129, 0.14) !important;
+        }
+        /* Experience Timeline Glow Spine */
+        #experience-timeline {
+            position: relative;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .beam-border::before { animation: none !important; opacity: 0.35; }
+        }
+
     </style>
 </head>
 <body class="relative min-h-screen selection:bg-emerald-500 selection:text-navy-950 font-en">
@@ -625,6 +726,28 @@
                 <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-xl bg-white/[0.03] border border-emerald-500/25 text-xs sm:text-sm font-mono text-emerald-300">
                     <span class="text-cyan-400 font-bold">&gt;_</span>
                     <span id="kinetic-role-ticker">Contracts &amp; Technical Affairs Specialist</span><span class="kinetic-caret" aria-hidden="true"></span>
+                </div>
+
+                <!-- Live Dual-Timezone Executive Telemetry & Tactile Audio Toggle -->
+                <div id="live-telemetry-bar" class="flex flex-wrap items-center gap-2 text-[11px] font-mono text-slate-400">
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white/[0.03] border border-white/10">
+                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                        <span>Tehran</span>
+                        <strong id="clock-tehran" class="text-slate-200">--:--</strong>
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white/[0.03] border border-white/10">
+                        <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse"></span>
+                        <span>Oulu, FI</span>
+                        <strong id="clock-oulu" class="text-slate-200">--:--</strong>
+                    </span>
+                    <button id="ui-sound-toggle" type="button" title="Toggle Tactile UI Micro-Sounds" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white/[0.03] border border-white/10 hover:border-emerald-500/40 text-slate-300 transition-all">
+                        <span id="ui-sound-icon">🔇</span>
+                        <span id="ui-sound-label">Sound: Off</span>
+                    </button>
+                    <button id="download-vcard-btn" type="button" title="Save Contact Card (.vcf)" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white/[0.03] border border-white/10 hover:border-cyan-500/40 text-cyan-300 hover:text-white transition-all">
+                        <span>📇</span>
+                        <span id="vcard-btn-label">Save vCard</span>
+                    </button>
                 </div>
 
                 <!-- Executive Bio Paragraphs (Clean, Uncluttered, Inspiring) -->
@@ -737,7 +860,7 @@
 
             <!-- Right Column: Interactive 3D Card with Profile Picture & Key Numbers -->
             <div class="lg:col-span-4">
-                <div id="hero-holo-card" class="glass-card holo-card rounded-3xl p-6 border-white/10 space-y-6 relative group shadow-2xl">
+                <div id="hero-holo-card" class="glass-card holo-card beam-border rounded-3xl p-6 border-white/10 space-y-6 relative group shadow-2xl">
                     
                     <!-- Portrait with Animated Glow Ring -->
                     <div class="relative w-48 h-48 mx-auto rounded-3xl overflow-hidden p-[3px] shadow-2xl shadow-emerald-500/20 group-hover:scale-105 transition-transform duration-500">
@@ -1108,6 +1231,74 @@
             </div>
 
             <!-- Dynamic Skills Grid (6 Major Cards) -->
+                        <!-- Interactive 6-Axis Engineering & AI Competency Radar -->
+            <div id="competency-radar-panel" class="glass-card beam-border rounded-3xl p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-5 flex justify-center">
+                    <svg id="radar-svg" viewBox="0 0 360 360" class="w-full max-w-[330px] h-auto overflow-visible" role="img" aria-label="6-Axis Engineering and AI Competency Radar">
+                        <defs>
+                            <linearGradient id="radarFillGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#10b981" stop-opacity="0.42"/>
+                                <stop offset="55%" stop-color="#06b6d4" stop-opacity="0.32"/>
+                                <stop offset="100%" stop-color="#818cf8" stop-opacity="0.35"/>
+                            </linearGradient>
+                            <linearGradient id="radarStrokeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#34d399"/>
+                                <stop offset="100%" stop-color="#22d3ee"/>
+                            </linearGradient>
+                        </defs>
+                        <!-- Concentric Hexagon Grid Rings -->
+                        <g stroke="rgba(148,163,184,0.16)" fill="none" stroke-width="1">
+                            <polygon points="180,50 292.6,115 292.6,245 180,310 67.4,245 67.4,115"/>
+                            <polygon points="180,82.5 264.4,131.2 264.4,228.8 180,277.5 95.6,228.8 95.6,131.2"/>
+                            <polygon points="180,115 236.3,147.5 236.3,212.5 180,245 123.7,212.5 123.7,147.5"/>
+                            <polygon points="180,147.5 208.1,163.8 208.1,196.2 180,212.5 151.9,196.2 151.9,163.8"/>
+                            <line x1="180" y1="50" x2="180" y2="310"/>
+                            <line x1="67.4" y1="115" x2="292.6" y2="245"/>
+                            <line x1="292.6" y1="115" x2="67.4" y2="245"/>
+                        </g>
+                        <!-- Animated Data Polygon -->
+                        <polygon id="radar-data-poly" class="radar-poly" fill="url(#radarFillGrad)" stroke="url(#radarStrokeGrad)" stroke-width="2.2"
+                            points="180,53 289,117 281,238 180,301 77,239 74,119"/>
+                        <!-- Interactive Data Nodes -->
+                        <g id="radar-nodes">
+                            <circle class="radar-node" data-axis="0" cx="180" cy="53" r="5.5" fill="#34d399" stroke="#05070d" stroke-width="2"/>
+                            <circle class="radar-node" data-axis="1" cx="289" cy="117" r="5.5" fill="#22d3ee" stroke="#05070d" stroke-width="2"/>
+                            <circle class="radar-node" data-axis="2" cx="281" cy="238" r="5.5" fill="#818cf8" stroke="#05070d" stroke-width="2"/>
+                            <circle class="radar-node" data-axis="3" cx="180" cy="301" r="5.5" fill="#34d399" stroke="#05070d" stroke-width="2"/>
+                            <circle class="radar-node" data-axis="4" cx="77" cy="239" r="5.5" fill="#22d3ee" stroke="#05070d" stroke-width="2"/>
+                            <circle class="radar-node" data-axis="5" cx="74" cy="119" r="5.5" fill="#f59e0b" stroke="#05070d" stroke-width="2"/>
+                        </g>
+                        <!-- Axis Labels -->
+                        <g fill="#cbd5e1" font-size="10.5" font-weight="700" text-anchor="middle" font-family="Plus Jakarta Sans, Vazirmatn, sans-serif">
+                            <text x="180" y="34" id="r-lbl-0">Contracts &amp; Claims</text>
+                            <text x="315" y="108" id="r-lbl-1">Taksa &amp; Cost</text>
+                            <text x="314" y="262" id="r-lbl-2">BIM (Revit/Tekla)</text>
+                            <text x="180" y="334" id="r-lbl-3">AI &amp; Computer Vision</text>
+                            <text x="46" y="262" id="r-lbl-4">Digital Twins</text>
+                            <text x="45" y="108" id="r-lbl-5">PMO &amp; P6/MSP</text>
+                        </g>
+                    </svg>
+                </div>
+                <div class="lg:col-span-7 space-y-4">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-mono bg-emerald-500/10 text-emerald-300 border border-emerald-500/25">
+                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                        <span id="radar-eyebrow">Interactive Multidisciplinary Capability Matrix</span>
+                    </div>
+                    <h3 id="radar-detail-title" class="text-xl sm:text-2xl font-extrabold text-white">Contracts, Claims &amp; Governance (98%)</h3>
+                    <p id="radar-detail-desc" class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                        Iranian General Conditions of Contract (Pub. 4311), FIDIC, delay &amp; disruption claims, escalation (Tadil), new rate analysis (4951), and executive technical office leadership.
+                    </p>
+                    <div id="radar-pills" class="flex flex-wrap gap-2 pt-1">
+                        <button type="button" data-axis="0" class="radar-pill px-3 py-1.5 rounded-xl text-xs font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 transition-all">Contracts &amp; Claims</button>
+                        <button type="button" data-axis="1" class="radar-pill px-3 py-1.5 rounded-xl text-xs font-semibold bg-white/5 text-slate-300 border border-white/10 hover:border-cyan-500/40 transition-all">Taksa &amp; Cost</button>
+                        <button type="button" data-axis="2" class="radar-pill px-3 py-1.5 rounded-xl text-xs font-semibold bg-white/5 text-slate-300 border border-white/10 hover:border-indigo-500/40 transition-all">BIM (Revit/Tekla)</button>
+                        <button type="button" data-axis="3" class="radar-pill px-3 py-1.5 rounded-xl text-xs font-semibold bg-white/5 text-slate-300 border border-white/10 hover:border-emerald-500/40 transition-all">AI &amp; Vision</button>
+                        <button type="button" data-axis="4" class="radar-pill px-3 py-1.5 rounded-xl text-xs font-semibold bg-white/5 text-slate-300 border border-white/10 hover:border-cyan-500/40 transition-all">Digital Twins</button>
+                        <button type="button" data-axis="5" class="radar-pill px-3 py-1.5 rounded-xl text-xs font-semibold bg-white/5 text-slate-300 border border-white/10 hover:border-amber-500/40 transition-all">PMO &amp; P6/MSP</button>
+                    </div>
+                </div>
+            </div>
+
             <div id="skills-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 <div class="glass-card p-6 rounded-3xl space-y-2 border border-white/10"><h3 class="text-base font-bold text-white">Technical Office, Contracts, Claims &amp; Quantity Surveying</h3><p class="text-xs text-slate-300"></p></div>
 <div class="glass-card p-6 rounded-3xl space-y-2 border border-white/10"><h3 class="text-base font-bold text-white">BIM Modeling, CAD Detailing, Tekla Shop Drawings &amp; Structural Design</h3><p class="text-xs text-slate-300"></p></div>
@@ -2962,6 +3153,193 @@ function openServiceModal(serviceId) {
         }
         if (langBtn) langBtn.addEventListener('click', () => setTimeout(syncProfilesCtaLang, 40));
         syncProfilesCtaLang();
+    })();
+    </script>
+
+    <!-- Floating Circular Progress Back-to-Top Ring -->
+    <button id="btt-ring-btn" type="button" aria-label="Back to top" title="Back to top">
+        <svg class="ring-svg" width="42" height="42" viewBox="0 0 42 42">
+            <circle cx="21" cy="21" r="18" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="2.2"/>
+            <circle id="btt-ring-progress" cx="21" cy="21" r="18" fill="none" stroke="#34d399" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="113.1" stroke-dashoffset="113.1"/>
+        </svg>
+        <svg class="w-4 h-4 text-emerald-400 relative z-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m18 15-6-6-6 6"/></svg>
+    </button>
+
+    <script>
+    (function initAwwwardsMasterpieceIndex() {
+        // 1. Live Dual-Timezone Executive Clocks (Tehran & Oulu)
+        const elTehran = document.getElementById('clock-tehran');
+        const elOulu = document.getElementById('clock-oulu');
+        function updateClocks() {
+            const now = new Date();
+            try {
+                if (elTehran) elTehran.textContent = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Tehran', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false }).format(now);
+                if (elOulu) elOulu.textContent = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Helsinki', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false }).format(now);
+            } catch (e) {}
+        }
+        updateClocks();
+        setInterval(updateClocks, 1000);
+
+        // 2. Optional Tactile Glass Micro-UI Sound Engine (Pure Web Audio API, OFF by default)
+        let soundEnabled = false;
+        let audioCtx = null;
+        function playGlassTick(freq, dur) {
+            if (!soundEnabled) return;
+            try {
+                if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+                gain.gain.setValueAtTime(0.035, audioCtx.currentTime);
+                gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + dur);
+                osc.connect(gain); gain.connect(audioCtx.destination);
+                osc.start(); osc.stop(audioCtx.currentTime + dur);
+            } catch (e) {}
+        }
+        const soundBtn = document.getElementById('ui-sound-toggle');
+        const soundIcon = document.getElementById('ui-sound-icon');
+        const soundLabel = document.getElementById('ui-sound-label');
+        if (soundBtn) {
+            soundBtn.addEventListener('click', () => {
+                soundEnabled = !soundEnabled;
+                soundBtn.classList.toggle('sound-on', soundEnabled);
+                if (soundIcon) soundIcon.textContent = soundEnabled ? '🔊' : '🔇';
+                if (soundLabel) soundLabel.textContent = document.documentElement.lang === 'fa' ? (soundEnabled ? 'صدا: روشن' : 'صدا: خاموش') : (soundEnabled ? 'Sound: On' : 'Sound: Off');
+                if (soundEnabled) playGlassTick(1046, 0.045);
+            });
+            document.addEventListener('click', (e) => {
+                if (e.target.closest('a, button') && !e.target.closest('#ui-sound-toggle')) playGlassTick(880, 0.032);
+            }, { passive: true });
+        }
+
+        // 3. 1-Click vCard (.vcf) Executive Contact Download
+        function downloadVCard() {
+            const vcf = [
+                'BEGIN:VCARD',
+                'VERSION:3.0',
+                'N:Talaghat;Mohammad Amin;;Dr.;',
+                'FN:Dr. Mohammad Amin Talaghat',
+                'TITLE:Contracts & Technical Affairs Specialist | AI & Digital Twin Researcher',
+                'ORG:Arka Noyan / WebAlfa / University of Oulu',
+                'TEL;TYPE=CELL:+989171883502',
+                'TEL;TYPE=WORK:+358417182239',
+                'EMAIL;TYPE=INTERNET:atalaghat@gmail.com',
+                'EMAIL;TYPE=WORK:atalaghat@aut.ac.ir',
+                'URL:https://atalaghat.github.io/atalaghat/',
+                'NOTE:Wikidata Q142318296 | ORCID 0000-0002-1245-4689 | 33 Verified Profiles: https://atalaghat.github.io/atalaghat/profiles.html',
+                'END:VCARD'
+            ].join('\r\n');
+            const blob = new Blob([vcf], { type: 'text/vcard;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url; a.download = 'Dr_Mohammad_Amin_Talaghat.vcf';
+            document.body.appendChild(a); a.click(); a.remove();
+            setTimeout(() => URL.revokeObjectURL(url), 1000);
+        }
+        const vcardBtn = document.getElementById('download-vcard-btn');
+        if (vcardBtn) vcardBtn.addEventListener('click', downloadVCard);
+
+        // 4. Interactive 6-Axis Radar Competency Explorer
+        const radarData = [
+            {
+                enTitle: 'Contracts, Claims & Governance (98%)',
+                faTitle: 'امور پیمان، ادعا و حاکمیت قرارداد (۹۸٪)',
+                enDesc: 'Iranian General Conditions of Contract (Pub. 4311), FIDIC, delay & disruption claims, escalation (Tadil), new rate analysis (4951), and executive technical office leadership.',
+                faDesc: 'شرایط عمومی پیمان (نشریه ۴۳۱۱)، FIDIC، لوایح تأخیرات و ادعا، محاسبات تعدیل، آنالیز قیمت جدید (بخشنامه ۴۹۵۱) و راهبری دفتر فنی پروژه‌های کلان.'
+            },
+            {
+                enTitle: 'Technical Office, Taksa & Cost Control (96%)',
+                faTitle: 'دفتر فنی، تکسا و کنترل هزینه (۹۶٪)',
+                enDesc: 'Taksa software mastery, Iran Price Lists (Fehrest Baha), quantity takeoff, interim & final payment statements (Surat Vaziat), tender pricing & cash-flow optimization.',
+                faDesc: 'تسلط کامل بر نرم‌افزار تکسا، فهارس بهای واحد پایه، متره و برآورد دقیق، صورت‌وضعیت‌های موقت و قطعی، پیشنهاد قیمت مناقصات و بهینه‌سازی جریان نقدینگی.'
+            },
+            {
+                enTitle: 'BIM, Structural Steel & Civil 3D (94%)',
+                faTitle: 'مدل‌سازی BIM، تکلا، رویت و سیویل ۳دی (۹۴٪)',
+                enDesc: 'Tekla Structures shop detailing & CNC/DSTV automation, Autodesk Revit BIM coordination, Civil 3D corridors & earthwork volumes, and Python/LISP CAD automation.',
+                faDesc: 'مدل‌سازی و شاپ‌دراوینگ تکلا استراکچرز، هماهنگی BIM در رویت، طراحی راه و احجام خاکی در Civil 3D و اتوماسیون نقشه‌کشی با پایتون و AutoLISP.'
+            },
+            {
+                enTitle: 'AI, Deep Learning & Computer Vision (95%)',
+                faTitle: 'هوش مصنوعی، یادگیری عمیق و بینایی ماشین (۹۵٪)',
+                enDesc: 'PyTorch, YOLOv8/v11, Generative Diffusion models, automated pavement distress detection (PCI/ASTM D6433), and Q1 peer-reviewed ML research.',
+                faDesc: 'پیاده‌سازی مدل‌های PyTorch، YOLOv8/v11، مدل‌های انتشار مولد (Diffusion)، آشکارسازی خودکار خرابی‌های روسازی و انتشار مقالات پژوهشی در ژورنال‌های معتبر Q1.'
+            },
+            {
+                enTitle: 'Pavement Digital Twins & GIS (93%)',
+                faTitle: 'دوقلوی دیجیتال روسازی و زیرساخت (۹۳٪)',
+                enDesc: 'Visiting Research Assistant at University of Oulu (DigiPave), integrating IoT/sensor telemetry, 3D point clouds, deterioration modeling, and web digital twin dashboards.',
+                faDesc: 'پژوهشگر مدعو دانشگاه اولو فنلاند (پروژه DigiPave)، یکپارچه‌سازی داده‌های حسگر، ابر نقاط سه‌بعدی، مدل‌سازی زوال روسازی و داشبوردهای دوقلوی دیجیتال.'
+            },
+            {
+                enTitle: 'Project Controls, P6, MSP & EVM (94%)',
+                faTitle: 'کنترل پروژه، پریماورا P6، MSP و EVM (۹۴٪)',
+                enDesc: 'CPM baseline scheduling in Primavera P6 & MS Project, DCMA 14-point schedule audits, Earned Value Management (EVM), S-curves, and executive PMO dashboards.',
+                faDesc: 'زمان‌بندی CPM در Primavera P6 و MS Project، ممیزی ۱۴گانه DCMA، مدیریت ارزش کسب‌شده (EVM)، منحنی S و طراحی داشبوردهای مدیریتی PMO.'
+            }
+        ];
+        const rTitle = document.getElementById('radar-detail-title');
+        const rDesc = document.getElementById('radar-detail-desc');
+        const rPills = document.querySelectorAll('.radar-pill');
+        const rNodes = document.querySelectorAll('.radar-node');
+        let activeAxis = 0;
+        function selectRadarAxis(idx) {
+            activeAxis = idx;
+            const d = radarData[idx];
+            const isFa = document.documentElement.lang === 'fa';
+            if (rTitle) rTitle.textContent = isFa ? d.faTitle : d.enTitle;
+            if (rDesc) rDesc.textContent = isFa ? d.faDesc : d.enDesc;
+            rPills.forEach((b, i) => {
+                b.className = i === idx
+                    ? 'radar-pill px-3 py-1.5 rounded-xl text-xs font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 transition-all'
+                    : 'radar-pill px-3 py-1.5 rounded-xl text-xs font-semibold bg-white/5 text-slate-300 border border-white/10 hover:border-cyan-500/40 transition-all';
+            });
+            rNodes.forEach((n, i) => n.setAttribute('r', i === idx ? '7.5' : '5.5'));
+            playGlassTick(660 + idx * 75, 0.028);
+        }
+        rPills.forEach(b => b.addEventListener('click', () => selectRadarAxis(parseInt(b.dataset.axis, 10))));
+        rNodes.forEach(n => {
+            n.addEventListener('mouseenter', () => selectRadarAxis(parseInt(n.dataset.axis, 10)));
+            n.addEventListener('click', () => selectRadarAxis(parseInt(n.dataset.axis, 10)));
+        });
+
+        // 5. Add .beam-border to Executive Company Cards dynamically
+        document.querySelectorAll('#companies .glass-card').forEach(c => c.classList.add('beam-border'));
+
+        // 6. Floating Circular Progress Back-to-Top Ring + Aurora Parallax
+        const bttBtn = document.getElementById('btt-ring-btn');
+        const bttCircle = document.getElementById('btt-ring-progress');
+        const orbA = document.querySelector('.aurora-orb-a');
+        const orbB = document.querySelector('.aurora-orb-b');
+        const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        function onScrollAwwwards() {
+            const maxS = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+            const ratio = Math.min(1, window.scrollY / maxS);
+            if (bttBtn) bttBtn.classList.toggle('is-shown', window.scrollY > 360);
+            if (bttCircle) bttCircle.style.strokeDashoffset = (113.1 * (1 - ratio)).toFixed(2);
+            if (!reduced) {
+                if (orbA) orbA.style.marginTop = (window.scrollY * 0.05).toFixed(1) + 'px';
+                if (orbB) orbB.style.marginBottom = (window.scrollY * 0.04).toFixed(1) + 'px';
+            }
+        }
+        window.addEventListener('scroll', onScrollAwwwards, { passive: true });
+        onScrollAwwwards();
+        if (bttBtn) bttBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+        // Sync Radar & Telemetry language on toggle
+        const langBtn = document.getElementById('lang-toggle-btn');
+        if (langBtn) {
+            langBtn.addEventListener('click', () => setTimeout(() => {
+                selectRadarAxis(activeAxis);
+                const isFa = document.documentElement.lang === 'fa';
+                const ey = document.getElementById('radar-eyebrow');
+                if (ey) ey.textContent = isFa ? 'ماتریس تعاملی ۶محوره توانمندی‌های مهندسی و AI' : 'Interactive Multidisciplinary Capability Matrix';
+                const vc = document.getElementById('vcard-btn-label');
+                if (vc) vc.textContent = isFa ? 'ذخیره مخاطب (vCard)' : 'Save vCard';
+                if (soundLabel) soundLabel.textContent = isFa ? (soundEnabled ? 'صدا: روشن' : 'صدا: خاموش') : (soundEnabled ? 'Sound: On' : 'Sound: Off');
+            }, 50));
+        }
     })();
     </script>
 </body>

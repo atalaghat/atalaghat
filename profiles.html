@@ -333,6 +333,107 @@
             .holo-card { transform: none !important; }
         }
 
+
+        /* === AWWWARDS MASTERPIECE LAYER (SHARED) === */
+        @property --beam-angle {
+            syntax: '<angle>';
+            initial-value: 0deg;
+            inherits: false;
+        }
+        @keyframes beamSpin {
+            0% { --beam-angle: 0deg; }
+            100% { --beam-angle: 360deg; }
+        }
+        .beam-border {
+            position: relative;
+            z-index: 1;
+        }
+        .beam-border::before {
+            content: '';
+            position: absolute;
+            inset: -1px;
+            border-radius: inherit;
+            padding: 1.5px;
+            background: conic-gradient(
+                from var(--beam-angle),
+                transparent 0deg,
+                transparent 250deg,
+                rgba(52, 211, 153, 0.85) 295deg,
+                rgba(34, 211, 238, 0.95) 330deg,
+                rgba(129, 140, 248, 0.75) 350deg,
+                transparent 360deg
+            );
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            pointer-events: none;
+            animation: beamSpin 5.5s linear infinite;
+            opacity: 0.78;
+            transition: opacity 0.3s ease;
+        }
+        .beam-border:hover::before {
+            opacity: 1;
+        }
+        /* Floating Circular Progress Back-to-Top */
+        #btt-ring-btn {
+            position: fixed;
+            bottom: 7.5rem;
+            inset-inline-end: 1.5rem;
+            z-index: 44;
+            width: 42px;
+            height: 42px;
+            border-radius: 9999px;
+            background: rgba(9, 13, 22, 0.82);
+            backdrop-filter: blur(12px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            pointer-events: none;
+            transform: translateY(12px) scale(0.9);
+            transition: opacity 0.3s ease, transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+            box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+        }
+        #btt-ring-btn.is-shown {
+            opacity: 1;
+            pointer-events: auto;
+            transform: translateY(0) scale(1);
+        }
+        #btt-ring-btn:hover {
+            transform: translateY(-3px) scale(1.06);
+            box-shadow: 0 12px 30px rgba(16, 185, 129, 0.3);
+        }
+        #btt-ring-btn svg.ring-svg {
+            position: absolute;
+            inset: 0;
+            transform: rotate(-90deg);
+        }
+        /* Radar Polygon Animation */
+        .radar-poly {
+            transition: all 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+            transform-origin: 180px 180px;
+        }
+        .radar-node {
+            cursor: pointer;
+            transition: r 0.2s ease, filter 0.2s ease;
+        }
+        .radar-node:hover {
+            filter: drop-shadow(0 0 8px #34d399);
+        }
+        /* Sound Active Pulse */
+        .sound-on {
+            border-color: rgba(52, 211, 153, 0.55) !important;
+            color: #34d399 !important;
+            background: rgba(16, 185, 129, 0.14) !important;
+        }
+        /* Experience Timeline Glow Spine */
+        #experience-timeline {
+            position: relative;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .beam-border::before { animation: none !important; opacity: 0.35; }
+        }
+
   </style>
 </head>
 <body class="font-sans antialiased min-h-screen relative">
@@ -362,7 +463,7 @@
 
   <main class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-10 space-y-8">
     <!-- Hero Identity Card -->
-    <section id="prof-holo-hero" class="glass-card holo-card rounded-3xl p-6 sm:p-8 relative overflow-hidden">
+    <section id="prof-holo-hero" class="glass-card holo-card beam-border rounded-3xl p-6 sm:p-8 relative overflow-hidden">
       <div class="absolute -right-24 -top-24 w-72 h-72 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none"></div>
       <div class="absolute -left-24 -bottom-24 w-72 h-72 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
       <div class="relative flex flex-col md:flex-row items-start md:items-center gap-6">
@@ -409,6 +510,14 @@
               <span>⌘K</span>
               <span id="quickJumpInlineLabel">Quick Jump</span>
             </button>
+            <button id="profVcardBtn" type="button" class="px-3.5 py-2 rounded-xl bg-white/5 hover:bg-emerald-500/20 border border-white/10 hover:border-emerald-500/40 text-emerald-300 text-xs font-semibold transition-all inline-flex items-center gap-1.5">
+              <span>📇</span>
+              <span id="profVcardLabel">Save vCard (.vcf)</span>
+            </button>
+            <button id="toggleKgGraphBtn" type="button" class="px-3.5 py-2 rounded-xl bg-purple-500/15 hover:bg-purple-500/25 border border-purple-500/35 text-purple-300 text-xs font-semibold transition-all inline-flex items-center gap-1.5">
+              <span>🕸️</span>
+              <span id="toggleKgLabel">Interactive Knowledge Graph</span>
+            </button>
           </div>
         </div>
       </div>
@@ -435,6 +544,21 @@
           <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-2xl glass-card border border-white/10 text-[11px] font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>Hugging Face · Diffusion AI</span>
           <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-2xl glass-card border border-white/10 text-[11px] font-semibold text-slate-200 whitespace-nowrap shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>GitHub · Open Digital Twins</span>
         </div>
+      </div>
+    </section>
+
+    <!-- Interactive Orbital Knowledge Graph Explorer (Click any cluster to filter!) -->
+    <section id="kg-explorer-section" class="glass-card beam-border rounded-3xl p-4 sm:p-5 relative overflow-hidden">
+      <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-white/10">
+        <div class="flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span class="text-xs font-bold text-white" id="kgTitle">Live Orbital Knowledge Graph · Q142318296</span>
+          <span class="text-[11px] text-slate-400 hidden sm:inline" id="kgHint">(Click any glowing cluster node to filter the 33 cards below)</span>
+        </div>
+        <span id="kgActiveReadout" class="text-[11px] font-mono px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">All · 33 Verified Nodes</span>
+      </div>
+      <div class="relative w-full h-[230px] sm:h-[260px] mt-2">
+        <canvas id="kgCanvas" class="w-full h-full block cursor-pointer"></canvas>
       </div>
     </section>
 
@@ -903,6 +1027,234 @@
       if (qj) qj.textContent = isFa ? 'پرش سریع' : 'Quick Jump';
     }
     if (langBtn) langBtn.addEventListener('click', () => setTimeout(syncExtraLang, 40));
+  })();
+  </script>
+
+  <!-- Floating Circular Progress Back-to-Top Ring -->
+  <button id="btt-ring-btn" type="button" aria-label="Back to top" title="Back to top" style="bottom: 5rem;">
+    <svg class="ring-svg" width="42" height="42" viewBox="0 0 42 42">
+      <circle cx="21" cy="21" r="18" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="2.2"/>
+      <circle id="btt-ring-progress" cx="21" cy="21" r="18" fill="none" stroke="#34d399" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="113.1" stroke-dashoffset="113.1"/>
+    </svg>
+    <svg class="w-4 h-4 text-emerald-400 relative z-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
+  <script>
+  (function initProfilesAwwwardsMasterpiece() {
+    // 1. 1-Click vCard Download
+    const vBtn = document.getElementById('profVcardBtn');
+    if (vBtn) {
+      vBtn.addEventListener('click', () => {
+        const vcf = [
+          'BEGIN:VCARD', 'VERSION:3.0',
+          'N:Talaghat;Mohammad Amin;;Dr.;',
+          'FN:Dr. Mohammad Amin Talaghat',
+          'TITLE:Contracts & Technical Affairs Specialist | AI & Digital Twin Researcher',
+          'ORG:Arka Noyan / WebAlfa / University of Oulu',
+          'TEL;TYPE=CELL:+989171883502', 'TEL;TYPE=WORK:+358417182239',
+          'EMAIL;TYPE=INTERNET:atalaghat@gmail.com', 'EMAIL;TYPE=WORK:atalaghat@aut.ac.ir',
+          'URL:https://atalaghat.github.io/',
+          'NOTE:Wikidata Q142318296 | ORCID 0000-0002-1245-4689 | 33 Verified Profiles: https://atalaghat.github.io/profiles.html',
+          'END:VCARD'
+        ].join('\r\n');
+        const blob = new Blob([vcf], { type: 'text/vcard;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url; a.download = 'Dr_Mohammad_Amin_Talaghat.vcf';
+        document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+      });
+    }
+
+    // 2. Toggle Knowledge Graph Visibility
+    const kgSec = document.getElementById('kg-explorer-section');
+    const kgToggle = document.getElementById('toggleKgGraphBtn');
+    if (kgToggle && kgSec) {
+      kgToggle.addEventListener('click', () => {
+        kgSec.classList.toggle('hidden');
+      });
+    }
+
+    // 3. Interactive Orbital Knowledge Graph Canvas (60fps, clickable cluster filter!)
+    const canvas = document.getElementById('kgCanvas');
+    const readout = document.getElementById('kgActiveReadout');
+    if (canvas) {
+      const ctx = canvas.getContext('2d');
+      let W = 0, H = 0, dpr = Math.min(2, window.devicePixelRatio || 1);
+      const clusters = [
+        { id: 'academic', label: 'Academic & KG (8)', color: '#34d399', count: 8, angle: -2.4, rx: 0.30, ry: 0.32 },
+        { id: 'business', label: 'Tech, AI & Biz (13)', color: '#22d3ee', count: 13, angle: -0.65, rx: 0.34, ry: 0.30 },
+        { id: 'social', label: 'Social & Direct (4)', color: '#f59e0b', count: 4, angle: 0.72, rx: 0.30, ry: 0.32 },
+        { id: 'iranian', label: 'Iranian Platforms (8)', color: '#a78bfa', count: 8, angle: 2.35, rx: 0.33, ry: 0.31 }
+      ];
+      let mouse = { x: -999, y: -999 };
+      let hoveredId = null;
+      let t = 0;
+
+      function resize() {
+        const rect = canvas.getBoundingClientRect();
+        W = Math.max(300, rect.width);
+        H = Math.max(200, rect.height);
+        canvas.width = W * dpr;
+        canvas.height = H * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+      resize();
+      window.addEventListener('resize', resize);
+
+      function getPositions() {
+        const cx = W / 2, cy = H / 2;
+        return clusters.map((c, idx) => {
+          const drift = Math.sin(t * 0.012 + idx * 1.6) * 0.08;
+          const x = cx + Math.cos(c.angle + drift) * (W * c.rx);
+          const y = cy + Math.sin(c.angle + drift) * (H * c.ry);
+          return { ...c, x, y };
+        });
+      }
+
+      canvas.addEventListener('mousemove', (e) => {
+        const r = canvas.getBoundingClientRect();
+        mouse.x = e.clientX - r.left;
+        mouse.y = e.clientY - r.top;
+      });
+      canvas.addEventListener('mouseleave', () => { mouse.x = -999; mouse.y = -999; hoveredId = null; });
+      canvas.addEventListener('click', () => {
+        const cx = W / 2, cy = H / 2;
+        const distCenter = Math.hypot(mouse.x - cx, mouse.y - cy);
+        let targetCat = null;
+        if (distCenter < 34) targetCat = 'all';
+        else if (hoveredId) targetCat = hoveredId;
+        if (targetCat) {
+          const btn = document.querySelector(`#filterBar button[data-cat="${targetCat}"]`);
+          if (btn) btn.click();
+          if (readout) {
+            const found = clusters.find(c => c.id === targetCat);
+            readout.textContent = found ? `Filtered · ${found.label}` : 'All · 33 Verified Nodes';
+          }
+        }
+      });
+
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function draw() {
+        t += reduced ? 0 : 1;
+        ctx.clearRect(0, 0, W, H);
+        const cx = W / 2, cy = H / 2;
+        const nodes = getPositions();
+        hoveredId = null;
+
+        // Orbital guide ellipses
+        ctx.save();
+        ctx.strokeStyle = 'rgba(148, 163, 184, 0.10)';
+        ctx.setLineDash([4, 6]);
+        ctx.beginPath();
+        ctx.ellipse(cx, cy, W * 0.32, H * 0.31, 0, 0, Math.PI * 2);
+        ctx.stroke();
+        ctx.restore();
+
+        // Connections + Traveling Data Pulses
+        nodes.forEach((n, idx) => {
+          const dist = Math.hypot(mouse.x - n.x, mouse.y - n.y);
+          const isHov = dist < 34;
+          if (isHov) hoveredId = n.id;
+
+          ctx.beginPath();
+          ctx.moveTo(cx, cy);
+          ctx.lineTo(n.x, n.y);
+          ctx.strokeStyle = isHov ? n.color : 'rgba(148, 163, 184, 0.24)';
+          ctx.lineWidth = isHov ? 2.2 : 1.2;
+          ctx.stroke();
+
+          // Traveling energy packet from center to cluster
+          const p = ((t * 0.011) + idx * 0.27) % 1;
+          const px = cx + (n.x - cx) * p;
+          const py = cy + (n.y - cy) * p;
+          ctx.beginPath();
+          ctx.arc(px, py, 2.6, 0, Math.PI * 2);
+          ctx.fillStyle = n.color;
+          ctx.fill();
+
+          // Mini satellite dots orbiting each cluster
+          const satCount = Math.min(8, n.count);
+          for (let s = 0; s < satCount; s++) {
+            const sa = (s / satCount) * Math.PI * 2 + t * 0.014 * (idx % 2 === 0 ? 1 : -1);
+            const sx = n.x + Math.cos(sa) * 32;
+            const sy = n.y + Math.sin(sa) * 26;
+            ctx.beginPath();
+            ctx.moveTo(n.x, n.y); ctx.lineTo(sx, sy);
+            ctx.strokeStyle = 'rgba(255,255,255,0.08)';
+            ctx.lineWidth = 0.8;
+            ctx.stroke();
+            ctx.beginPath();
+            ctx.arc(sx, sy, isHov ? 3 : 2.1, 0, Math.PI * 2);
+            ctx.fillStyle = n.color;
+            ctx.globalAlpha = isHov ? 0.95 : 0.6;
+            ctx.fill();
+            ctx.globalAlpha = 1;
+          }
+
+          // Cluster Node Circle
+          ctx.beginPath();
+          ctx.arc(n.x, n.y, isHov ? 19 : 15, 0, Math.PI * 2);
+          ctx.fillStyle = '#090d16';
+          ctx.fill();
+          ctx.lineWidth = isHov ? 2.6 : 1.8;
+          ctx.strokeStyle = n.color;
+          ctx.stroke();
+
+          // Count inside cluster node
+          ctx.fillStyle = '#f8fafc';
+          ctx.font = '700 11px JetBrains Mono, monospace';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(String(n.count), n.x, n.y);
+
+          // Cluster Label
+          ctx.fillStyle = isHov ? '#ffffff' : '#cbd5e1';
+          ctx.font = '600 11px Plus Jakarta Sans, Vazirmatn, sans-serif';
+          ctx.fillText(n.label, n.x, n.y + 30);
+        });
+
+        // Central Core Node (Q142318296)
+        const pulseR = 26 + Math.sin(t * 0.05) * 3.5;
+        ctx.beginPath();
+        ctx.arc(cx, cy, pulseR, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(16, 185, 129, 0.14)';
+        ctx.fill();
+
+        ctx.beginPath();
+        ctx.arc(cx, cy, 22, 0, Math.PI * 2);
+        ctx.fillStyle = '#090d16';
+        ctx.fill();
+        ctx.lineWidth = 2.4;
+        ctx.strokeStyle = '#34d399';
+        ctx.stroke();
+
+        ctx.fillStyle = '#34d399';
+        ctx.font = '800 11px JetBrains Mono, monospace';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText('MT', cx, cy - 3);
+        ctx.fillStyle = '#94a3b8';
+        ctx.font = '600 8px JetBrains Mono, monospace';
+        ctx.fillText('33 LINKS', cx, cy + 8);
+
+        requestAnimationFrame(draw);
+      }
+      requestAnimationFrame(draw);
+    }
+
+    // 4. Back-to-Top Circular Ring
+    const bttBtn = document.getElementById('btt-ring-btn');
+    const bttCircle = document.getElementById('btt-ring-progress');
+    function onScrollProf() {
+      const maxS = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      const ratio = Math.min(1, window.scrollY / maxS);
+      if (bttBtn) bttBtn.classList.toggle('is-shown', window.scrollY > 280);
+      if (bttCircle) bttCircle.style.strokeDashoffset = (113.1 * (1 - ratio)).toFixed(2);
+    }
+    window.addEventListener('scroll', onScrollProf, { passive: true });
+    onScrollProf();
+    if (bttBtn) bttBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
   })();
   </script>
 </body>
