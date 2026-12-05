@@ -108,10 +108,50 @@
       50% { box-shadow: 0 0 0 10px rgba(16, 185, 129, 0); }
     }
     .avatar-ring { animation: pulseRing 3s infinite; }
+
+    #scroll-progress {
+      position: fixed; top: 0; left: 0; height: 3px; width: 0%; z-index: 100;
+      background: linear-gradient(90deg, #10b981, #06b6d4, #8b5cf6);
+      box-shadow: 0 0 12px rgba(6, 182, 212, 0.8);
+      transition: width 0.08s ease-out;
+    }
+    @keyframes auroraA { 0%,100% { transform: translate3d(0,0,0) scale(1); } 50% { transform: translate3d(50px,35px,0) scale(1.12); } }
+    @keyframes auroraB { 0%,100% { transform: translate3d(0,0,0) scale(1); } 50% { transform: translate3d(-45px,-30px,0) scale(1.1); } }
+    .aurora-a {
+      position: fixed; top: -140px; right: -120px; width: 520px; height: 520px;
+      background: radial-gradient(circle, rgba(16,185,129,0.18), rgba(6,182,212,0.06) 45%, transparent 72%);
+      filter: blur(44px); pointer-events: none; z-index: 0; animation: auroraA 17s ease-in-out infinite;
+    }
+    .aurora-b {
+      position: fixed; bottom: -160px; left: -120px; width: 540px; height: 540px;
+      background: radial-gradient(circle, rgba(6,182,212,0.16), rgba(99,102,241,0.08) 45%, transparent 72%);
+      filter: blur(48px); pointer-events: none; z-index: 0; animation: auroraB 21s ease-in-out infinite;
+    }
+    @keyframes shimmerHeading { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+    .shimmer-title {
+      background: linear-gradient(120deg, #ffffff 0%, #34d399 40%, #22d3ee 70%, #ffffff 100%);
+      background-size: 220% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: shimmerHeading 7s ease-in-out infinite;
+    }
+    .glass-card { position: relative; overflow: hidden; }
+    .glass-card::before {
+      content: ''; position: absolute; inset: 0; pointer-events: none; opacity: 0;
+      background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(52, 211, 153, 0.14), transparent 45%);
+      transition: opacity 0.25s ease;
+    }
+    .glass-card:hover::before { opacity: 1; }
+    @media (prefers-reduced-motion: reduce) {
+      .aurora-a, .aurora-b, .shimmer-title, .avatar-ring { animation: none !important; }
+    }
   </style>
 </head>
 <body class="font-sans antialiased min-h-screen relative">
-  <canvas id="bgCanvas" class="fixed inset-0 w-full h-full pointer-events-none z-0 opacity-60"></canvas>
+  <div id="scroll-progress"></div>
+  <div class="aurora-a" aria-hidden="true"></div>
+  <div class="aurora-b" aria-hidden="true"></div>
+  <canvas id="bgCanvas" class="fixed inset-0 w-full h-full pointer-events-none z-0 opacity-75"></canvas>
 
   <header class="sticky top-0 z-30 border-b border-white/10 bg-[#05070d]/85 backdrop-blur-xl">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
@@ -143,7 +183,7 @@
             <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
             <span id="heroBadge">Verified Knowledge Graph &amp; Official Profiles Hub (33 Links)</span>
           </div>
-          <h1 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight" id="heroHeading">
+          <h1 class="text-2xl sm:text-3xl font-extrabold shimmer-title tracking-tight" id="heroHeading">
             Dr. Mohammad Amin Talaghat — دکتر محمدامین طلاقت
           </h1>
           <p class="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-3xl" id="heroSub">
@@ -344,6 +384,86 @@
     }
     window.addEventListener('resize', resize);
     resize(); tick(); render();
+  </script>
+
+  <div id="copyToast" class="fixed bottom-6 end-6 z-50 hidden px-4 py-2.5 rounded-2xl bg-emerald-500/20 border border-emerald-400/50 backdrop-blur-xl text-emerald-300 text-xs font-bold shadow-2xl"></div>
+  <script>
+    (function enhanceProfilesHub() {
+      const bar = document.getElementById('scroll-progress');
+      window.addEventListener('scroll', () => {
+        const h = document.documentElement.scrollHeight - window.innerHeight;
+        if (bar && h > 0) bar.style.width = ((window.scrollY / h) * 100).toFixed(1) + '%';
+      }, { passive: true });
+
+      const toast = document.getElementById('copyToast');
+      let toastTimer;
+      function showCopyToast(msg) {
+        toast.textContent = msg;
+        toast.classList.remove('hidden');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.add('hidden'), 2000);
+      }
+
+      function attachCardMotion() {
+        document.querySelectorAll('#profilesGrid .glass-card').forEach(card => {
+          if (card.dataset.motionAttached) return;
+          card.dataset.motionAttached = '1';
+          card.addEventListener('mousemove', (e) => {
+            const r = card.getBoundingClientRect();
+            const x = e.clientX - r.left, y = e.clientY - r.top;
+            card.style.setProperty('--mx', x + 'px');
+            card.style.setProperty('--my', y + 'px');
+            const rx = ((y / r.height) - 0.5) * -5;
+            const ry = ((x / r.width) - 0.5) * 5;
+            card.style.transform = `perspective(700px) rotateX(${rx.toFixed(1)}deg) rotateY(${ry.toFixed(1)}deg) translateY(-4px)`;
+          });
+          card.addEventListener('mouseleave', () => { card.style.transform = ''; });
+
+          // Add subtle 1-click Copy URL button inside each card
+          const url = card.getAttribute('href');
+          const copyBtn = document.createElement('button');
+          copyBtn.type = 'button';
+          copyBtn.title = 'Copy URL';
+          copyBtn.className = 'absolute bottom-3 end-3 p-1.5 rounded-lg bg-white/5 hover:bg-emerald-500/25 text-slate-400 hover:text-emerald-300 border border-white/10 transition-all z-20';
+          copyBtn.innerHTML = '<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>';
+          copyBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            navigator.clipboard.writeText(url).then(() => {
+              showCopyToast(document.documentElement.lang === 'fa' ? 'لینک پروفایل کپی شد!' : 'Profile URL copied!');
+            });
+          });
+          card.appendChild(copyBtn);
+        });
+      }
+
+      const grid = document.getElementById('profilesGrid');
+      const mo = new MutationObserver(attachCardMotion);
+      mo.observe(grid, { childList: true });
+      attachCardMotion();
+
+      // Translate filter buttons when toggling language
+      const labelsFa = {
+        all: 'همه (۳۳)',
+        academic: 'علمی و گراف دانش (۸)',
+        business: 'فناوری، AI و بیزینس (۱۳)',
+        social: 'اجتماعی و مستقیم (۴)',
+        iranian: 'پلتفرم‌های ایرانی (۸)'
+      };
+      const labelsEn = {
+        all: 'All (33)',
+        academic: 'Academic & Knowledge Graph (8)',
+        business: 'Global Tech, AI & Business (13)',
+        social: 'Social & Direct (4)',
+        iranian: 'Iranian Platforms (8)'
+      };
+      document.getElementById('langToggle').addEventListener('click', () => {
+        const isFa = document.documentElement.lang === 'fa';
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.textContent = (isFa ? labelsFa : labelsEn)[b.dataset.cat] || b.textContent;
+        });
+      });
+    })();
   </script>
 </body>
 </html>
