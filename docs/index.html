@@ -90,6 +90,8 @@
         "https://medium.com/@atalaghat",
         "https://about.me/talaghat",
         "https://osf.io/jd98v/",
+        "https://civilica.com/p/301862/",
+        "https://elmnet.ir/eid/R-0011-2755",
         "https://www.instagram.com/amintalaghat/",
         "https://webalfa.net/"
       ]
@@ -990,7 +992,7 @@
                     </a>
                     <a href="profiles.html" id="hero-profiles-cta" class="px-4 py-3 rounded-xl bg-cyan-500/10 border border-cyan-500/35 text-cyan-300 hover:bg-cyan-500/20 hover:text-white font-semibold text-xs transition-all flex items-center gap-2">
                         <i data-lucide="sparkles" class="w-4 h-4 text-emerald-400"></i>
-                        <span data-i18n="hero_cta_profiles">33 Verified Profiles Hub</span>
+                        <span data-i18n="hero_cta_profiles">35 Verified Profiles Hub</span>
                     </a>
                 </div>
 
@@ -3066,7 +3068,7 @@ function openServiceModal(serviceId) {
             { label: '08 / Request Consultation', fa: '۰۸ / درخواست مشاوره و همکاری', href: '#consultation', type: 'Section' },
             { label: '09 / Academic References (7 Mentors)', fa: '۰۹ / ۷ استاد معرف رسمی', href: '#references', type: 'Section' },
             { label: 'Research & Citation Hub (/papers/ · BibTeX/RIS)', fa: 'هاب پژوهشی و استناد مقالات (/papers/)', href: 'papers/', type: 'Hub' },
-            { label: 'Verified Identity & 33 Profiles Hub', fa: 'هاب رسمی هویت و ۳۳ پروفایل تاییدشده', href: 'profiles.html', type: 'Hub' },
+            { label: 'Verified Identity & 35 Profiles Hub', fa: 'هاب رسمی هویت و ۳۵ پروفایل تاییدشده', href: 'profiles.html', type: 'Hub' },
             { label: 'Wikidata Knowledge Graph (Q142318296)', fa: 'مدخل گراف دانش ویکی‌دیتا (Q142318296)', href: 'https://www.wikidata.org/wiki/Q142318296', type: 'External' },
             { label: 'Google Scholar (112 Citations · h-index: 5)', fa: 'گوگل اسکولار (۱۱۲ استناد)', href: 'https://scholar.google.com/citations?user=QW77YRoAAAAJ', type: 'External' },
             { label: 'ORCID (0000-0002-1245-4689)', fa: 'شناسه بین‌المللی ارکید', href: 'https://orcid.org/0000-0002-1245-4689', type: 'External' }
@@ -3298,7 +3300,7 @@ function openServiceModal(serviceId) {
         const langBtn = document.getElementById('lang-toggle-btn');
         function syncProfilesCtaLang() {
             const el = document.querySelector('[data-i18n="hero_cta_profiles"]');
-            if (el) el.textContent = document.documentElement.lang === 'fa' ? 'هاب ۳۳ پروفایل تاییدشده' : '33 Verified Profiles Hub';
+            if (el) el.textContent = document.documentElement.lang === 'fa' ? 'هاب ۳۵ پروفایل تاییدشده' : '35 Verified Profiles Hub';
         }
         if (langBtn) langBtn.addEventListener('click', () => setTimeout(syncProfilesCtaLang, 40));
         syncProfilesCtaLang();
