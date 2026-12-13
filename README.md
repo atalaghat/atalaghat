@@ -14,7 +14,7 @@
 <p align="center">
   <a href="https://atalaghat.github.io/"><img src="https://img.shields.io/badge/Official_Portfolio-atalaghat.github.io-10b981?style=for-the-badge" alt="Official Portfolio" /></a>
   <a href="https://atalaghat.github.io/papers/"><img src="https://img.shields.io/badge/Research_Hub-10_DOI_Papers_%26_BibTeX-06b6d4?style=for-the-badge" alt="Research Hub" /></a>
-  <a href="https://atalaghat.github.io/profiles.html"><img src="https://img.shields.io/badge/Verified_Profiles-33_Links-8b5cf6?style=for-the-badge" alt="33 Verified Profiles" /></a>
+  <a href="https://atalaghat.github.io/profiles.html"><img src="https://img.shields.io/badge/Verified_Profiles-35_Links-8b5cf6?style=for-the-badge" alt="35 Verified Profiles" /></a>
 </p>
 
 <p align="center">
@@ -68,7 +68,7 @@
 **دکتر محمدامین طلاقت**، دکتری مهندسی و مدیریت ساخت از **دانشگاه صنعتی امیرکبیر (پلی‌تکنیک تهران)** و پژوهشگر مدعو در **دانشگاه اولو فنلاند (پروژه DigiPave)**، متخصص ارشد امور پیمان، دفتر فنی، شرایط عمومی پیمان (نشریه ۴۳۱۱)، نرم‌افزار تکسا، BIM (رویت و تکلا استراکچرز) و پژوهشگر هوش مصنوعی و دوقلوی دیجیتال روسازی؛ بنیان‌گذار و مدیرعامل **آرکانویان** و بنیان‌گذار و مدیر فنی **وب‌آلفا**.
 
 - پورتفولیوی رسمی: [atalaghat.github.io](https://atalaghat.github.io/)
-- هاب ۳۳ پروفایل تاییدشده: [atalaghat.github.io/profiles.html](https://atalaghat.github.io/profiles.html)
+- هاب ۳۵ پروفایل تاییدشده: [atalaghat.github.io/profiles.html](https://atalaghat.github.io/profiles.html)
 - هاب پژوهشی و استناد مقالات: [atalaghat.github.io/papers/](https://atalaghat.github.io/papers/)
 
 </div>
