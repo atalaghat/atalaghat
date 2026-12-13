@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23090d16' stroke='%2310b981' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' fill='%2334d399' font-family='sans-serif' font-weight='800' font-size='24'%3EMT%3C/text%3E%3C/svg%3E">
+  <title>Explainable AI-enhanced pavement deterioration modeling using deep learning | Dr. Mohammad Amin Talaghat</title>
+  <meta name="description" content="Effective Pavement Management System (PMS) planning depends on the ability to anticipate both the severity and physical extent of multiple distress types unde...">
+  <meta name="keywords" content="Pothole (geology), Artificial intelligence, Machine learning, Deep learning, Computer science, Downgrade, Mohammad Amin Talaghat, دکتر محمدامین طلاقت">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://atalaghat.github.io/papers/explainable-enhanced-pavement-deterioration-modeling-using-deep-2026.html">
+
+  <!-- Official Google Scholar / Highwire Press Indexing Meta Tags -->
+  <meta name="citation_title" content="Explainable AI-enhanced pavement deterioration modeling using deep learning">
+  <meta name="citation_author" content="Mohammad Sedighian-Fard">
+  <meta name="citation_author" content="Amir Golroo">
+  <meta name="citation_author" content="Mahdi Javanmardi">
+  <meta name="citation_author" content="Alexandre Alahi">
+  <meta name="citation_author" content="Hananeh Dehghan Tezerjani">
+  <meta name="citation_author" content="Mohammad Amin Talaghat">
+  <meta name="citation_author" content="Vahid Shahhosseini">
+  <meta name="citation_author" content="Mehdi Rasti">
+  <meta name="citation_publication_date" content="2026-08-31">
+  <meta name="citation_journal_title" content="Scientific Reports (Nature Portfolio)">
+  <meta name="citation_doi" content="10.1038/s41598-026-67842-x">
+  <meta name="citation_public_url" content="https://atalaghat.github.io/papers/explainable-enhanced-pavement-deterioration-modeling-using-deep-2026.html">
+  <meta name="citation_abstract" content="Effective Pavement Management System (PMS) planning depends on the ability to anticipate both the severity and physical extent of multiple distress types under real-world data constraints. This work introduces an interpretable dual-stage Deep Learning (DL) framework that sequentially classifies distress severity and then predicts the corresponding crack lengths, alligator cracking areas, and pothole quantities. The first stage uses an Artificial Neural Network (ANN) optimized with Focal loss to overcome severe class imbalance, while the second employs an ANN with Huber loss and targeted non-zero weighting to counteract outlier dominance and the zero-inflation inherent in sparse distress records. Data scarcity is addressed through the Synthetic Minority Over-sampling Technique (SMOTE) and Gaussian noise augmentation. To assess whether the learned predictive relationships are consistent with established Mechanistic-Empirical (M-E) pavement knowledge, an Explainable Artificial Intelligence (XAI) framework combining Shapley Additive Explanations (SHAP), Partial Dependence Plots (PDP), and Individual Conditional Expectation (ICE) curves is integrated. These post hoc analyses do not establish causality; rather, they show that high-severity alligator cracking is the most influential predictive indicator associated with pothole area, a pattern consistent with established pavement deterioration mechanisms. Beyond prediction quality, the design is substantiated through systematic ablation experiments: a shared-backbone Multi-Task Learning (MTL) variant is shown to degrade regression accuracy due to gradient interference between conflicting loss objectives, while network capacity is empirically scaled, using a bottleneck regularization strategy for data-scarce targets such as pothole area and count, to prevent overfitting without compromising expressiveness. The framework achieved F1-scores of 0.843, 0.930, and 0.982 for linear crack, alligator crack, and pothole severity, respectively. In addition, R 2 values of 0.941, 0.954, 0.823, and 0.885 were obtained for linear crack length, alligator crack area, pothole area, and pothole count, respectively. However, the pothole-severity result should be interpreted as a high point estimate obtained from a small and highly sparse sample rather than as evidence of near-perfect population-level classification performance. Paired statistical tests indicate no detectable systematic bias in the evaluated predictions. The proposed framework provides strong and stable performance for the linear and alligator cracking targets, whereas the pothole area and count results should be regarded as preliminary because of the extremely limited number of available pothole observations. Accordingly, the framework offers a promising and interpretable basis for pavement maintenance planning within the Long-Term Pavement Performance (LTPP) context, while further external validation is required before operational deployment for sparse pothole-related targets.">
+  <meta name="citation_keywords" content="Pothole (geology), Artificial intelligence, Machine learning, Deep learning, Computer science, Downgrade">
+  <meta name="citation_language" content="en">
+  <meta name="citation_fulltext_html_url" content="https://www.nature.com/articles/s41598-026-67842-x_reference.pdf">
+
+  <!-- Dublin Core Academic Repository Metadata -->
+  <meta name="DC.title" content="Explainable AI-enhanced pavement deterioration modeling using deep learning">
+  <meta name="DC.creator" content="Mohammad Sedighian-Fard">
+  <meta name="DC.creator" content="Amir Golroo">
+  <meta name="DC.creator" content="Mahdi Javanmardi">
+  <meta name="DC.creator" content="Alexandre Alahi">
+  <meta name="DC.creator" content="Hananeh Dehghan Tezerjani">
+  <meta name="DC.creator" content="Mohammad Amin Talaghat">
+  <meta name="DC.creator" content="Vahid Shahhosseini">
+  <meta name="DC.creator" content="Mehdi Rasti">
+  <meta name="DC.date" content="2026-08-31">
+  <meta name="DC.identifier" content="doi:10.1038/s41598-026-67842-x">
+  <meta name="DC.source" content="Scientific Reports (Nature Portfolio)">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Explainable AI-enhanced pavement deterioration modeling using deep learning">
+  <meta property="og:description" content="Effective Pavement Management System (PMS) planning depends on the ability to anticipate both the severity and physical extent of multiple distress types unde...">
+  <meta property="og:url" content="https://atalaghat.github.io/papers/explainable-enhanced-pavement-deterioration-modeling-using-deep-2026.html">
+  <meta property="og:image" content="https://atalaghat.github.io/assets/img/mohammad-amin-talaghat.jpg">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "@id": "https://atalaghat.github.io/papers/explainable-enhanced-pavement-deterioration-modeling-using-deep-2026.html#article", "headline": "Explainable AI-enhanced pavement deterioration modeling using deep learning", "name": "Explainable AI-enhanced pavement deterioration modeling using deep learning", "datePublished": "2026-08-31", "identifier": "https://doi.org/10.1038/s41598-026-67842-x", "sameAs": ["https://doi.org/10.1038/s41598-026-67842-x"], "url": "https://atalaghat.github.io/papers/explainable-enhanced-pavement-deterioration-modeling-using-deep-2026.html", "description": "Effective Pavement Management System (PMS) planning depends on the ability to anticipate both the severity and physical extent of multiple distress types under real-world data constraints. This work introduces an interpretable dual-stage Deep Learning (DL) framework that sequentially classifies distress severity and then predicts the corresponding crack lengths, alligator cracking areas, and pothole quantities. The first stage uses an Artificial Neural Network (ANN) optimized with Focal loss to overcome severe class imbalance, while the second employs an ANN with Huber loss and targeted non-zero weighting to counteract outlier dominance and the zero-inflation inherent in sparse distress records. Data scarcity is addressed through the Synthetic Minority Over-sampling Technique (SMOTE) and Gaussian noise augmentation. To assess whether the learned predictive relationships are consistent with established Mechanistic-Empirical (M-E) pavement knowledge, an Explainable Artificial Intelligence (XAI) framework combining Shapley Additive Explanations (SHAP), Partial Dependence Plots (PDP), and Individual Conditional Expectation (ICE) curves is integrated. These post hoc analyses do not establish causality; rather, they show that high-severity alligator cracking is the most influential predictive indicator associated with pothole area, a pattern consistent with established pavement deterioration mechanisms. Beyond prediction quality, the design is substantiated through systematic ablation experiments: a shared-backbone Multi-Task Learning (MTL) variant is shown to degrade regression accuracy due to gradient interference between conflicting loss objectives, while network capacity is empirically scaled, using a bottleneck regularization strategy for data-scarce targets such as pothole area and count, to prevent overfitting without compromising expressiveness. The framework achieved F1-scores of 0.843, 0.930, and 0.982 for linear crack, alligator crack, and pothole severity, respectively. In addition, R 2 values of 0.941, 0.954, 0.823, and 0.885 were obtained for linear crack length, alligator crack area, pothole area, and pothole count, respectively. However, the pothole-severity result should be interpreted as a high point estimate obtained from a small and highly sparse sample rather than as evidence of near-perfect population-level classification performance. Paired statistical tests indicate no detectable systematic bias in the evaluated predictions. The proposed framework provides strong and stable performance for the linear and alligator cracking targets, whereas the pothole area and count results should be regarded as preliminary because of the extremely limited number of available pothole observations. Accordingly, the framework offers a promising and interpretable basis for pavement maintenance planning within the Long-Term Pavement Performance (LTPP) context, while further external validation is required before operational deployment for sparse pothole-related targets.", "keywords": ["Pothole (geology)", "Artificial intelligence", "Machine learning", "Deep learning", "Computer science", "Downgrade"], "isPartOf": {"@type": "Periodical", "name": "Scientific Reports (Nature Portfolio)"}, "author": [{"@type": "Person", "name": "Mohammad Sedighian-Fard"}, {"@type": "Person", "name": "Amir Golroo"}, {"@type": "Person", "name": "Mahdi Javanmardi"}, {"@type": "Person", "name": "Alexandre Alahi"}, {"@type": "Person", "name": "Hananeh Dehghan Tezerjani"}, {"@type": "Person", "name": "Mohammad Amin Talaghat", "@id": "https://atalaghat.github.io/#person", "url": "https://atalaghat.github.io/", "sameAs": ["https://orcid.org/0000-0002-1245-4689", "https://www.wikidata.org/wiki/Q142318296", "https://scholar.google.com/citations?user=QW77YRoAAAAJ"]}, {"@type": "Person", "name": "Vahid Shahhosseini"}, {"@type": "Person", "name": "Mehdi Rasti"}]}</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Vazirmatn:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body { background: #05070d; color: #e2e8f0; overflow-x: hidden; }
+    body::before {
+      content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 0;
+      background-image: linear-gradient(rgba(52,211,153,0.032) 1px, transparent 1px), linear-gradient(90deg, rgba(52,211,153,0.032) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: radial-gradient(ellipse 85% 75% at 50% 25%, #000 35%, transparent 100%);
+      -webkit-mask-image: radial-gradient(ellipse 85% 75% at 50% 25%, #000 35%, transparent 100%);
+    }
+    .glass-card {
+      background: rgba(15, 23, 42, 0.74);
+      backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      transition: transform 0.28s cubic-bezier(.22,.61,.36,1), border-color 0.28s ease, box-shadow 0.28s ease;
+    }
+    .glass-card:hover { border-color: rgba(16, 185, 129, 0.45); box-shadow: 0 18px 42px -12px rgba(16, 185, 129, 0.18); }
+    .shimmer-title {
+      background: linear-gradient(120deg, #ffffff 0%, #34d399 45%, #22d3ee 75%, #ffffff 100%);
+      background-size: 220% auto; -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+  </style>
+
+</head>
+<body class="font-sans antialiased min-h-screen relative">
+  <header class="sticky top-0 z-30 border-b border-white/10 bg-[#05070d]/85 backdrop-blur-xl">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="../" class="flex items-center gap-3 text-white hover:text-emerald-400 transition-colors">
+        <img src="../assets/img/mohammad-amin-talaghat.jpg" alt="Dr. Mohammad Amin Talaghat" class="w-9 h-9 rounded-xl object-cover border border-emerald-500/40">
+        <span class="font-bold text-sm">Dr. Mohammad Amin Talaghat</span>
+      </a>
+      <div class="flex items-center gap-2">
+        <a href="./" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 hover:bg-emerald-500 hover:text-slate-950 transition-all">← All Papers (20)</a>
+        <a href="../profiles.html" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-white/5 text-slate-300 border border-white/10 hover:border-cyan-500/40 transition-all">33 Profiles</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 py-10 space-y-8">
+    <article class="glass-card rounded-3xl p-6 sm:p-9 space-y-6">
+      <div class="flex flex-wrap items-center gap-2">
+        <span class="px-3 py-1 rounded-full text-[11px] font-mono font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">2026 · Scientific Reports (Nature Portfolio)</span>
+        <a href="https://www.nature.com/articles/s41598-026-67842-x_reference.pdf" target="_blank" rel="noopener" class="px-3 py-1 rounded-full text-[11px] font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/35 hover:bg-emerald-500 hover:text-slate-950 transition-all">Open Access Full Text ↗</a>
+        <span class="px-3 py-1 rounded-full text-[11px] font-mono font-bold bg-cyan-500/15 text-cyan-300 border border-cyan-500/30">OpenAlex Citations: 2</span>
+      </div>
+
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-white leading-snug tracking-tight">Explainable AI-enhanced pavement deterioration modeling using deep learning</h1>
+      <p dir="rtl" class="text-sm text-emerald-300/90 font-medium leading-relaxed" style="font-family: Vazirmatn, sans-serif;">مدل‌سازی زوال روسازی ارتقایافته با هوش مصنوعی توصیف‌پذیر (XAI) و یادگیری عمیق</p>
+
+      <div class="text-xs sm:text-sm text-slate-300">
+        <span class="text-slate-400 font-semibold">Authors:</span> Mohammad Sedighian-Fard, Amir Golroo, Mahdi Javanmardi, Alexandre Alahi, Hananeh Dehghan Tezerjani, Mohammad Amin Talaghat, Vahid Shahhosseini, Mehdi Rasti
+      </div>
+
+      <div class="flex flex-wrap items-center gap-3 pt-1">
+        <a href="https://doi.org/10.1038/s41598-026-67842-x" target="_blank" rel="noopener" class="px-5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs transition-all shadow-lg shadow-emerald-500/20">Read Official Paper (DOI: 10.1038/s41598-026-67842-x) ↗</a>
+        <a href="https://scholar.google.com/scholar?q=10.1038/s41598-026-67842-x" target="_blank" rel="noopener" class="px-4 py-2.5 rounded-xl bg-white/5 hover:bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 font-semibold text-xs transition-all">View on Google Scholar ↗</a>
+        <a href="https://openalex.org/works/https://doi.org/10.1038/s41598-026-67842-x" target="_blank" rel="noopener" class="px-4 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 text-slate-200 border border-white/10 font-semibold text-xs transition-all">OpenAlex Record ↗</a>
+      </div>
+
+      <section class="pt-4 border-t border-white/10 space-y-3">
+        <h2 class="text-sm font-bold uppercase tracking-wider text-emerald-400">Abstract &amp; Research Scope</h2>
+        <p class="text-sm text-slate-200 leading-relaxed">Effective Pavement Management System (PMS) planning depends on the ability to anticipate both the severity and physical extent of multiple distress types under real-world data constraints. This work introduces an interpretable dual-stage Deep Learning (DL) framework that sequentially classifies distress severity and then predicts the corresponding crack lengths, alligator cracking areas, and pothole quantities. The first stage uses an Artificial Neural Network (ANN) optimized with Focal loss to overcome severe class imbalance, while the second employs an ANN with Huber loss and targeted non-zero weighting to counteract outlier dominance and the zero-inflation inherent in sparse distress records. Data scarcity is addressed through the Synthetic Minority Over-sampling Technique (SMOTE) and Gaussian noise augmentation. To assess whether the learned predictive relationships are consistent with established Mechanistic-Empirical (M-E) pavement knowledge, an Explainable Artificial Intelligence (XAI) framework combining Shapley Additive Explanations (SHAP), Partial Dependence Plots (PDP), and Individual Conditional Expectation (ICE) curves is integrated. These post hoc analyses do not establish causality; rather, they show that high-severity alligator cracking is the most influential predictive indicator associated with pothole area, a pattern consistent with established pavement deterioration mechanisms. Beyond prediction quality, the design is substantiated through systematic ablation experiments: a shared-backbone Multi-Task Learning (MTL) variant is shown to degrade regression accuracy due to gradient interference between conflicting loss objectives, while network capacity is empirically scaled, using a bottleneck regularization strategy for data-scarce targets such as pothole area and count, to prevent overfitting without compromising expressiveness. The framework achieved F1-scores of 0.843, 0.930, and 0.982 for linear crack, alligator crack, and pothole severity, respectively. In addition, R 2 values of 0.941, 0.954, 0.823, and 0.885 were obtained for linear crack length, alligator crack area, pothole area, and pothole count, respectively. However, the pothole-severity result should be interpreted as a high point estimate obtained from a small and highly sparse sample rather than as evidence of near-perfect population-level classification performance. Paired statistical tests indicate no detectable systematic bias in the evaluated predictions. The proposed framework provides strong and stable performance for the linear and alligator cracking targets, whereas the pothole area and count results should be regarded as preliminary because of the extremely limited number of available pothole observations. Accordingly, the framework offers a promising and interpretable basis for pavement maintenance planning within the Long-Term Pavement Performance (LTPP) context, while further external validation is required before operational deployment for sparse pothole-related targets.</p>
+        <div class="flex flex-wrap gap-2 pt-2"><span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[11px] text-slate-300">Pothole (geology)</span><span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[11px] text-slate-300">Artificial intelligence</span><span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[11px] text-slate-300">Machine learning</span><span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[11px] text-slate-300">Deep learning</span><span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[11px] text-slate-300">Computer science</span><span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[11px] text-slate-300">Downgrade</span></div>
+      </section>
+
+      <!-- 1-Click Citation Export Box -->
+      <section class="pt-5 border-t border-white/10 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-sm font-bold uppercase tracking-wider text-cyan-400">Cite This Paper (1-Click Copy)</h2>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" onclick="copyText('cite-bibtex', this)" class="px-3 py-1.5 rounded-lg bg-emerald-500/15 hover:bg-emerald-500 text-emerald-300 hover:text-slate-950 text-xs font-bold border border-emerald-500/30 transition-all">Copy BibTeX</button>
+            <button type="button" onclick="copyText('cite-apa', this)" class="px-3 py-1.5 rounded-lg bg-cyan-500/15 hover:bg-cyan-500 text-cyan-300 hover:text-slate-950 text-xs font-bold border border-cyan-500/30 transition-all">Copy APA 7th</button>
+            <button type="button" onclick="copyText('cite-ieee', this)" class="px-3 py-1.5 rounded-lg bg-purple-500/15 hover:bg-purple-500 text-purple-300 hover:text-slate-950 text-xs font-bold border border-purple-500/30 transition-all">Copy IEEE</button>
+            <button type="button" onclick="downloadRis()" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/15 text-slate-200 text-xs font-semibold border border-white/15 transition-all">Download .RIS</button>
+          </div>
+        </div>
+        <div class="space-y-2.5">
+          <div class="p-3.5 rounded-2xl bg-[#05070d]/85 border border-white/10">
+            <div class="text-[10px] font-mono text-emerald-400 mb-1">BibTeX</div>
+            <pre id="cite-bibtex" class="text-[11px] font-mono text-slate-300 whitespace-pre-wrap overflow-x-auto">@article{sedighianfard2026scirep,
+  author    = {Sedighian-Fard, Mohammad and Golroo, Amir and Javanmardi, Mohammad and Alahi, Alireza and Dehghan Tezerjani, Hossein and Talaghat, Mohammad Amin and Shahhosseini, Vahid and Rasti, Mehdi},
+  title     = {Explainable AI-enhanced pavement deterioration modeling using deep learning},
+  journal   = {Scientific Reports},
+  year      = {2026},
+  doi       = {10.1038/s41598-026-67842-x},
+  publisher = {Nature Publishing Group}
+}</pre>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-[#05070d]/85 border border-white/10">
+            <div class="text-[10px] font-mono text-cyan-400 mb-1">APA 7th Edition</div>
+            <p id="cite-apa" class="text-xs text-slate-300 leading-relaxed">Sedighian-Fard, M., Golroo, A., Javanmardi, M., Alahi, A., Dehghan Tezerjani, H., Talaghat, M. A., Shahhosseini, V., &amp; Rasti, M. (2026). Explainable AI-enhanced pavement deterioration modeling using deep learning. Scientific Reports (Nature Portfolio). https://doi.org/10.1038/s41598-026-67842-x</p>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-[#05070d]/85 border border-white/10">
+            <div class="text-[10px] font-mono text-purple-400 mb-1">IEEE</div>
+            <p id="cite-ieee" class="text-xs text-slate-300 leading-relaxed">Sedighian-Fard, M., Golroo, A., Javanmardi, M., Alahi, A., Dehghan Tezerjani, H., Talaghat, M. A., Shahhosseini, V., &amp; Rasti, M., &quot;Explainable AI-enhanced pavement deterioration modeling using deep learning,&quot; Scientific Reports (Nature Portfolio), 2026, doi: 10.1038/s41598-026-67842-x.</p>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <!-- Related Publications Internal Link Graph -->
+    <section class="space-y-4">
+      <h2 class="text-sm font-bold uppercase tracking-wider text-slate-300">Related Publications by Dr. Mohammad Amin Talaghat</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <a href="implemented-driven-digital-twin-architecture-for-proactive-2026.html" class="glass-card rounded-2xl p-4 block group">
+          <div class="text-[11px] font-mono text-emerald-400">2026 · Scientific Reports (Nature Portfolio)</div>
+          <div class="text-xs font-bold text-white group-hover:text-emerald-300 transition-colors mt-1 line-clamp-2">An implemented AI-driven digital twin architecture for proactive pavement maintenance in Finland</div>
+          <div class="text-[10px] font-mono text-slate-400 mt-1.5">DOI: 10.1038/s41598-026-46719-z</div>
+        </a><a href="hybrid-mlp-lstm-deep-predictive-modeling-pavement-2026.html" class="glass-card rounded-2xl p-4 block group">
+          <div class="text-[11px] font-mono text-emerald-400">2026 · International Journal of Pavement Engineering</div>
+          <div class="text-xs font-bold text-white group-hover:text-emerald-300 transition-colors mt-1 line-clamp-2">Hybrid MLP–LSTM deep predictive modeling of pavement distress severity and density and condition indices</div>
+          <div class="text-[10px] font-mono text-slate-400 mt-1.5">DOI: 10.1080/10298436.2026.2624565</div>
+        </a><a href="road-pavement-digital-twin-blueprint-with-case-2026.html" class="glass-card rounded-2xl p-4 block group">
+          <div class="text-[11px] font-mono text-emerald-400">2026 · Journal of Computing in Civil Engineering (ASCE)</div>
+          <div class="text-xs font-bold text-white group-hover:text-emerald-300 transition-colors mt-1 line-clamp-2">Road Pavement Digital Twin: A Blueprint with a Case Study</div>
+          <div class="text-[10px] font-mono text-slate-400 mt-1.5">DOI: 10.1061/JCCEE5.CPENG-7187</div>
+        </a><a href="enhancing-pavement-distress-segmentation-model-with-diffusion-2025.html" class="glass-card rounded-2xl p-4 block group">
+          <div class="text-[11px] font-mono text-emerald-400">2025 · International Journal of Pavement Engineering</div>
+          <div class="text-xs font-bold text-white group-hover:text-emerald-300 transition-colors mt-1 line-clamp-2">Enhancing pavement distress segmentation model with diffusion-based generative AI: a digital twin perspective</div>
+          <div class="text-[10px] font-mono text-slate-400 mt-1.5">DOI: 10.1080/10298436.2025.2540076</div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const risPayload = "TY  - JOUR\nTI  - Explainable AI-enhanced pavement deterioration modeling using deep learning\nAU  - Mohammad Sedighian-Fard\nAU  - Amir Golroo\nAU  - Mahdi Javanmardi\nAU  - Alexandre Alahi\nAU  - Hananeh Dehghan Tezerjani\nAU  - Mohammad Amin Talaghat\nAU  - Vahid Shahhosseini\nAU  - Mehdi Rasti\nJO  - Scientific Reports (Nature Portfolio)\nPY  - 2026\nDO  - 10.1038/s41598-026-67842-x\nUR  - https://doi.org/10.1038/s41598-026-67842-x\nER  - ";
+    function copyText(id, btn) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      navigator.clipboard.writeText(el.textContent.trim()).then(() => {
+        const orig = btn.textContent;
+        btn.textContent = 'Copied ✓';
+        setTimeout(() => btn.textContent = orig, 1600);
+      });
+    }
+    function downloadRis() {
+      const blob = new Blob([risPayload], { type: 'application/x-research-info-systems;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = 'explainable-enhanced-pavement-deterioration-modeling-using-deep-2026.ris';
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+  </script>
+</body>
+</html>

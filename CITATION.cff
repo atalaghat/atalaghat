@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use Dr. Mohammad Amin Talaghat's pavement digital twin architectures, AI models, or research frameworks, please cite the published papers below."
+type: software
+title: "Dr. Mohammad Amin Talaghat — Pavement Digital Twins, Infrastructure AI & Contracts Research Portfolio"
+authors:
+  - family-names: "Talaghat"
+    given-names: "Mohammad Amin"
+    orcid: "https://orcid.org/0000-0002-1245-4689"
+    affiliation: "University of Oulu; Amirkabir University of Technology"
+url: "https://atalaghat.github.io/"
+repository-code: "https://github.com/atalaghat/atalaghat.github.io"
+keywords:
+  - "Pavement Digital Twin"
+  - "Computer Vision"
+  - "Construction Engineering"
+  - "Explainable AI"
+  - "Pavement Management Systems"
+preferred-citation:
+  type: article
+  title: "Digital twin technology for road pavement"
+  authors:
+    - family-names: "Talaghat"
+      given-names: "Mohammad Amin"
+  journal: "Automation in Construction"
+  year: 2024
+  doi: "10.1016/j.autcon.2024.105826"
