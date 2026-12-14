@@ -29,7 +29,7 @@
 
 </div>
 
-🌐 **Official Interactive Executive Portfolio:** [https://atalaghat.github.io/](https://atalaghat.github.io/) · 📚 **Research & Citation Hub (`/papers/`):** [10 DOI Pages & BibTeX/RIS](https://atalaghat.github.io/papers/) · 🔗 **Verified Identity Hub:** [38 Official Profiles](https://atalaghat.github.io/profiles.html)  
+🌐 **Official Interactive Executive Portfolio:** [https://atalaghat.github.io/](https://atalaghat.github.io/) · 📚 **Research & Citation Hub (`/papers/`):** [10 DOI Pages & BibTeX/RIS](https://atalaghat.github.io/papers/) · 🔗 **Verified Identity Hub:** [39 Official Profiles](https://atalaghat.github.io/profiles.html)  
 📄 **Official CVs (PDF):** [English CV (2026)](https://atalaghat.github.io/assets/Mohammad_Amin_Talaghat_CV_EN_2026.pdf) · [رزومه فارسی (۱۴۰۵)](https://atalaghat.github.io/assets/Mohammad_Amin_Talaghat_CV_FA_2026.pdf) · [Complete BibTeX (.bib)](https://atalaghat.github.io/papers/publications.bib)
 
 ---
@@ -217,7 +217,7 @@ Over **7+ years** of combined industry and research experience connecting practi
 - 🔬 **Loop (Frontiers Research Network):** [loop.frontiersin.org/people/3837969](https://loop.frontiersin.org/people/3837969/overview)
 - ✨ **Kudos Research Impact Showcase:** [growkudos.com/profile/mohammad_amin_talaghat](https://www.growkudos.com/profile/mohammad_amin_talaghat)
 - 🇮🇷 **Civilica & Elmnet (Iranian Academic):** [Civilica (p/301862)](https://civilica.com/p/301862/) · [Elmnet (R-0011-2755)](https://elmnet.ir/eid/R-0011-2755)
-- 🔗 **All 38 Verified Profiles Hub:** [atalaghat.github.io/profiles.html](https://atalaghat.github.io/profiles.html) · [Research Hub (/papers/)](https://atalaghat.github.io/papers/)
+- 🔗 **All 39 Verified Profiles Hub:** [atalaghat.github.io/profiles.html](https://atalaghat.github.io/profiles.html) · [Research Hub (/papers/)](https://atalaghat.github.io/papers/)
 - 🔬 **Google Scholar:** [Mohammad Amin Talaghat (112 Citations · h-index: 5 · i10-index: 2)](https://scholar.google.com/citations?user=QW77YRoAAAAJ)
 - 🧭 **OpenAlex:** [A5114479874](https://openalex.org/authors/A5114479874)
 - 🧠 **Semantic Scholar:** [2328711864](https://www.semanticscholar.org/author/2328711864)
@@ -331,8 +331,8 @@ Over **7+ years** of combined industry and research experience connecting practi
 ---
 
 ## شناسه‌ها و پیوندهای معتبر
-- 🌐 **پورتفولیو آنلاین تحت وب:** [https://atalaghat.github.io/](https://atalaghat.github.io/) | [هاب ۳۸ پروفایل تاییدشده](https://atalaghat.github.io/profiles.html) | [هاب مقالات و استناد (/papers/)](https://atalaghat.github.io/papers/)
-- 🏆 **وب‌آو‌ساینس کلاریویت (Web of Science):** [RSW-9780-2026](https://www.webofscience.com/wos/author/record/RSW-9780-2026) | [Loop (Frontiers)](https://loop.frontiersin.org/people/3837969/overview) | [Kudos](https://www.growkudos.com/profile/mohammad_amin_talaghat)
+- 🌐 **پورتفولیو آنلاین تحت وب:** [https://atalaghat.github.io/](https://atalaghat.github.io/) | [هاب ۳۹ پروفایل تاییدشده](https://atalaghat.github.io/profiles.html) | [هاب مقالات و استناد (/papers/)](https://atalaghat.github.io/papers/)
+- 🏆 **وب‌آو‌ساینس کلاریویت (Web of Science):** [RSW-9780-2026](https://www.webofscience.com/wos/author/record/RSW-9780-2026) | [Loop (Frontiers)](https://loop.frontiersin.org/people/3837969/overview) | [Kudos](https://www.growkudos.com/profile/mohammad_amin_talaghat) | [Figshare](https://figshare.com/authors/Dr_Mohammad_Amin_Talaghat/26644774)
 - 🇮🇷 **پایگاه‌های علمی ایران:** [سیویلیکا (p/301862)](https://civilica.com/p/301862/) | [علم‌نت (R-0011-2755)](https://elmnet.ir/eid/R-0011-2755)
 - 📄 **شناسه بین‌المللی ارکید:** [ORCID: 0000-0002-1245-4689](https://orcid.org/0000-0002-1245-4689)
 - 🔬 **گوگل اسکولار (۱۱۲ استناد · h-index: 5 · i10-index: 2):** [Google Scholar Profile](https://scholar.google.com/citations?user=QW77YRoAAAAJ)
