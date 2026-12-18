@@ -1970,6 +1970,6 @@
         });
     })();
     </script>
-<script>if (typeof applyLang === 'function') applyLang('fa'); else if (document.getElementById('langToggle')) document.getElementById('langToggle').click();</script>
+<script>if (document.documentElement.lang !== 'fa') { const b = document.getElementById('langToggle'); if (b) b.click(); } else if (typeof render === 'function') { render(); }</script>
 
 </body></html>

@@ -2967,7 +2967,7 @@ function openServiceModal(serviceId) {
 
         // --- Application Bootstrap ---
         document.addEventListener('DOMContentLoaded', () => {
-            setLanguage('en');
+            setLanguage(new URLSearchParams(window.location.search).get('lang') === 'fa' ? 'fa' : 'en');
             initCounters();
             initParticles();
             initSpotlightCards();
