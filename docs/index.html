@@ -12,7 +12,7 @@
     <meta name="google-site-verification" content="I0HKX-mEY8MFA4RhodywkPL6inUJRphy5bOMKQFyTEM" />
     <link rel="canonical" href="https://atalaghat.github.io/">
     <link rel="alternate" hreflang="en" href="https://atalaghat.github.io/atalaghat/">
-    <link rel="alternate" hreflang="fa" href="https://atalaghat.github.io/atalaghat/?lang=fa">
+    <link rel="alternate" hreflang="fa" href="https://atalaghat.github.io/atalaghat/fa/">
     <link rel="alternate" hreflang="x-default" href="https://atalaghat.github.io/atalaghat/">
 
     <!-- Open Graph / Meta -->
@@ -2437,6 +2437,8 @@ Project Parameters:`;
         }
 
         // --- Language Toggle Logic ---
+        document.addEventListener('DOMContentLoaded', () => { if (new URLSearchParams(window.location.search).get('lang') === 'fa' && typeof setLanguage === 'function') setLanguage('fa'); });
+
         function toggleLanguage() {
             currentLang = (currentLang === 'fa') ? 'en' : 'fa';
             setLanguage(currentLang);
