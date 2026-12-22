@@ -168,9 +168,9 @@ Over **7+ years** of combined industry and research experience connecting practi
 
 ---
 
-## Publications & Scholarly Record (20 Canonical Works)
+## Publications & Scholarly Record (21 Canonical Works)
 
-### Published Peer-Reviewed Papers (10 Verified DOIs — 8 Journal Articles + 2 AM3P Conference Papers)
+### Published Peer-Reviewed Papers (11 Papers — 9 Journal Articles + 2 AM3P Conference Papers)
 1. *An implemented AI-driven digital twin architecture for proactive pavement maintenance in Finland* — **Scientific Reports**, 16, 24074, 2026. DOI: [`10.1038/s41598-026-46719-z`](https://doi.org/10.1038/s41598-026-46719-z)
 2. *Hybrid MLP–LSTM deep predictive modeling of pavement distress severity and density and condition indices* — **International Journal of Pavement Engineering**, 27(1), 2624565, 2026. DOI: [`10.1080/10298436.2026.2624565`](https://doi.org/10.1080/10298436.2026.2624565)
 3. *Road Pavement Digital Twin: A Blueprint with a Case Study* — **Journal of Computing in Civil Engineering (ASCE)**, 40(3), 05026001, 2026. DOI: [`10.1061/JCCEE5.CPENG-7187`](https://doi.org/10.1061/JCCEE5.CPENG-7187)
@@ -189,9 +189,10 @@ Over **7+ years** of combined industry and research experience connecting practi
 14. *A complete pipeline for automated pavement distress detection, segmentation, and quantification using a new surface condition index* — Submitted to **Case Studies in Construction Materials**.
 15. *Vehicle-based pavement condition monitoring: A review of evidence, technology readiness, and management integration* — Submitted to **Journal of Traffic and Transportation Engineering**.
 16. *Synchronized 2D–3D edge sensing for automated ASTM D6433 pavement condition assessment: A Baghdad case study* — Submitted to **Measurement**.
-17. *Interpretable machine-vision indices for monitoring sand fouling, ballast whitening and vegetation in climatically diverse Iranian railways* — Submitted to **International Journal of Railway Research**.
+11. *Interpretable machine-vision indices for monitoring sand fouling, ballast whitening and vegetation in climatically diverse Iranian railways* — **International Journal of Railway Research**, 2026 (Published).
 18. *A self-calibrating probabilistic digital twin of road pavement networks with decision-centric tasking of autonomous vehicle fleets* — Manuscript Under Review.
 19. *A self-updating, two-way building digital twin for grid-interactive operation: Forecasting equipment faults and jointly optimising energy, peak demand, carbon and maintenance* — Submitted to **Sustainable Energy, Grids and Networks**.
+21. *A BIM-based, AI-driven lifecycle digital twin for industrial plant projects: integrated project control and life-cycle cost optimisation from inception to retrofit* — Submitted to **Neural Computing and Applications (Springer)** (`NCAA-D-26-08308`).
 20. *ARGONet-4D: A maturity-graded digital twin of urban road surfaces that links fleet-sourced 4D reconstruction, foundation-model distress objects, IFC 4.3 semantics, IoT-informed forecasting and prescriptive maintenance* — Submitted to **Innovative Infrastructure Solutions (Springer)**.
 
 ---
