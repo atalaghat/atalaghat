@@ -3161,15 +3161,51 @@ Project Parameters:`;
         }
 
         // --- Consultation Form Actions ---
-        function handleFormSubmit(e) {
+        async function handleFormSubmit(e) {
             e.preventDefault();
-            const name = document.getElementById('form-name').value;
-            const phone = document.getElementById('form-phone').value;
+            const form = e.target;
+            const btn = form.querySelector('button[type="submit"]');
+            const origText = btn ? btn.innerHTML : '';
+            const name = document.getElementById('form-name').value.trim();
+            const phone = document.getElementById('form-phone').value.trim();
             const srv = document.getElementById('form-service').value;
-            const msg = document.getElementById('form-message').value;
+            const msg = document.getElementById('form-message').value.trim();
 
-            showToast(currentLang === 'fa' ? 'درخواست شما با موفقیت ثبت شد. به‌زودی با شما تماس حاصل می‌گردد.' : 'Your inquiry has been submitted successfully.');
-            e.target.reset();
+            if (btn) {
+                btn.disabled = true;
+                btn.textContent = currentLang === 'fa' ? 'در حال ارسال...' : 'Sending...';
+            }
+            try {
+                const res = await fetch('https://formsubmit.co/ajax/atalaghat@gmail.com', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                    body: JSON.stringify({
+                        name: name,
+                        phone: phone,
+                        service: srv,
+                        message: msg,
+                        _subject: 'Portfolio Consultation Request: ' + name + ' (' + srv + ')',
+                        _template: 'table'
+                    })
+                });
+                const data = await res.json().catch(() => ({}));
+                if (res.ok && (data.success === 'true' || data.success === true || res.status === 200)) {
+                    showToast(currentLang === 'fa' ? 'درخواست شما با موفقیت به ایمیل ارسال شد. به‌زودی با شما تماس حاصل می‌گردد.' : 'Your inquiry has been emailed successfully. We will contact you shortly.');
+                    form.reset();
+                } else {
+                    throw new Error('FormSubmit rejected');
+                }
+            } catch (err) {
+                const subject = encodeURIComponent('Consultation Request: ' + name + ' - ' + srv);
+                const body = encodeURIComponent('Name: ' + name + '\nPhone: ' + phone + '\nService: ' + srv + '\n\nMessage:\n' + msg);
+                window.location.href = 'mailto:atalaghat@gmail.com?subject=' + subject + '&body=' + body;
+                showToast(currentLang === 'fa' ? 'در حال باز کردن برنامه ایمیل برای ارسال مستقیم درخواست...' : 'Opening your email client to send the inquiry directly...');
+            } finally {
+                if (btn) {
+                    btn.disabled = false;
+                    btn.innerHTML = origText;
+                }
+            }
         }
 
         function sendViaWhatsApp() {
