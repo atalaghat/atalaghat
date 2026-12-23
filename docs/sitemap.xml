@@ -23,4 +23,18 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
+  <url>
+    <loc>https://atalaghat.github.io/papers/interpretable-machine-vision-indices-iranian-railways-2026.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atalaghat.github.io/papers/interpretable-machine-vision-indices-iranian-railways-2026.html" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://atalaghat.github.io/fa/papers/interpretable-machine-vision-indices-iranian-railways-2026.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://atalaghat.github.io/fa/papers/interpretable-machine-vision-indices-iranian-railways-2026.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://atalaghat.github.io/fa/papers/interpretable-machine-vision-indices-iranian-railways-2026.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://atalaghat.github.io/papers/interpretable-machine-vision-indices-iranian-railways-2026.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
 </urlset>
