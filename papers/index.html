@@ -220,6 +220,22 @@
       </div>
     </section>
 
+    
+    <!-- Live Orbital Research Graph -->
+    <section class="glass-card beam-border rounded-3xl p-4 sm:p-5 relative overflow-hidden">
+      <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-white/10">
+        <div class="flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span class="text-xs font-bold text-white">Live Orbital Research Graph · 21 Scientific Works</span>
+          <span class="text-[11px] text-slate-400 hidden sm:inline">(Click any glowing cluster node to filter papers below)</span>
+        </div>
+        <span id="rgActiveReadout" class="text-[11px] font-mono px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">All · 21 Scientific Works</span>
+      </div>
+      <div class="relative w-full h-[220px] sm:h-[250px] mt-2">
+        <canvas id="rgCanvas" class="w-full h-full block cursor-pointer"></canvas>
+      </div>
+    </section>
+
     <!-- Dynamic Filter & Live Search Bar -->
     <section id="paper-controls" class="glass-card rounded-2xl p-4 flex flex-col md:flex-row gap-3 items-stretch md:items-center justify-between">
       <div class="flex flex-wrap gap-2" id="paper-filter-pills">
@@ -643,6 +659,94 @@
       });
     });
     if (search) search.addEventListener('input', applyFilter);
+  })();
+  </script>
+
+
+  <script>
+  (function initResearchOrbitalGraph() {
+    const canvas = document.getElementById('rgCanvas');
+    const readout = document.getElementById('rgActiveReadout');
+    if (!canvas || !canvas.getContext) return;
+    const ctx = canvas.getContext('2d');
+    let W = 0, H = 0, dpr = Math.min(2, window.devicePixelRatio || 1);
+    const clusters = [
+      { filter: 'published', label: 'Journal Articles (9)', color: '#34d399', count: 9, angle: -2.4, rx: 0.30, ry: 0.32 },
+      { filter: 'published', label: 'Conference Papers (2)', color: '#22d3ee', count: 2, angle: -0.65, rx: 0.34, ry: 0.30 },
+      { filter: 'under_review', label: 'Under Review (10)', color: '#f59e0b', count: 10, angle: 0.72, rx: 0.30, ry: 0.32 },
+      { filter: 'all', label: 'Citations (112 · h=5)', color: '#a78bfa', count: 112, angle: 2.35, rx: 0.33, ry: 0.31 }
+    ];
+    let mouse = { x: -999, y: -999 }, hoveredIdx = -1, t = 0;
+    function resize() {
+      const rect = canvas.getBoundingClientRect();
+      W = Math.max(300, rect.width); H = Math.max(200, rect.height);
+      canvas.width = W * dpr; canvas.height = H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    resize();
+    window.addEventListener('resize', resize);
+    function getPositions() {
+      const cx = W / 2, cy = H / 2;
+      return clusters.map((c, idx) => {
+        const drift = Math.sin(t * 0.012 + idx * 1.6) * 0.08;
+        return { ...c, x: cx + Math.cos(c.angle + drift) * (W * c.rx), y: cy + Math.sin(c.angle + drift) * (H * c.ry) };
+      });
+    }
+    canvas.addEventListener('mousemove', (e) => {
+      const r = canvas.getBoundingClientRect();
+      mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top;
+    });
+    canvas.addEventListener('mouseleave', () => { mouse.x = -999; mouse.y = -999; });
+    canvas.addEventListener('click', () => {
+      if (hoveredIdx >= 0) {
+        const c = clusters[hoveredIdx];
+        const btn = document.querySelector(`.paper-pill[data-filter="${c.filter}"]`);
+        if (btn) btn.click();
+        if (readout) readout.textContent = c.filter === 'all' ? 'All · 21 Scientific Works' : c.label;
+      }
+    });
+    function draw() {
+      t++;
+      ctx.clearRect(0, 0, W, H);
+      const cx = W / 2, cy = H / 2;
+      const pos = getPositions();
+      hoveredIdx = -1;
+      ctx.save();
+      ctx.strokeStyle = 'rgba(148, 163, 184, 0.14)';
+      ctx.setLineDash([4, 6]);
+      ctx.beginPath(); ctx.ellipse(cx, cy, W * 0.32, H * 0.31, 0, 0, Math.PI * 2); ctx.stroke();
+      ctx.restore();
+      pos.forEach((p, i) => {
+        const dist = Math.hypot(mouse.x - p.x, mouse.y - p.y);
+        const isH = dist < 34;
+        if (isH) hoveredIdx = i;
+        ctx.strokeStyle = isH ? p.color : 'rgba(148, 163, 184, 0.22)';
+        ctx.lineWidth = isH ? 1.8 : 1;
+        ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(p.x, p.y); ctx.stroke();
+        const prog = ((t * 0.008 + i * 0.25) % 1);
+        const px = cx + (p.x - cx) * prog, py = cy + (p.y - cy) * prog;
+        ctx.fillStyle = p.color;
+        ctx.beginPath(); ctx.arc(px, py, 2.3, 0, Math.PI * 2); ctx.fill();
+        ctx.save();
+        ctx.shadowColor = p.color; ctx.shadowBlur = isH ? 18 : 10;
+        ctx.fillStyle = '#0f172a'; ctx.strokeStyle = p.color; ctx.lineWidth = isH ? 2.5 : 2;
+        ctx.beginPath(); ctx.arc(p.x, p.y, isH ? 20 : 17, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+        ctx.restore();
+        ctx.fillStyle = '#ffffff'; ctx.font = 'bold 11px JetBrains Mono, monospace'; ctx.textAlign = 'center';
+        ctx.fillText(String(p.count), p.x, p.y + 4);
+        ctx.fillStyle = isH ? '#ffffff' : '#cbd5e1'; ctx.font = '600 11px Plus Jakarta Sans, Vazirmatn, sans-serif';
+        ctx.fillText(p.label, p.x, p.y + 34);
+      });
+      ctx.save();
+      ctx.shadowColor = '#10b981'; ctx.shadowBlur = 18;
+      ctx.fillStyle = '#090d16'; ctx.strokeStyle = '#34d399'; ctx.lineWidth = 2.5;
+      ctx.beginPath(); ctx.arc(cx, cy, 24, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      ctx.restore();
+      ctx.fillStyle = '#34d399'; ctx.font = 'bold 11px JetBrains Mono, monospace'; ctx.textAlign = 'center';
+      ctx.fillText('21 WORKS', cx, cy + 4);
+      requestAnimationFrame(draw);
+    }
+    draw();
   })();
   </script>
 
