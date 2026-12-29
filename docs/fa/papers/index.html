@@ -28,6 +28,17 @@
       -webkit-mask-composite: xor; mask-composite: exclude; pointer-events: none;
     }
 
+  
+        /* === UNIFIED EXECUTIVE LIGHT / DARK THEME ENGINE === */
+        html[data-theme="light"] body { background-color: #f4f7fb !important; color: #0f172a !important; }
+        html[data-theme="light"] header.sticky, html[data-theme="light"] nav.sticky { background: rgba(255,255,255,0.92) !important; border-color: rgba(15,23,42,0.10) !important; }
+        html[data-theme="light"] .glass-card { background: rgba(255,255,255,0.92) !important; border-color: rgba(15,23,42,0.12) !important; box-shadow: 0 10px 28px -10px rgba(15,23,42,0.10) !important; }
+        html[data-theme="light"] .text-white { color: #0f172a !important; }
+        html[data-theme="light"] .text-slate-200, html[data-theme="light"] .text-slate-300 { color: #1e293b !important; }
+        html[data-theme="light"] .text-slate-400 { color: #475569 !important; }
+        html[data-theme="light"] .bg-\[\#05070d\]\/85, html[data-theme="light"] .bg-\[\#05070d\]\/70 { background: rgba(241,245,249,0.92) !important; }
+        html[data-theme="light"] .border-white\/10 { border-color: rgba(15,23,42,0.12) !important; }
+
   </style>
 </head>
 <body class="antialiased min-h-screen">
@@ -43,6 +54,8 @@
         <a href="../" class="px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-white/5 hover:bg-emerald-500/20 border border-white/10 text-slate-200 transition-all">پورتفولیوی فارسی</a>
         <a href="../profiles.html" class="px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-cyan-500/15 text-cyan-300 border border-cyan-500/35 transition-all">پروفایل‌های تاییدشده (۵۰)</a>
         <a href="../../papers/" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">English</a>
+      
+        <button id="theme-toggle-btn" type="button" title="Switch Light/Dark Theme" class="px-2.5 py-1.5 rounded-full bg-white/5 border border-white/10 hover:border-emerald-500/40 flex items-center gap-1.5 text-xs font-semibold text-slate-200 transition-all shrink-0"><span aria-hidden="true">☀️</span><span class="hidden sm:inline">Light</span></button>
       </div>
     </div>
   </header>
@@ -263,7 +276,7 @@
           <p class="text-xs text-slate-400">محمد صدیقیان‌فرد، مرتضی فتحعلی، سید حسین یزدانی طبایی، س. هماوندی، م. اکبری، محمدامین طلاقت</p>
         </div>
         <div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-white/10">
-          <span class="text-[11px] font-mono text-emerald-400">Published · 2026</span>
+          <span class="text-[11px] font-mono text-emerald-400">منتشرشده · ۲۰۲۶</span>
           <div class="flex flex-wrap gap-2">
             <a href="interpretable-machine-vision-indices-iranian-railways-2026.html" class="px-3.5 py-1.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs transition-all">صفحه مقاله، چکیده فارسی و استناد</a>
             <a href="https://ijrare.iust.ac.ir/" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-xl bg-white/5 hover:bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 text-xs font-semibold transition-all">وب‌سایت نشریه ↗</a>
@@ -518,6 +531,33 @@
       requestAnimationFrame(draw);
     }
     draw();
+  })();
+  </script>
+
+
+  <script>
+  (function initUnifiedThemeToggle() {
+    const KEY = 'talaghat_theme';
+    const htmlEl = document.documentElement;
+    function applyTheme(t) {
+      if (t === 'light') htmlEl.setAttribute('data-theme', 'light');
+      else htmlEl.removeAttribute('data-theme');
+      const btn = document.getElementById('theme-toggle-btn');
+      const isFa = htmlEl.lang === 'fa';
+      if (btn) {
+        btn.innerHTML = t === 'light'
+          ? '<span aria-hidden="true">🌙</span><span class="hidden sm:inline">' + (isFa ? 'تیره' : 'Dark') + '</span>'
+          : '<span aria-hidden="true">☀️</span><span class="hidden sm:inline">' + (isFa ? 'روشن' : 'Light') + '</span>';
+      }
+    }
+    applyTheme(localStorage.getItem(KEY) || 'dark');
+    document.addEventListener('click', (e) => {
+      const btn = e.target.closest('#theme-toggle-btn');
+      if (!btn) return;
+      const next = htmlEl.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      localStorage.setItem(KEY, next);
+      applyTheme(next);
+    });
   })();
   </script>
 
