@@ -1508,19 +1508,23 @@
                         <p class="text-xs text-slate-300 leading-relaxed" data-i18n="rp_4_d">M.Sc./Ph.D. thesis guidance, PRISMA reviews, LaTeX/BibTeX governance, and peer-review rebuttal.</p>
                     </div>
                 </div>
-                <div class="glass-panel rounded-2xl p-4 border border-white/10 mb-6 flex flex-col md:flex-row md:items-center justify-between gap-3">
-                    <div class="text-xs text-slate-300 leading-relaxed" data-i18n="rp_venues">
-                        <span class="font-bold text-white">Key Venues:</span> Nature Scientific Reports (2) · ASCE J. Comput. Civ. Eng. · Automation in Construction · Results in Engineering · Int. J. Pavement Eng. (2) · Int. J. Railway Research · TU Wien AM3P (2)
+                                <div class="glass-card rounded-2xl p-4 sm:p-5 border border-emerald-500/25 mb-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                    <div class="space-y-1.5">
+                        <div class="text-xs font-bold text-emerald-400" data-i18n="hub_combined_title">Scholar-Indexed Research &amp; Citation Hub (11 Dedicated Paper Pages)</div>
+                        <div class="text-xs text-slate-300 leading-relaxed" data-i18n="rp_venues">
+                            <span class="font-bold text-white">Key Venues:</span> Nature Scientific Reports (2) · ASCE J. Comput. Civ. Eng. · Automation in Construction · Results in Engineering · Int. J. Pavement Eng. (2) · Int. J. Railway Research · TU Wien AM3P (2)
+                        </div>
                     </div>
-                    
-            <!-- Publication Filter Controls & Live Search -->
-            <div class="flex flex-col md:flex-row gap-4 items-stretch md:items-center justify-between">
-                <div class="flex flex-wrap gap-2 shrink-0">
-                        <a href="papers/" class="px-3 py-1.5 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/30 text-emerald-300 text-xs font-bold transition-all" data-i18n="rp_hub_btn">Open Paper Hub →</a>
-                        <a href="https://scholar.google.com/citations?user=QW77YRoAAAAJ" target="_blank" class="px-3 py-1.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-200 text-xs font-semibold transition-all" data-i18n="rp_scholar_btn">Google Scholar (112)</a>
+                    <div class="flex flex-wrap gap-2 shrink-0">
+                        <a href="papers/" class="px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-navy-950 font-bold text-xs transition-all" data-i18n="rp_hub_btn">Open Paper Hub →</a>
+                        <a href="https://scholar.google.com/citations?user=QW77YRoAAAAJ" target="_blank" class="px-3.5 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-200 text-xs font-semibold transition-all" data-i18n="rp_scholar_btn">Google Scholar (112)</a>
+                        <a href="papers/publications.bib" download class="px-3.5 py-2 rounded-xl bg-white/5 hover:bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 font-semibold text-xs transition-all">Download .bib</a>
                     </div>
                 </div>
-<div class="flex flex-wrap items-center gap-2">
+
+            <!-- Publication Filter Controls & Live Search -->
+            <div class="flex flex-col md:flex-row gap-4 items-stretch md:items-center justify-between">
+                <div class="flex flex-wrap items-center gap-2">
                     <button onclick="filterPublications('all')" id="btn-pub-all" class="px-4 py-2 rounded-xl text-xs font-bold transition-all bg-emerald-500 text-navy-950 shadow-lg shadow-emerald-500/20" data-i18n="pub_filter_all">All Works (21)</button>
                     <button onclick="filterPublications('published')" id="btn-pub-published" class="px-4 py-2 rounded-xl text-xs font-bold transition-all glass-card text-slate-300 hover:text-white" data-i18n="pub_filter_published">Published Papers (11)</button>
                     <button onclick="filterPublications('under_review')" id="btn-pub-under_review" class="px-4 py-2 rounded-xl text-xs font-bold transition-all glass-card text-slate-300 hover:text-white" data-i18n="pub_filter_under_review">Under Review (10)</button>
@@ -1534,16 +1538,6 @@
             </div>
 
             <!-- Dynamic Publications Container -->
-            <div class="glass-card rounded-2xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3 border border-emerald-500/25">
-                <div class="space-y-0.5">
-                    <div class="text-xs font-bold text-emerald-400">Scholar-Indexed Research &amp; Citation Hub (10 Dedicated DOI Landing Pages)</div>
-                    <div class="text-[11px] text-slate-400">Direct Highwire/Google Scholar metadata pages, 1-click BibTeX / APA / IEEE copy &amp; full .bib / .ris libraries.</div>
-                </div>
-                <div class="flex flex-wrap gap-2">
-                    <a href="papers/" class="px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-navy-950 font-bold text-xs transition-all">Open Research Hub (/papers/) →</a>
-                    <a href="papers/publications.bib" download class="px-3.5 py-2 rounded-xl bg-white/5 hover:bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 font-semibold text-xs transition-all">Download .bib</a>
-                </div>
-            </div>
             <div id="publications-list" class="space-y-4"><div class="glass-card p-5 rounded-2xl space-y-3" data-spotlight-init="true">
                     <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-2">
                         <div class="space-y-1">
