@@ -219,7 +219,7 @@ Over **7+ years** of combined industry and research experience connecting practi
 - ✨ **Kudos Research Impact Showcase:** [growkudos.com/profile/mohammad_amin_talaghat](https://www.growkudos.com/profile/mohammad_amin_talaghat)
 - 🇮🇷 **Civilica & Elmnet (Iranian Academic):** [Civilica (p/301862)](https://civilica.com/p/301862/) · [Elmnet (R-0011-2755)](https://elmnet.ir/eid/R-0011-2755)
 - 🔗 **All Verified Profiles Hub (50):** [atalaghat.github.io/profiles.html](https://atalaghat.github.io/profiles.html) · [Research Hub](https://atalaghat.github.io/papers/)
-- 🔬 **Google Scholar:** [Mohammad Amin Talaghat (112 Citations · h-index: 5 · i10-index: 2)](https://scholar.google.com/citations?user=QW77YRoAAAAJ)
+- 🔬 **Google Scholar:** [Mohammad Amin Talaghat (118 Citations · h-index: 5 · i10-index: 2)](https://scholar.google.com/citations?user=QW77YRoAAAAJ)
 - 🧭 **OpenAlex:** [A5114479874](https://openalex.org/authors/A5114479874)
 - 🧠 **Semantic Scholar:** [2328711864](https://www.semanticscholar.org/author/2328711864)
 - 📚 **ResearchGate:** [researchgate.net/profile/Mohammad-Talaghat-4](https://www.researchgate.net/profile/Mohammad-Talaghat-4)
